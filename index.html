@@ -178,12 +178,8 @@
           "worksFor": [
             {
               "@type": "Organization",
-              "name": "Engaz Developments",
-              "url": "https://engazdevelopments.com"
-            },
-            {
-              "@type": "Organization",
-              "name": "Maqam"
+              "name": "MAQAM (مقام)",
+              "description": "Marketing Manager & Performance Media Buying Lead"
             }
           ],
           "address": {
@@ -304,7 +300,7 @@
               "name": "ما هي نتائج عمرو وليد في الميديا باينج (Media Buying) والإعلانات الممولة؟",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "حقق عمرو وليد أرقاماً موثقة في السوق المصري، منها توليد +2.5 مليون جنيه مبيعات عقارية لكل 1,000 جنيه إنفاق إعلاني مع شركة إنجاز للتطوير العقاري، وتخفيض تكلفة الليد (CPL) إلى 11.7 جنيه، وتحقيق أكثر من مليون مشاهدة ونمو 235% لحسابات العملاء."
+                "text": "حقق عمرو وليد أرقاماً موثقة في السوق المصري، منها قيادة حملة إطلاق شركة مقام (MAQAM) بأكثر من 303.5 ألف مشاهدة ومعدل خطف انتباه 55.1% وتكلفة ThruPlay 7.4 قرش، وفي دوره السابق كمدير تسويق لشركة إنجاز للتطوير العقاري حقق +2.5 مليون جنيه مبيعات عقارية لكل 1,000 جنيه إنفاق إعلاني وتكلفة ليد 11.7 جنيه وأكثر من مليون مشاهدة، بجانب +1.02 مليون مشاهدة أورجانيك على فيسبوك بصفر إعلانات مع د. سالي سالم."
               }
             },
             {
@@ -402,19 +398,27 @@
             transform: translateY(-1px);
         }
         .theme-toggle-btn svg { width: 16px; height: 16px; }
-        html[data-theme="dark"] .work-card,
         html[data-theme="dark"] .service-card,
-        html[data-theme="dark"] .case-card,
         html[data-theme="dark"] .blog-card {
             background: var(--bg-surface);
         }
         html[data-theme="dark"] .sidebar-badge {
             color: #e2e8f0;
         }
-        html[data-theme="dark"] .btn-work,
-        html[data-theme="dark"] .btn-case {
+        html[data-theme="dark"] .ledger-action-btn {
             background: var(--bg-pill);
             color: var(--text-dark);
+            border-color: var(--border);
+        }
+        html[data-theme="dark"] .campaign-drawer {
+            background: rgba(15, 23, 42, 0.65);
+        }
+        html[data-theme="dark"] .ledger-filter-btn {
+            color: var(--text-muted);
+        }
+        html[data-theme="dark"] .ledger-filter-btn.active {
+            color: var(--text-dark);
+            border-bottom-color: var(--accent);
         }
 
         /* ===================================================
@@ -809,7 +813,7 @@
         =================================================== */
         .section-row {
             display: grid;
-            grid-template-columns: 190px 1fr;
+            grid-template-columns: 190px minmax(0, 1fr);
             border-bottom: 1px solid var(--border);
         }
         .section-row:last-child { border-bottom: none; }
@@ -854,6 +858,7 @@
 
         /* Main content */
         .section-main {
+            min-width: 0;
             padding: 52px 52px 64px;
         }
 
@@ -900,132 +905,305 @@
         .btn-view-all svg { width: 14px; height: 14px; }
 
         /* ===================================================
-           3. WORK SHOWCASE CARDS
+           3. EDITORIAL CASE ARCHIVE (NO AI BOX GRIDS)
         =================================================== */
-        .work-grid {
+        .ledger-controls {
+            display: flex;
+            align-items: center;
+            gap: 22px;
+            border-bottom: 1px solid var(--border);
+            margin-bottom: 8px;
+            overflow-x: auto;
+            scrollbar-width: none;
+        }
+        .ledger-controls::-webkit-scrollbar { display: none; }
+
+        .ledger-filter-btn {
+            background: transparent;
+            border: none;
+            border-bottom: 2px solid transparent;
+            padding: 10px 2px 12px;
+            margin-bottom: -1px;
+            font-family: inherit;
+            font-size: 13px;
+            font-weight: 700;
+            color: var(--text-muted);
+            cursor: pointer;
+            white-space: nowrap;
+            transition: color 0.2s, border-color 0.2s;
+        }
+        .ledger-filter-btn:hover {
+            color: var(--text-dark);
+        }
+        .ledger-filter-btn.active {
+            color: var(--text-dark);
+            border-bottom-color: var(--accent);
+        }
+
+        .ledger-list {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .ledger-row {
             display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 20px;
+            grid-template-columns: 235px minmax(0, 1fr) 215px;
+            gap: 28px;
+            align-items: start;
+            padding: 32px 0;
+            border-bottom: 1px solid var(--border);
+            transition: opacity 0.2s ease;
+        }
+        .ledger-row:last-child {
+            border-bottom: none;
+            padding-bottom: 4px;
+        }
+        .ledger-row[hidden] {
+            display: none;
         }
 
-        .work-card {
+        .ledger-brand {
+            width: 100%;
+            height: 156px;
+            border-radius: 12px;
             border: 1px solid var(--border);
-            border-radius: 20px;
             overflow: hidden;
-            transition: box-shadow 0.25s, transform 0.25s;
-        }
-        .work-card:hover {
-            box-shadow: 0 12px 40px rgba(0,0,0,0.1);
-            transform: translateY(-3px);
-        }
-
-        .work-mockup {
-            background: #0d1117;
-            height: 220px;
+            position: relative;
             display: flex;
             align-items: center;
             justify-content: center;
-            padding: 24px;
-            position: relative;
-            overflow: hidden;
         }
-        .work-mockup::before {
-            content: '';
-            position: absolute;
-            inset: 0;
-            background: radial-gradient(circle at 60% 40%, rgba(234,88,12,0.12) 0%, transparent 65%);
-        }
-
-        .work-mockup-inner {
-            background: #161b22;
-            border: 1px solid rgba(255,255,255,0.08);
-            border-radius: 12px;
+        .ledger-brand img {
             width: 100%;
             height: 100%;
+            display: block;
+        }
+        .ledger-brand--maqam {
+            background: #101625;
+            border-color: rgba(212, 175, 55, 0.28);
+        }
+        .ledger-brand--maqam img {
+            object-fit: cover;
+            object-position: center;
+        }
+        .ledger-brand--engaz {
+            background: #ffffff;
+            padding: 14px 20px;
+        }
+        .ledger-brand--engaz img {
+            object-fit: contain;
+        }
+        .ledger-brand--sally {
+            background: #f1f5f9;
+        }
+        .ledger-brand--sally img {
+            object-fit: cover;
+            object-position: center 14%;
+        }
+        .ledger-brand--insight {
+            background: #0f172a;
+        }
+        .ledger-brand--insight img {
+            object-fit: cover;
+            object-position: top center;
+        }
+
+        .ledger-body {
+            min-width: 0;
+        }
+        .ledger-title,
+        .ledger-desc,
+        .campaign-drawer-body span {
+            overflow-wrap: anywhere;
+        }
+        .ledger-meta {
             display: flex;
-            flex-direction: column;
-            padding: 14px;
-            gap: 8px;
-            position: relative;
-            z-index: 1;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 8px 10px;
+            margin-bottom: 10px;
         }
-
-        .mockup-bar {
-            height: 8px;
-            border-radius: 4px;
-            background: rgba(255,255,255,0.08);
-        }
-        .mockup-bar.accent { background: rgba(234,88,12,0.5); width: 55%; }
-        .mockup-bar.short { width: 38%; }
-        .mockup-bar.full { width: 90%; }
-
-        .mockup-grid {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 6px;
-            flex: 1;
-        }
-        .mockup-cell {
-            background: rgba(255,255,255,0.04);
-            border-radius: 6px;
-            border: 1px solid rgba(255,255,255,0.06);
-        }
-        .mockup-cell.accent-cell { background: rgba(234,88,12,0.12); border-color: rgba(234,88,12,0.2); }
-
-        .work-info {
-            padding: 20px 22px 22px;
-        }
-
-        .work-tag {
-            display: inline-block;
-            font-size: 10.5px;
-            font-weight: 700;
-            letter-spacing: 0.7px;
-            text-transform: uppercase;
-            color: var(--accent);
-            margin-bottom: 8px;
-        }
-
-        .work-title {
+        .ledger-index {
             font-family: var(--font-en);
-            font-size: 17px;
-            font-weight: 700;
-            color: var(--text-dark);
-            margin-bottom: 7px;
-            line-height: 1.3;
+            font-size: 13px;
+            font-weight: 800;
+            color: var(--accent);
+            font-variant-numeric: tabular-nums;
         }
-        body[lang="ar"] .work-title { font-family: var(--font-ar); font-size: 15px; }
-
-        .work-desc {
-            font-size: 13.5px;
-            color: var(--text-muted);
-            line-height: 1.65;
-            margin-bottom: 16px;
-        }
-
-        .btn-work {
+        .ledger-status {
             display: inline-flex;
             align-items: center;
             gap: 6px;
+            font-size: 11px;
+            font-weight: 700;
+            padding: 3px 10px;
+            border-radius: 999px;
+            border: 1px solid transparent;
+        }
+        .status-active {
+            background: rgba(16, 185, 129, 0.1);
+            color: #047857;
+            border-color: rgba(16, 185, 129, 0.28);
+        }
+        html[data-theme="dark"] .status-active {
+            color: #34d399;
+        }
+        .status-past {
+            background: rgba(100, 116, 139, 0.1);
+            color: var(--text-mid);
+            border-color: var(--border);
+        }
+        .status-tech {
+            background: rgba(14, 116, 144, 0.1);
+            color: #0e7490;
+            border-color: rgba(14, 116, 144, 0.25);
+        }
+        html[data-theme="dark"] .status-tech {
+            color: #38bdf8;
+        }
+        .ledger-scope {
+            font-size: 11.5px;
+            font-weight: 700;
+            color: var(--text-muted);
+        }
+
+        .ledger-title {
+            font-family: var(--font-en);
+            font-size: 19px;
+            font-weight: 800;
+            color: var(--text-dark);
+            line-height: 1.35;
+            margin-bottom: 8px;
+        }
+        body[lang="ar"] .ledger-title {
+            font-family: var(--font-ar);
+            font-size: 17.5px;
+        }
+
+        .ledger-desc {
+            font-size: 13.5px;
+            color: var(--text-muted);
+            line-height: 1.72;
+            margin-bottom: 14px;
+        }
+
+        .campaign-drawer {
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            background: var(--bg-surface);
+            margin-bottom: 14px;
+            overflow: hidden;
+        }
+        .campaign-drawer summary {
+            padding: 9px 14px;
+            font-size: 12px;
+            font-weight: 700;
+            color: var(--text-dark);
+            cursor: pointer;
+            list-style: none;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            user-select: none;
+        }
+        .campaign-drawer summary::-webkit-details-marker { display: none; }
+        .campaign-drawer summary::after {
+            content: '+';
+            font-family: var(--font-en);
+            font-size: 15px;
+            font-weight: 800;
+            color: var(--accent);
+        }
+        .campaign-drawer[open] summary::after {
+            content: '−';
+        }
+        .campaign-drawer-body {
+            padding: 10px 14px 12px;
+            border-top: 1px solid var(--border);
             font-size: 12.5px;
+            color: var(--text-mid);
+            line-height: 1.65;
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+
+        .ledger-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            align-items: center;
+        }
+        .ledger-action-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 12px;
             font-weight: 700;
             color: var(--text-dark);
             background: #f3f4f6;
-            padding: 7px 16px;
+            border: 1px solid var(--border);
+            padding: 7px 14px;
             border-radius: 999px;
             transition: all 0.2s;
         }
-        .btn-work:hover {
+        .ledger-action-btn:hover {
             background: var(--accent);
-            color: #fff;
+            border-color: var(--accent);
+            color: #ffffff;
+        }
+        .ledger-action-btn.primary {
+            background: var(--accent);
+            border-color: var(--accent);
+            color: #ffffff;
+        }
+        .ledger-action-btn.primary:hover {
+            background: var(--accent-dark);
+            border-color: var(--accent-dark);
+        }
+
+        .ledger-kpis {
+            min-width: 0;
+            border-inline-start: 1px solid var(--border);
+            padding-inline-start: 22px;
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+        }
+        .ledger-kpi {
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+        }
+        .ledger-kpi-value {
+            font-family: var(--font-en);
+            font-size: 20px;
+            font-weight: 800;
+            color: var(--accent);
+            font-variant-numeric: tabular-nums;
+            line-height: 1.15;
+            direction: ltr;
+            text-align: start;
+        }
+        html[dir="rtl"] .ledger-kpi-value,
+        body[lang="ar"] .ledger-kpi-value {
+            direction: rtl;
+            unicode-bidi: plaintext;
+            text-align: right;
+        }
+        .ledger-kpi-label {
+            font-size: 11.5px;
+            font-weight: 600;
+            color: var(--text-muted);
+            line-height: 1.4;
         }
 
         /* ===================================================
-           4. BLOGS GRID
+           4. BLOGS GRID (2x2 Pure Playbooks & Articles)
         =================================================== */
         .blog-grid {
             display: grid;
-            grid-template-columns: repeat(3, 1fr);
+            grid-template-columns: repeat(2, 1fr);
             gap: 20px;
         }
 
@@ -1041,7 +1219,7 @@
         }
 
         .blog-thumb {
-            height: 170px;
+            height: 205px;
             background: #f1f5f9;
             display: flex;
             align-items: center;
@@ -1053,6 +1231,7 @@
             width: 100%;
             height: 100%;
             object-fit: cover;
+            object-position: center 3%;
         }
         .blog-thumb-placeholder {
             width: 100%;
@@ -1172,118 +1351,7 @@
         }
 
         /* ===================================================
-           7. CASE STUDIES SECTION
-        =================================================== */
-        .case-grid {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 20px;
-        }
-
-        .case-card { display: flex; flex-direction: column;
-            border: 1px solid var(--border);
-            border-radius: 20px;
-            overflow: hidden;
-            transition: box-shadow 0.25s, transform 0.25s;
-        }
-        .case-card:hover {
-            box-shadow: 0 12px 40px rgba(0,0,0,0.1);
-            transform: translateY(-2px);
-        }
-
-        .case-visual { background: #0d1117; width: 100%; height: 200px; display: flex;
-            align-items: center;
-            justify-content: center;
-            padding: 30px;
-            position: relative;
-        }
-        .case-visual::before {
-            content: '';
-            position: absolute;
-            inset: 0;
-            background: radial-gradient(circle at 50% 50%, rgba(234,88,12,0.18) 0%, transparent 70%);
-        }
-
-        .case-emoji {
-            font-size: 52px;
-            position: relative;
-            z-index: 1;
-        }
-
-        .case-body {
-            padding: 28px 30px;
-        }
-
-        .case-tag {
-            display: inline-block;
-            font-size: 10.5px;
-            font-weight: 700;
-            letter-spacing: 0.7px;
-            text-transform: uppercase;
-            color: var(--accent);
-            margin-bottom: 9px;
-        }
-
-        .case-title {
-            font-family: var(--font-en);
-            font-size: 19px;
-            font-weight: 800;
-            color: var(--text-dark);
-            margin-bottom: 10px;
-            line-height: 1.3;
-        }
-        body[lang="ar"] .case-title { font-family: var(--font-ar); font-size: 17px; }
-
-        .case-desc {
-            font-size: 13.5px;
-            color: var(--text-muted);
-            line-height: 1.7;
-            margin-bottom: 20px;
-        }
-
-        .case-stats {
-            display: flex;
-            gap: 24px;
-            margin-bottom: 20px;
-            flex-wrap: wrap;
-        }
-
-        .case-stat {
-            display: flex;
-            flex-direction: column;
-            gap: 2px;
-        }
-
-        .case-stat-value {
-            font-family: var(--font-en);
-            font-size: 20px;
-            font-weight: 800;
-            color: var(--accent);
-        }
-
-        .case-stat-label {
-            font-size: 11px;
-            color: var(--text-muted);
-            font-weight: 600;
-        }
-        body[lang="ar"] .case-stat-label { font-family: var(--font-ar); }
-
-        .btn-case {
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-            font-size: 13px;
-            font-weight: 700;
-            color: var(--text-dark);
-            background: #f3f4f6;
-            padding: 9px 18px;
-            border-radius: 999px;
-            transition: all 0.2s;
-        }
-        .btn-case:hover { background: var(--accent); color: #fff; }
-
-        /* ===================================================
-           8. FOOTER
+           7. FOOTER
         =================================================== */
         .site-footer {
             padding: 36px 52px;
@@ -1335,6 +1403,23 @@
         /* ===================================================
            RESPONSIVE
         =================================================== */
+        @media (max-width: 1060px) {
+            .ledger-row {
+                grid-template-columns: 200px minmax(0, 1fr);
+                gap: 20px 24px;
+            }
+            .ledger-kpis {
+                grid-column: 1 / -1;
+                border-inline-start: none;
+                padding-inline-start: 0;
+                border-top: 1px dashed var(--border);
+                padding-top: 16px;
+                display: grid;
+                grid-template-columns: repeat(3, minmax(0, 1fr));
+                gap: 14px;
+            }
+        }
+
         @media (max-width: 900px) {
             .hero-nav { padding: 22px 24px; }
             .hero-bottom { padding: 0 28px 38px; flex-direction: column; align-items: flex-start; gap: 14px; }
@@ -1343,7 +1428,7 @@
             .nav-links { display: none; }
             .mobile-nav-btn { display: inline-flex !important; }
 
-            .section-row { grid-template-columns: 1fr; }
+            .section-row { grid-template-columns: minmax(0, 1fr); }
             .section-sidebar {
                 padding: 24px 26px 0;
                 border-right: none;
@@ -1352,16 +1437,44 @@
             body[lang="ar"] .section-sidebar { border-left: none; border-bottom: 1px solid var(--border); }
             .sidebar-badge { writing-mode: horizontal-tb; transform: none; }
             body[lang="ar"] .sidebar-badge { transform: none; }
-            .section-main { padding: 28px 26px 40px; }
+            .section-main { min-width: 0; padding: 28px 22px 40px; }
+            .section-heading-row { flex-wrap: wrap; margin-bottom: 24px; }
 
-            .work-grid, .services-grid { grid-template-columns: 1fr; }
-            .blog-grid { grid-template-columns: 1fr; }
-            .case-card { grid-template-columns: 1fr; }
-            .case-visual { height: 180px; }
+            .services-grid, .blog-grid { grid-template-columns: 1fr; }
             .record-item { grid-template-columns: 1fr auto; row-gap: 6px; }
             .record-desc { display: block; grid-column: 1 / -1; font-size: 12.5px; opacity: 0.85; margin-top: 2px; }
 
             .site-footer { padding: 24px 26px; flex-direction: column; align-items: flex-start; gap: 14px; }
+        }
+
+        @media (max-width: 680px) {
+            .section-main {
+                padding: 24px 18px 34px;
+            }
+            .ledger-controls {
+                gap: 14px;
+            }
+            .ledger-row {
+                grid-template-columns: minmax(0, 1fr);
+                gap: 16px;
+                padding: 24px 0;
+            }
+            .ledger-brand {
+                height: 175px;
+            }
+            .ledger-kpis {
+                grid-template-columns: repeat(3, minmax(0, 1fr));
+                gap: 8px;
+            }
+            .ledger-kpi {
+                min-width: 0;
+            }
+            .ledger-kpi-value {
+                font-size: 16px;
+            }
+            .ledger-kpi-label {
+                font-size: 11px;
+            }
         }
 
         /* Mobile Drawer */
@@ -1563,7 +1676,7 @@
                     <button type="button" id="btn-en">EN</button>
                 </div>
 
-                <a href="https://wa.me/201091642566" target="_blank" rel="noopener" class="btn-contact" data-ar="تواصل معي" data-en="Contact Me">
+                <a href="https://wa.me/201091642566" target="_blank" rel="noopener" class="btn-contact">
                     <span data-ar="تواصل معي" data-en="Contact Me">تواصل معي</span>
                     <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 20 20" width="14" height="14"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 10h12M10 4l6 6-6 6"/></svg>
                 </a>
@@ -1619,7 +1732,7 @@
                 <p class="hero-tagline" id="hero-subheadline" data-ar="عمرو وليد (Amr Waled) — Growth Marketer & Performance Media Buyer. أساعد الشركات والمشروعات عالية القيمة تحسّن اكتساب العملاء ومتابعتهم، من الهوك الإعلاني حتى نتيجة البيع وأنظمة الـ CRM لمنع تسريب الليدات." data-en="Amr Waled — Growth Marketer & Performance Media Buyer. Helping high-value companies turn paid traffic into verifiable revenue through targeted acquisition and custom CRM systems.">
                     عمرو وليد (Amr Waled) — Growth Marketer & Performance Media Buyer. أساعد الشركات والمشروعات عالية القيمة تحسّن اكتساب العملاء ومتابعتهم، من الهوك الإعلاني حتى نتيجة البيع وأنظمة الـ CRM لمنع تسريب الليدات.
                 </p>
-                <a href="https://wa.me/201091642566?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D9%8A%D8%A7%20%D8%B9%D9%85%D8%B1%D9%88%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A8%20%D8%A3%D8%AE%D8%AF%20%D8%B1%D8%A3%D9%8A%D9%83%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A8%D9%8A%D8%B2%D9%86%D8%B3%20%D9%85%D9%88%D8%AF%D9%8A%D9%84%20%D9%88%D9%85%D8%B3%D8%A7%D8%B1%20%D8%A7%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%86%D8%A7%D8%AA%20%D9%88%D8%A7%D9%84%D9%85%D8%A8%D9%8A%D8%B9%D8%A7%D8%AA%20%D9%81%D9%8A%20%D8%B4%D8%B1%D9%83%D8%AA%D9%8A." target="_blank" rel="noopener" class="hero-cta-btn" data-ar="خد رأيي في البيزنس موديل ومسارك مجاناً 💬" data-en="Get Free Business Model Feedback 💬">
+                <a href="https://wa.me/201091642566?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D9%8A%D8%A7%20%D8%B9%D9%85%D8%B1%D9%88%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A8%20%D8%A3%D8%AE%D8%AF%20%D8%B1%D8%A3%D9%8A%D9%83%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A8%D9%8A%D8%B2%D9%86%D8%B3%20%D9%85%D9%88%D8%AF%D9%8A%D9%84%20%D9%88%D9%85%D8%B3%D8%A7%D8%B1%20%D8%A7%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%86%D8%A7%D8%AA%20%D9%88%D8%A7%D9%84%D9%85%D8%A8%D9%8A%D8%B9%D8%A7%D8%AA%20%D9%81%D9%8A%20%D8%B4%D8%B1%D9%83%D8%AA%D9%8A." target="_blank" rel="noopener" class="hero-cta-btn">
                     <span data-ar="خد رأيي في البيزنس موديل ومسارك مجاناً 💬" data-en="Get Free Business Model Feedback 💬">خد رأيي في البيزنس موديل ومسارك مجاناً 💬</span>
                 </a>
             </div>
@@ -1630,170 +1743,200 @@
 
 
     <!-- ===================================================
-         2. WORK SHOWCASE
+         2. UNIFIED EDITORIAL CASE ARCHIVE (SEPARATED ENTITIES)
     =================================================== -->
+    <div id="case-studies" style="position:relative;top:-24px;height:0;overflow:hidden;" aria-hidden="true"></div>
     <div class="section-row" id="work">
         <div class="section-sidebar">
             <span class="sidebar-badge">
                 <span class="dot"></span>
-                <span data-ar="أبرز الأعمال" data-en="WORK SHOWCASE">أبرز الأعمال</span>
+                <span data-ar="سجل الأعمال والنتائج" data-en="CASE ARCHIVE">سجل الأعمال والنتائج</span>
             </span>
         </div>
         <div class="section-main">
-            <div class="section-heading-row">
-                <h2 class="section-title" data-ar="مشاريع اشتغلت عليها." data-en="Projects I Built.">مشاريع اشتغلت عليها.</h2>
-                <a href="#case-studies" class="btn-view-all" data-ar="كل الأعمال" data-en="All Work">
-                    <span data-ar="كل الأعمال" data-en="All Work">كل الأعمال</span>
+            <div class="section-heading-row" style="margin-bottom:20px;">
+                <h2 class="section-title" data-ar="4 تجارب مستقلة: إطلاقات، حملات، وأنظمة." data-en="4 Distinct Tracks: Launches, Campaigns &amp; Systems.">4 تجارب مستقلة: إطلاقات، حملات، وأنظمة.</h2>
+                <a href="/systems" class="btn-view-all">
+                    <span data-ar="الأنظمة المشحونة" data-en="Shipped Systems">الأنظمة المشحونة</span>
                     <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 20 20"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 10h12M10 4l6 6-6 6"/></svg>
                 </a>
             </div>
 
-            <div class="work-grid">
-
-                <!-- Card 3: Engaz Developments CRM & Marketing -->
-                <div class="work-card">
-                    <div class="work-mockup" style="background:#0c1322;padding:0;overflow:hidden;height:180px;display:flex;align-items:center;justify-content:center;">
-                        <img src="engaz-crm-preview.jpg" width="800" height="450" loading="lazy" decoding="async" alt="سيستم CRM ومتابعة مبيعات شركة إنجاز للتطوير العقاري" style="width:100%;height:100%;object-fit:cover;object-position:top;">
-                    </div>
-                    <div class="work-info">
-                        <span class="work-tag" data-ar="مدير تسويق | ميتا أدز | سيستم CRM" data-en="Marketing Director | Meta Ads | Custom CRM">مدير تسويق | ميتا أدز | سيستم CRM</span>
-                        <h3 class="work-title" data-ar="إنجاز للتطوير العقاري — إدارة التسويق وبناء سيستم الـ CRM" data-en="Engaz Developments — Marketing Leadership & Proprietary CRM">إنجاز للتطوير العقاري — إدارة التسويق وبناء سيستم الـ CRM</h3>
-                        <p class="work-desc" data-ar="مدير تسويق في إنجاز — حملات Meta بـ CPL 11.7 جنيه، مليون+ مشاهدة، وسيستم CRM متكامل أوقف تسريب الليدات وحقق مبيعات 2.5 مليون جنيه." data-en="Marketing Director at Engaz — Meta campaigns at 11.7 EGP CPL, 1M+ views, and a proprietary CRM stopping lead leakage and driving 2.5M EGP sales.">مدير تسويق في إنجاز — حملات Meta بـ CPL 11.7 جنيه، مليون+ مشاهدة، وسيستم CRM متكامل أوقف تسريب الليدات وحقق مبيعات 2.5 مليون جنيه.</p>
-                        <a href="/engaz-case-study" class="btn-work" data-ar="اقرأ دراسة الحالة ←" data-en="Read Case Study →">اقرأ دراسة الحالة ←</a>
-                    </div>
-                </div>
-
-                <!-- Card 4: Maqam -->
-                <div class="work-card">
-                    <div class="work-mockup" style="background:#0b1b32;padding:0;overflow:hidden;height:180px;display:flex;align-items:center;justify-content:center;">
-                        <img src="maqam-media-buyer-preview.jpg" width="800" height="450" loading="lazy" decoding="async" alt="هندسة حملات الميديا باينج وإعلانات ميتا لشركة مقام" style="width:100%;height:100%;object-fit:cover;object-position:center;">
-                    </div>
-                    <div class="work-info">
-                        <span class="work-tag" data-ar="ميديا باينج متقدم" data-en="Performance Media Buying">ميديا باينج متقدم</span>
-                        <h3 class="work-title" data-ar="هندسة الحملات والميديا باينج بـ Maqam" data-en="Performance Media Buying at Maqam">هندسة الحملات والميديا باينج بـ Maqam</h3>
-                        <p class="work-desc" data-ar="إدارة حملات إعلانية ممولة (ميديا باينج) لشركة مقام عن بُعد، بهندسة شرائح دقيقة وتتبع التحويلات لتحقيق أقصى عائد على الإنفاق الإعلاني." data-en="Performance media buying and campaign architecture for Maqam, engineering precision audience funnels and maximizing ROAS.">إدارة حملات إعلانية ممولة (ميديا باينج) لشركة مقام عن بُعد، بهندسة شرائح دقيقة وتتبع التحويلات لتحقيق أقصى عائد على الإنفاق الإعلاني.</p>
-                        <a href="/media-buyer-ai-playbook" class="btn-work" data-ar="بلاي بوك الحملات ←" data-en="Campaign Playbook →">بلاي بوك الحملات ←</a>
-                    </div>
-                </div>
-
-                <!-- Card 5: Sally Salem -->
-                <div class="work-card">
-                    <div class="work-mockup" style="background:#0d1117;padding:0;overflow:hidden;height:180px;display:flex;align-items:center;justify-content:center;">
-                        <img src="sally-salem-preview.jpg" width="800" height="450" loading="lazy" decoding="async" alt="استراتيجية نمو وأدوات ويب تفاعلية د. سالي سالم" style="width:100%;height:100%;object-fit:cover;object-position:center;">
-                    </div>
-                    <div class="work-info">
-                        <span class="work-tag" data-ar="نمو عضوي | أتمتة | أدوات ويب تفاعلية" data-en="Organic Growth | Automation | Web Tools">نمو عضوي | أتمتة | أدوات ويب تفاعلية</span>
-                        <h3 class="work-title" data-ar="منظومة النمو والأدوات التفاعلية مع د. سالي سالم" data-en="Organic Growth &amp; Interactive Funnel with Dr. Sally Salem">منظومة النمو والأدوات التفاعلية مع د. سالي سالم</h3>
-                        <p class="work-desc" data-ar="استراتيجية محتوى وأوتوميشن DM وبناء 9 أدوات ويب تفاعلية (بوصلة مشاعر الأم + 8 أدوات متابعة)، حققت +1,021,954 مشاهدة أورجانيك على فيسبوك بصفر إعلانات، و64 ألف نقرة، ومجتمع +191 أم على واتساب." data-en="Content engine, DM automation &amp; 9 interactive web tools achieving 1,021,954+ organic Facebook views (0 ad spend), 64,007 clicks &amp; a 191+ moms WhatsApp community.">استراتيجية محتوى وأوتوميشن DM وبناء 9 أدوات ويب تفاعلية (بوصلة مشاعر الأم + 8 أدوات متابعة)، حققت +1,021,954 مشاهدة أورجانيك على فيسبوك بصفر إعلانات، و64 ألف نقرة، ومجتمع +191 أم على واتساب.</p>
-                        <a href="#case-studies" class="btn-work" data-ar="تفاصيل النتائج ←" data-en="Results Details →">تفاصيل النتائج ←</a>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </div>
-
-
-    <!-- ===================================================
-         3. CASE STUDIES
-    =================================================== -->
-    <div class="section-row" id="case-studies">
-        <div class="section-sidebar">
-            <span class="sidebar-badge">
-                <span class="dot"></span>
-                <span data-ar="دراسات حالة" data-en="CASE STUDIES">دراسات حالة</span>
-            </span>
-        </div>
-        <div class="section-main">
-            <div class="section-heading-row">
-                <h2 class="section-title" data-ar="نتائج حقيقية، أرقام موثقة." data-en="Real Results, Documented Numbers.">نتائج حقيقية، أرقام موثقة.</h2>
+            <div class="ledger-controls" role="tablist" aria-label="تصنيف الأعمال">
+                <button type="button" class="ledger-filter-btn active" onclick="filterWork('all', this)" data-ar="الكل (4)" data-en="All Tracks (4)">الكل (4)</button>
+                <button type="button" class="ledger-filter-btn" onclick="filterWork('marketing', this)" data-ar="حملات وميديا باينج (3)" data-en="Campaigns &amp; Growth (3)">حملات وميديا باينج (3)</button>
+                <button type="button" class="ledger-filter-btn" onclick="filterWork('systems', this)" data-ar="أنظمة ويب و CRM (3)" data-en="Systems &amp; Web (3)">أنظمة ويب و CRM (3)</button>
             </div>
 
-            <div class="case-grid">
+            <div class="ledger-list">
 
-                <!-- Case 1 -->
-                <div class="case-card">
-                    <div class="case-visual" style="height:200px;padding:0;overflow:hidden;background:#0d1117;">
-                        <img src="engaz-crm-preview.jpg" width="800" height="450" loading="lazy" decoding="async" alt="دراسة حالة شركة إنجاز العقارية وسيستم الـ CRM" style="width:100%;height:100%;object-fit:cover;object-position:top;">
+                <!-- 01: MAQAM (Active Launch Role) -->
+                <article class="ledger-row" data-cat="marketing">
+                    <div class="ledger-brand ledger-brand--maqam">
+                        <img src="maqam-logo.jpg" width="900" height="397" decoding="async" alt="شعار شركة مقام MAQAM — مفاتيح وبرايز كهربائية بريميوم">
                     </div>
-                    <div class="case-body">
-                        <span class="case-tag" data-ar="عقارات | CRM | إعلانات" data-en="Real Estate | CRM | Ads">عقارات | CRM | إعلانات</span>
-                        <h3 class="case-title" data-ar="إنجاز للتطوير العقاري — من فوضى الواتساب إلى نظام مبيعات حقيقي" data-en="Engaz Developments — From WhatsApp Chaos to Real Sales System">إنجاز للتطوير العقاري — من فوضى الواتساب إلى نظام مبيعات حقيقي</h3>
-                        <p class="case-desc" data-ar="كنا بنستلم ليدات على واتساب ومفيش نظام بيتابعها. الليد ييجي وييضيع. بنيت CRM مخصص من الصفر بدل ما ندفع اشتراك شهري." data-en="Leads were coming via WhatsApp with no tracking system. A lead would come in and disappear. I built a custom CRM from scratch instead of paying for a monthly SaaS subscription.">كنا بنستلم ليدات على واتساب ومفيش نظام بيتابعها. الليد ييجي وييضيع. بنيت CRM مخصص من الصفر بدل ما ندفع اشتراك شهري.</p>
-                        <div class="case-stats">
-                            <div class="case-stat">
-                                <span class="case-stat-value">+2.5M</span>
-                                <span class="case-stat-label" data-ar="جنيه مبيعات / 1000 جنيه إنفاق" data-en="EGP Sales per 1k EGP Spend">جنيه مبيعات / 1000 جنيه إنفاق</span>
-                            </div>
-                            <div class="case-stat">
-                                <span class="case-stat-value">11.7</span>
-                                <span class="case-stat-label" data-ar="جنيه تكلفة الليد" data-en="EGP Cost Per Lead">جنيه تكلفة الليد</span>
-                            </div>
-                            <div class="case-stat">
-                                <span class="case-stat-value">1M+</span>
-                                <span class="case-stat-label" data-ar="مشاهدة" data-en="Views">مشاهدة</span>
-                            </div>
-                        </div>
-                        <a href="/engaz-case-study" class="btn-case" data-ar="اقرأ الدراسة كاملة ←" data-en="Read Full Case Study →">اقرأ الدراسة كاملة ←</a>
-                    </div>
-                </div>
 
-                <!-- Case 2 -->
-                <div class="case-card">
-                    <div class="case-visual" style="height:200px;padding:0;overflow:hidden;background:#0d1117;">
-                        <img src="insight-clinic-preview.jpg" width="800" height="450" loading="lazy" decoding="async" alt="دراسة حالة عيادة إنسايت وسيستم إدارة المرضى" style="width:100%;height:100%;object-fit:cover;object-position:center;">
-                    </div>
-                    <div class="case-body">
-                        <span class="case-tag" data-ar="طب | سوشيال ميديا | اكتساب عملاء" data-en="Medical | Social Media | Acquisition">طب | سوشيال ميديا | اكتساب عملاء</span>
-                        <h3 class="case-title" data-ar="عيادة إنسايت — إدارة الحسابات واستراتيجية التسويق" data-en="Insight Clinic — Accounts Management & Marketing Strategy">عيادة إنسايت — إدارة الحسابات واستراتيجية التسويق</h3>
-                        <p class="case-desc" data-ar="إشراف وإدارة كاملة لحسابات السوشيال ميديا للعيادة، مع تصميم وتنفيذ استراتيجية اكتساب عملاء رقمية تناسب طبيعة الجمهور الطبي في طنطا وتدعم السمعة الرقمية." data-en="Full supervision and management of the clinic's social media accounts, alongside designing and executing a digital patient acquisition strategy tailored to Tanta's medical audience.">إشراف وإدارة كاملة لحسابات السوشيال ميديا للعيادة، مع تصميم وتنفيذ استراتيجية اكتساب عملاء رقمية تناسب طبيعة الجمهور الطبي في طنطا وتدعم السمعة الرقمية.</p>
-                        <div class="case-stats">
-                            <div class="case-stat">
-                                <span class="case-stat-value">5.0★</span>
-                                <span class="case-stat-label" data-ar="Google Business" data-en="Google Business">Google Business</span>
-                            </div>
-                            <div class="case-stat">
-                                <span class="case-stat-value">طبي</span>
-                                <span class="case-stat-label" data-ar="تسويق متخصص" data-en="Niche Marketing">تسويق متخصص</span>
-                            </div>
+                    <div class="ledger-body">
+                        <div class="ledger-meta">
+                            <span class="ledger-index">01</span>
+                            <span class="ledger-status status-active" data-ar="● دور حالي • نوفمبر 2026 – الآن" data-en="● Active Role • Nov 2026 – Present">● دور حالي • نوفمبر 2026 – الآن</span>
+                            <span class="ledger-scope" data-ar="إدارة التسويق والميديا باينج • Launch" data-en="Marketing &amp; Media Buying Lead • Launch">إدارة التسويق والميديا باينج • Launch</span>
                         </div>
-                        <div style="display:flex;gap:10px;flex-wrap:wrap;">
-                            <a href="/insight-clinic-case-study" class="btn-case" data-ar="اقرأ دراسة الحالة ←" data-en="Read Case Study →">اقرأ دراسة الحالة ←</a>
-                            <a href="https://insight-clinic-app.vercel.app" target="_blank" rel="noopener" class="btn-case" data-ar="شوف التطبيق الحي ↗" data-en="View Live App ↗">شوف التطبيق الحي ↗</a>
-                        </div>
-                    </div>
-                </div>
+                        <h3 class="ledger-title" data-ar="مقام (MAQAM) — قيادة حملة الإطلاق والانتشار البريميوم" data-en="MAQAM — Launch Campaign &amp; Premium Brand Rollout">مقام (MAQAM) — قيادة حملة الإطلاق والانتشار البريميوم</h3>
+                        <p class="ledger-desc" data-ar="إدارة التسويق والميديا باينج لعلامة مقام (مفاتيح وبرايز كهربائية بريميوم) خلال مرحلة الإطلاق الميداني والرقمي («مقامك عالي») على Meta و TikTok؛ لبناء طلب التجار والموزعين (B2B Pull) وتكوين جمهور متفاعل استعداداً للإطلاق الرسمي في 7 ديسمبر وإطلاق تطبيق التجار والصنايعية." data-en="Leading marketing and paid media buying for MAQAM (premium electrical switches &amp; sockets) through its Phase 1 Launch (&quot;Maqamak Aali&quot;) on Meta &amp; TikTok — engineering B2B distributor pull and warming high-retention video audiences ahead of the Dec 7 product reveal and trade mobile app rollout.">إدارة التسويق والميديا باينج لعلامة مقام (مفاتيح وبرايز كهربائية بريميوم) خلال مرحلة الإطلاق الميداني والرقمي («مقامك عالي») على Meta و TikTok؛ لبناء طلب التجار والموزعين (B2B Pull) وتكوين جمهور متفاعل استعداداً للإطلاق الرسمي في 7 ديسمبر وإطلاق تطبيق التجار والصنايعية.</p>
 
-                <!-- Case 3 -->
-                <div class="case-card">
-                    <div class="case-visual" style="height:200px;padding:0;overflow:hidden;background:#0d1117;">
-                        <img src="sally-salem-preview.jpg" width="800" height="450" loading="lazy" decoding="async" alt="دراسة حالة نمو حسابات وأدوات د. سالي سالم Color Blue" style="width:100%;height:100%;object-fit:cover;object-position:center;">
-                    </div>
-                    <div class="case-body">
-                        <span class="case-tag" data-ar="نمو عضوي | أتمتة DM | أدوات ويب" data-en="Organic Growth | DM Automation | Web Tools">نمو عضوي | أتمتة DM | أدوات ويب</span>
-                        <h3 class="case-title" data-ar="د. سالي سالم — +1.02 مليون مشاهدة أورجانيك وبناء 9 أدوات تفاعلية" data-en="Dr. Sally Salem — 1.02M+ Organic Views &amp; 9 Interactive Web Tools">د. سالي سالم — +1.02 مليون مشاهدة أورجانيك وبناء 9 أدوات تفاعلية</h3>
-                        <p class="case-desc" data-ar="تحويل المحتوى النفسي لأمهات أطفال التوحد من مجرد ريتش إلى أصل مجتمعي متكامل: 1,021,954 مشاهدة عضوية على فيسبوك بصفر إعلانات، و64,007 نقرة، وأوتوميشن DM، وبناء منظومة أدوات «بوصلة مشاعر الأم» و8 أدوات يومية تفاعلية تقود لمجتمع +191 أم على واتساب." data-en="Turned organic autism parenting content into a full community funnel: 1,021,954 Facebook organic views (0 ad spend), 64,007 clicks, DM automation, and 9 interactive web tools driving a 191+ moms WhatsApp community.">تحويل المحتوى النفسي لأمهات أطفال التوحد من مجرد ريتش إلى أصل مجتمعي متكامل: 1,021,954 مشاهدة عضوية على فيسبوك بصفر إعلانات، و64,007 نقرة، وأوتوميشن DM، وبناء منظومة أدوات «بوصلة مشاعر الأم» و8 أدوات يومية تفاعلية تقود لمجتمع +191 أم على واتساب.</p>
-                        <div class="case-stats">
-                            <div class="case-stat">
-                                <span class="case-stat-value">1.02M+</span>
-                                <span class="case-stat-label" data-ar="مشاهدة أورجانيك FB" data-en="FB Organic Views">مشاهدة أورجانيك FB</span>
+                        <details class="campaign-drawer">
+                            <summary><span data-ar="تفاصيل أرقام الحملة من Ads Manager (حتى 1 ديسمبر 2026)" data-en="Verified Ads Manager Breakdown (Through Dec 1, 2026)">تفاصيل أرقام الحملة من Ads Manager (حتى 1 ديسمبر 2026)</span></summary>
+                            <div class="campaign-drawer-body">
+                                <span data-ar="• حملة الـ Launch الرئيسية (awareness 1st): 282,977 مشاهدة و 238,134+ وصول فريد بمعدل خطف انتباه 55.1% (Hook Rate 3s)." data-en="• Main Launch Campaign (awareness 1st): 282,977 impressions and 238,134+ reach at a 55.1% 3-second Hook Rate.">• حملة الـ Launch الرئيسية (awareness 1st): 282,977 مشاهدة و 238,134+ وصول فريد بمعدل خطف انتباه 55.1% (Hook Rate 3s).</span>
+                                <span data-ar="• جودة الاحتفاظ بالفيديو: 69,984 مشاهدة عميقة 15 ثانية (ThruPlays) بتكلفة 0.074 ج.م، وبناء 57,044+ جمهور متفاعل (50%+ فيديو) جاهز لإعادة الاستهداف." data-en="• Video Retention: 69,984 ThruPlays (15s) at 0.074 EGP/ThruPlay, harvesting 57,044+ 50%-watched viewers for Phase 2 B2B retargeting.">• جودة الاحتفاظ بالفيديو: 69,984 مشاهدة عميقة 15 ثانية (ThruPlays) بتكلفة 0.074 ج.م، وبناء 57,044+ جمهور متفاعل (50%+ فيديو) جاهز لإعادة الاستهداف.</span>
+                                <span data-ar="• البنية التشغيلية: ربط الحساب بمحطة مراقبة لحظية (MAQAM Ad Sentinel) لمتابعة الصرف والـ Hook Rate والـ Creative Fatigue ثانية بثانية." data-en="• Telemetry Stack: Built MAQAM Ad Sentinel (FastAPI + Meta Graph API) for real-time pacing, Hook Rate, and creative fatigue alerts.">• البنية التشغيلية: ربط الحساب بمحطة مراقبة لحظية (MAQAM Ad Sentinel) لمتابعة الصرف والـ Hook Rate والـ Creative Fatigue ثانية بثانية.</span>
                             </div>
-                            <div class="case-stat">
-                                <span class="case-stat-value">64K+</span>
-                                <span class="case-stat-label" data-ar="نقرة حقيقية" data-en="Total Clicks">نقرة حقيقية</span>
-                            </div>
-                            <div class="case-stat">
-                                <span class="case-stat-value">191+</span>
-                                <span class="case-stat-label" data-ar="أم في واتساب" data-en="WhatsApp Moms">أم في واتساب</span>
-                            </div>
-                        </div>
-                        <div style="display: flex; gap: 8px; margin-top: 15px; flex-wrap: wrap;">
-                            <a href="https://sally-ai-tools.vercel.app" target="_blank" rel="noopener" class="btn-case" style="flex:1; min-width: 140px; text-align:center; padding: 0.5rem;" data-ar="بوصلة مشاعر الأم ↗" data-en="Mom Compass App ↗">بوصلة مشاعر الأم ↗</a>
-                            <a href="https://sally-book-tools.vercel.app" target="_blank" rel="noopener" class="btn-case" style="flex:1; min-width: 140px; text-align:center; padding: 0.5rem;" data-ar="حزمة الـ 8 أدوات ↗" data-en="8 Book Tools ↗">حزمة الـ 8 أدوات ↗</a>
-                            <a href="https://www.instagram.com/colorbluesallymohamed" target="_blank" rel="noopener" class="btn-case" style="flex:1; min-width: 120px; text-align:center; padding: 0.5rem; background:#be185d; color:white; border-color:#be185d;" data-ar="حساب انستجرام ↗" data-en="Instagram ↗">حساب انستجرام ↗</a>
+                        </details>
+
+                        <div class="ledger-actions">
+                            <a href="#contact-audit" class="ledger-action-btn primary" data-ar="اطلب خطة Launch مماثلة ←" data-en="Request a Launch Plan →">اطلب خطة Launch مماثلة ←</a>
                         </div>
                     </div>
-                </div>
+
+                    <div class="ledger-kpis">
+                        <div class="ledger-kpi">
+                            <span class="ledger-kpi-value">303.5K+</span>
+                            <span class="ledger-kpi-label" data-ar="إجمالي مشاهدات الإطلاق (Ads)" data-en="Live Launch Impressions">إجمالي مشاهدات الإطلاق (Ads)</span>
+                        </div>
+                        <div class="ledger-kpi">
+                            <span class="ledger-kpi-value">55.1%</span>
+                            <span class="ledger-kpi-label" data-ar="معدل خطف الانتباه (3s Hook)" data-en="3-Second Video Hook Rate">معدل خطف الانتباه (3s Hook)</span>
+                        </div>
+                        <div class="ledger-kpi">
+                            <span class="ledger-kpi-value" data-ar="0.074 ج.م" data-en="0.074 EGP">0.074 ج.م</span>
+                            <span class="ledger-kpi-label" data-ar="تكلفة الـ ThruPlay (70K تقريباً)" data-en="Cost / ThruPlay (~70K Views)">تكلفة الـ ThruPlay (70K تقريباً)</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 02: ENGAZ DEVELOPMENTS (Previous Role — Campaigns + Custom CRM) -->
+                <article class="ledger-row" data-cat="marketing systems">
+                    <div class="ledger-brand ledger-brand--engaz">
+                        <img src="engaz-logo.jpg" width="1254" height="704" decoding="async" alt="الشعار الرسمي لشركة إنجاز للتطوير العقاري Engaz Developments">
+                    </div>
+
+                    <div class="ledger-body">
+                        <div class="ledger-meta">
+                            <span class="ledger-index">02</span>
+                            <span class="ledger-status status-past" data-ar="◆ دور سابق • أبريل – أكتوبر 2026" data-en="◆ Previous Role • Apr – Oct 2026">◆ دور سابق • أبريل – أكتوبر 2026</span>
+                            <span class="ledger-scope" data-ar="مدير تسويق، حملات ممولة، و CRM" data-en="Marketing Manager, Paid Ads &amp; CRM">مدير تسويق، حملات ممولة، و CRM</span>
+                        </div>
+                        <h3 class="ledger-title" data-ar="إنجاز للتطوير العقاري — قيادة التسويق، الحملات الإعلانية، وبناء الـ CRM" data-en="Engaz Developments — Marketing Leadership, Paid Campaigns &amp; Custom CRM">إنجاز للتطوير العقاري — قيادة التسويق، الحملات الإعلانية، وبناء الـ CRM</h3>
+                        <p class="ledger-desc" data-ar="عملت مديراً للتسويق بالشركة في طنطا وبسيون والتجمع الخامس؛ أعدت تموضعها كمطور عقاري مباشر وقدت أكثر من 32 حملة Meta إعلانية بمصروف +61.6 ألف جنيه حققت +1 مليون مشاهدة، وعائد +2.5 مليون جنيه مبيعات لكل 1,000 جنيه إعلانات ببسيون، بجانب برمجة Engaz Custom CRM وتأسيس Google Business بتقييم 5.0 نجوم." data-en="Served as Marketing Manager across Tanta, Basyoun &amp; New Cairo. Repositioned the firm as a direct developer, led 32+ Meta campaigns (61.6K+ EGP spend, 1M+ views, +2.5M EGP sales per 1,000 EGP spend in Basyoun, 11.7 EGP CPL), scripted 9 drone-backed videos, built Engaz Custom CRM across 5 departments (0% lead leakage), and launched EngazDevelopments.com.">عملت مديراً للتسويق بالشركة في طنطا وبسيون والتجمع الخامس؛ أعدت تموضعها كمطور عقاري مباشر وقدت أكثر من 32 حملة Meta إعلانية بمصروف +61.6 ألف جنيه حققت +1 مليون مشاهدة، وعائد +2.5 مليون جنيه مبيعات لكل 1,000 جنيه إعلانات ببسيون، بجانب برمجة Engaz Custom CRM وتأسيس Google Business بتقييم 5.0 نجوم.</p>
+
+                        <details class="campaign-drawer">
+                            <summary><span data-ar="أبرز الحملات الممولة والأنظمة المُسلَّمة في إنجاز" data-en="Verified Engaz Campaigns &amp; Delivered Systems">أبرز الحملات الممولة والأنظمة المُسلَّمة في إنجاز</span></summary>
+                            <div class="campaign-drawer-body">
+                                <span data-ar="• حملة بسيون (فورم ليدز أغسطس): 161 محادثة/ليد واتساب مؤهل بتكلفة 11.70 ج.م فقط + حملة L-sednawy-whatsapp بـ 104 محادثة بتكلفة 7.70 ج.م." data-en="• Basyoun Campaigns: 161 qualified WhatsApp leads at 11.70 EGP CPL, plus 104 conversations on L-sednawy-whatsapp at 7.70 EGP each.">• حملة بسيون (فورم ليدز أغسطس): 161 محادثة/ليد واتساب مؤهل بتكلفة 11.70 ج.م فقط + حملة L-sednawy-whatsapp بـ 104 محادثة بتكلفة 7.70 ج.م.</span>
+                                <span data-ar="• حملات التجمع والمغتربين والإنتاج: كتابة وإخراج 9 سكريبتات فيديو متخصصة + تصوير درون في بيت الوطن التجمع وبسيون + 31,023 تفاعل على Engagement-vid9 بتكلفة 0.04 ج.م." data-en="• New Cairo &amp; Expat Campaigns: Scripted 9 targeted videos with drone production across Beit El-Watan &amp; Basyoun, plus 31,023 engagements on vid9 at 0.04 EGP.">• حملات التجمع والمغتربين والإنتاج: كتابة وإخراج 9 سكريبتات فيديو متخصصة + تصوير درون في بيت الوطن التجمع وبسيون + 31,023 تفاعل على Engagement-vid9 بتكلفة 0.04 ج.م.</span>
+                                <span data-ar="• البنية الرقمية: بناء Engaz Custom CRM (ويب + Electron) لربط 5 إدارات وتقليص تسريب الليدات لـ 0%، مع إطلاق EngazDevelopments.com وتصدر خرائط جوجل بـ 5.0★." data-en="• Systems Delivered: Built Engaz Custom CRM (Web + Electron) connecting 5 departments (0% leakage), launched EngazDevelopments.com, and achieved a 5.0★ Google Business rating.">• البنية الرقمية: بناء Engaz Custom CRM (ويب + Electron) لربط 5 إدارات وتقليص تسريب الليدات لـ 0%، مع إطلاق EngazDevelopments.com وتصدر خرائط جوجل بـ 5.0★.</span>
+                            </div>
+                        </details>
+
+                        <div class="ledger-actions">
+                            <a href="/engaz-case-study" class="ledger-action-btn primary" data-ar="اقرأ دراسة الحالة الكاملة ←" data-en="Read Full Case Study →">اقرأ دراسة الحالة الكاملة ←</a>
+                            <a href="https://engazdevelopments.com" target="_blank" rel="noopener" class="ledger-action-btn">EngazDevelopments.com ↗</a>
+                        </div>
+                    </div>
+
+                    <div class="ledger-kpis">
+                        <div class="ledger-kpi">
+                            <span class="ledger-kpi-value" data-ar="2.5M+" data-en="+2.5M EGP">2.5M+</span>
+                            <span class="ledger-kpi-label" data-ar="ج.م مبيعات / 1,000 إعلانات" data-en="Sales per 1k EGP Ad Spend">ج.م مبيعات / 1,000 إعلانات</span>
+                        </div>
+                        <div class="ledger-kpi">
+                            <span class="ledger-kpi-value" data-ar="11.7 ج.م" data-en="11.7 EGP">11.7 ج.م</span>
+                            <span class="ledger-kpi-label" data-ar="تكلفة الليد ببسيون (161 ليد)" data-en="Lowest Basyoun CPL (161 Leads)">تكلفة الليد ببسيون (161 ليد)</span>
+                        </div>
+                        <div class="ledger-kpi">
+                            <span class="ledger-kpi-value" data-ar="0% تسريب" data-en="0% Leak">0% تسريب</span>
+                            <span class="ledger-kpi-label" data-ar="سيستم CRM يربط 5 إدارات" data-en="Custom CRM Across 5 Teams">سيستم CRM يربط 5 إدارات</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 03: DR. SALLY SALEM (Active Organic Growth + Web Suite) -->
+                <article class="ledger-row" data-cat="marketing systems">
+                    <div class="ledger-brand ledger-brand--sally">
+                        <img src="sally-official.jpg" width="960" height="960" decoding="async" alt="الصورة الرسمية للدكتورة سالي سالم — مبادرة Color Blue">
+                    </div>
+
+                    <div class="ledger-body">
+                        <div class="ledger-meta">
+                            <span class="ledger-index">03</span>
+                            <span class="ledger-status status-active" data-ar="● دور حالي • نمو عضوي وأدوات" data-en="● Active Role • Organic &amp; Tools">● دور حالي • نمو عضوي وأدوات</span>
+                            <span class="ledger-scope" data-ar="نمو عضوي (0 إعلانات) و 9 أدوات ويب" data-en="Organic Growth (0 Ads) &amp; 9 Web Tools">نمو عضوي (0 إعلانات) و 9 أدوات ويب</span>
+                        </div>
+                        <h3 class="ledger-title" data-ar="د. سالي سالم (Color Blue) — نمو عضوي مليونى ومنظومة أدوات تفاعلية" data-en="Dr. Sally Salem (Color Blue) — 1M+ Organic Views &amp; 9 Interactive Tools">د. سالي سالم (Color Blue) — نمو عضوي مليونى ومنظومة أدوات تفاعلية</h3>
+                        <p class="ledger-desc" data-ar="إدارة استراتيجية النمو العضوي ومسار التحويل لمجتمع أمهات أطفال التوحد بصفر إنفاق إعلاني: تحقيق +1,021,954 مشاهدة على فيسبوك (+1.75M عبر المنصات) و64,007 نقرة و4,746.8 ساعة مشاهدة، مع برمجة 9 أدوات ويب تفاعلية (بوصلة مشاعر الأم + 8 أدوات متابعة) وأوتوميشن DM حوّل المتابعات لمجتمع +191 أم على واتساب." data-en="Directing organic growth and interactive funnel architecture for the Color Blue autism moms community at 0 EGP ad spend: 1,021,954+ Facebook views (1.75M+ cross-platform), 64,007 clicks, and 4,746.8 watch hours, paired with 9 interactive web tools (Mom Burnout Compass + 8 daily trackers) and DM automation converting 191+ mothers into WhatsApp.">إدارة استراتيجية النمو العضوي ومسار التحويل لمجتمع أمهات أطفال التوحد بصفر إنفاق إعلاني: تحقيق +1,021,954 مشاهدة على فيسبوك (+1.75M عبر المنصات) و64,007 نقرة و4,746.8 ساعة مشاهدة، مع برمجة 9 أدوات ويب تفاعلية (بوصلة مشاعر الأم + 8 أدوات متابعة) وأوتوميشن DM حوّل المتابعات لمجتمع +191 أم على واتساب.</p>
+
+                        <div class="ledger-actions">
+                            <a href="https://sally-ai-tools.vercel.app" target="_blank" rel="noopener" class="ledger-action-btn primary" data-ar="بوصلة مشاعر الأم ↗" data-en="Mom Compass App ↗">بوصلة مشاعر الأم ↗</a>
+                            <a href="https://sally-book-tools.vercel.app" target="_blank" rel="noopener" class="ledger-action-btn" data-ar="حزمة الـ 8 أدوات ↗" data-en="8 Book Tools ↗">حزمة الـ 8 أدوات ↗</a>
+                            <a href="https://www.facebook.com/ColorBlueSallySalim/" target="_blank" rel="noopener" class="ledger-action-btn" data-ar="صفحة فيسبوك الرسمية ↗" data-en="Official Facebook ↗">صفحة فيسبوك الرسمية ↗</a>
+                        </div>
+                    </div>
+
+                    <div class="ledger-kpis">
+                        <div class="ledger-kpi">
+                            <span class="ledger-kpi-value">1.02M+</span>
+                            <span class="ledger-kpi-label" data-ar="مشاهدة FB (0 ج.م إعلانات)" data-en="Organic FB Views (0 Ad Spend)">مشاهدة FB (0 ج.م إعلانات)</span>
+                        </div>
+                        <div class="ledger-kpi">
+                            <span class="ledger-kpi-value">64,007</span>
+                            <span class="ledger-kpi-label" data-ar="نقرة حقيقية + 4.7K ساعة" data-en="Total Clicks + 4.7K Watch Hrs">نقرة حقيقية + 4.7K ساعة</span>
+                        </div>
+                        <div class="ledger-kpi">
+                            <span class="ledger-kpi-value" data-ar="9 أدوات" data-en="9 Tools">9 أدوات</span>
+                            <span class="ledger-kpi-label" data-ar="ويب تفاعلية + 191+ أم واتساب" data-en="Web Tools + 191+ WhatsApp Moms">ويب تفاعلية + 191+ أم واتساب</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 04: INSIGHT CLINIC (Tech Build ONLY — Zero Marketing Claims) -->
+                <article class="ledger-row" data-cat="systems">
+                    <div class="ledger-brand ledger-brand--insight">
+                        <img src="insight-clinic-preview.jpg" width="1200" height="483" decoding="async" alt="لقطة حية من الموقع التعريفي لعيادة إنسايت — د. جيهان عبدالحميد">
+                    </div>
+
+                    <div class="ledger-body">
+                        <div class="ledger-meta">
+                            <span class="ledger-index">04</span>
+                            <span class="ledger-status status-tech" data-ar="⚙ هندسة أنظمة فقط • بدون تسويق" data-en="⚙ Systems Build Only • No Marketing">⚙ هندسة أنظمة فقط • بدون تسويق</span>
+                            <span class="ledger-scope" data-ar="سيستم عيادات EMR وموقع تعريفي" data-en="Cloud EMR &amp; Clinic Website">سيستم عيادات EMR وموقع تعريفي</span>
+                        </div>
+                        <h3 class="ledger-title" data-ar="عيادة إنسايت (د. جيهان عبدالحميد) — تطوير السيستم الطبي السحابي والموقع" data-en="Insight Clinic (Dr. Gihan Abdelhamid) — Cloud EMR &amp; Public Portal Engineering">عيادة إنسايت (د. جيهان عبدالحميد) — تطوير السيستم الطبي السحابي والموقع</h3>
+                        <p class="ledger-desc" data-ar="مشروع هندسة برمجيات وتطوير أنظمة فقط (لم أتولَّ إدارة التسويق للعيادة): صممت وبرمجت نظام السجلات الطبية المشفر (Encrypted EMR) بصلاحيات دخول PIN للطبيبة والسكرتارية، وتزامن سحابي فوري كل 3 ثوانٍ، وأوتوميشن تأكيد المواعيد عبر واتساب، مع بناء الموقع التعريفي السريع للعيادة بطنطا." data-en="Pure software &amp; web engineering project (no marketing management involved): architected and deployed an encrypted Cloud EMR with role-based PIN access, 3-second real-time sync between reception and exam room, automated WhatsApp booking confirmations, and the fast public clinic portal in Tanta.">مشروع هندسة برمجيات وتطوير أنظمة فقط (لم أتولَّ إدارة التسويق للعيادة): صممت وبرمجت نظام السجلات الطبية المشفر (Encrypted EMR) بصلاحيات دخول PIN للطبيبة والسكرتارية، وتزامن سحابي فوري كل 3 ثوانٍ، وأوتوميشن تأكيد المواعيد عبر واتساب، مع بناء الموقع التعريفي السريع للعيادة بطنطا.</p>
+
+                        <div class="ledger-actions">
+                            <a href="/insight-clinic-case-study" class="ledger-action-btn primary" data-ar="تفاصيل هندسة النظام ←" data-en="System Architecture →">تفاصيل هندسة النظام ←</a>
+                            <a href="https://insight-clinic-app.vercel.app" target="_blank" rel="noopener" class="ledger-action-btn" data-ar="نظام الـ EMR الحي ↗" data-en="Live EMR App ↗">نظام الـ EMR الحي ↗</a>
+                            <a href="https://insight-clinic-public-website.vercel.app" target="_blank" rel="noopener" class="ledger-action-btn" data-ar="الموقع العام ↗" data-en="Public Website ↗">الموقع العام ↗</a>
+                        </div>
+                    </div>
+
+                    <div class="ledger-kpis">
+                        <div class="ledger-kpi">
+                            <span class="ledger-kpi-value">Encrypted</span>
+                            <span class="ledger-kpi-label" data-ar="ملف طبي مشفر بصلاحيات PIN" data-en="Encrypted EMR + PIN Roles">ملف طبي مشفر بصلاحيات PIN</span>
+                        </div>
+                        <div class="ledger-kpi">
+                            <span class="ledger-kpi-value" data-ar="3 ثوانٍ" data-en="3 Sec">3 ثوانٍ</span>
+                            <span class="ledger-kpi-label" data-ar="تزامن لحظي بين الشاشات" data-en="Real-Time Cloud Sync">تزامن لحظي بين الشاشات</span>
+                        </div>
+                        <div class="ledger-kpi">
+                            <span class="ledger-kpi-value" data-ar="2 منصات" data-en="2 Portals">2 منصات</span>
+                            <span class="ledger-kpi-label" data-ar="سيستم EMR + موقع تعريفي" data-en="EMR App + Public Website">سيستم EMR + موقع تعريفي</span>
+                        </div>
+                    </div>
+                </article>
+
             </div>
         </div>
     </div>
@@ -1812,7 +1955,7 @@
         <div class="section-main">
             <div class="section-heading-row">
                 <h2 class="section-title" data-ar="حلول ماركتينج، ميديا باينج، وأنظمة CRM تشتغل فعلاً." data-en="Marketing, Media Buying & CRM Solutions That Actually Work.">حلول ماركتينج، ميديا باينج، وأنظمة CRM تشتغل فعلاً.</h2>
-                <a href="/solutions" class="btn-view-all" data-ar="كل الحلول والخدمات" data-en="All Solutions">
+                <a href="/solutions" class="btn-view-all">
                     <span data-ar="كل الحلول والخدمات" data-en="All Solutions">كل الحلول والخدمات</span>
                     <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 20 20"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 10h12M10 4l6 6-6 6"/></svg>
                 </a>
@@ -1887,29 +2030,29 @@
 
             <div class="record-list">
                 <div class="record-item">
-                    <span class="record-title" data-ar="مبيعات إنجاز — البسيون" data-en="Engaz Sales — Basyoun">مبيعات إنجاز — البسيون</span>
-                    <span class="record-desc" data-ar="+2.5 مليون جنيه مبيعات لكل 1000 جنيه إنفاق إعلاني. حملة عقارية في الغربية." data-en="+2.5M EGP sales per 1,000 EGP ad spend. Real estate campaign in Gharbia Governorate.">+2.5 مليون جنيه مبيعات لكل 1000 جنيه إنفاق إعلاني. حملة عقارية في الغربية.</span>
+                    <span class="record-title" data-ar="إطلاق مقام — MAQAM Launch (حالي)" data-en="MAQAM Brand Launch (Active)">إطلاق مقام — MAQAM Launch (حالي)</span>
+                    <span class="record-desc" data-ar="303.5K+ مشاهدة إعلانية، 69,984 ThruPlay بتكلفة 7.4 قرش، ومعدل خطف انتباه 55.1%." data-en="303.5K+ ad impressions, 69,984 ThruPlays at 0.074 EGP, and a 55.1% 3-second Hook Rate.">303.5K+ مشاهدة إعلانية، 69,984 ThruPlay بتكلفة 7.4 قرش، ومعدل خطف انتباه 55.1%.</span>
                     <span class="record-year">2026</span>
                 </div>
                 <div class="record-item">
-                    <span class="record-title" data-ar="تكلفة الليد على واتساب" data-en="WhatsApp Lead Cost">تكلفة الليد على واتساب</span>
-                    <span class="record-desc" data-ar="11.7 جنيه CPL على حملة واتساب لمشروع عقاري في طنطا." data-en="11.7 EGP CPL on a WhatsApp campaign for a real estate project in Tanta.">11.7 جنيه CPL على حملة واتساب لمشروع عقاري في طنطا.</span>
+                    <span class="record-title" data-ar="مبيعات وحملات إنجاز — بسيون (سابق)" data-en="Engaz Sales &amp; Ads — Basyoun (Previous)">مبيعات وحملات إنجاز — بسيون (سابق)</span>
+                    <span class="record-desc" data-ar="+2.5 مليون جنيه مبيعات لكل 1000 جنيه إعلانات، مع 11.7 جنيه CPL عبر 161 محادثة مؤهلة." data-en="+2.5M EGP sales per 1,000 EGP ad spend, and 11.7 EGP CPL across 161 qualified leads.">+2.5 مليون جنيه مبيعات لكل 1000 جنيه إعلانات، مع 11.7 جنيه CPL عبر 161 محادثة مؤهلة.</span>
+                    <span class="record-year">04–10/2026</span>
+                </div>
+                <div class="record-item">
+                    <span class="record-title" data-ar="سيستم CRM وتصدر Google 5.0★ — إنجاز (سابق)" data-en="Custom CRM &amp; 5.0★ Google — Engaz (Previous)">سيستم CRM وتصدر Google 5.0★ — إنجاز (سابق)</span>
+                    <span class="record-desc" data-ar="بناء CRM يربط 5 إدارات (بديل SaaS بـ $400/شهر) وتأسيس Google Business 5.0 نجوم + 1M+ مشاهدة." data-en="Built a 5-team CRM replacing $400/mo SaaS, achieved 5.0★ Google Business rating &amp; 1M+ views.">بناء CRM يربط 5 إدارات (بديل SaaS بـ $400/شهر) وتأسيس Google Business 5.0 نجوم + 1M+ مشاهدة.</span>
+                    <span class="record-year">04–10/2026</span>
+                </div>
+                <div class="record-item">
+                    <span class="record-title" data-ar="نمو عضوي و 9 أدوات — د. سالي سالم" data-en="Organic Growth &amp; 9 Tools — Dr. Sally Salem">نمو عضوي و 9 أدوات — د. سالي سالم</span>
+                    <span class="record-desc" data-ar="1,021,954+ مشاهدة أورجانيك فيسبوك (0 إعلانات)، 64,007 نقرة، و9 أدوات تفاعلية لمجتمع +191 أم." data-en="1,021,954+ organic Facebook views (0 ad spend), 64,007 clicks, and 9 web tools for 191+ moms.">1,021,954+ مشاهدة أورجانيك فيسبوك (0 إعلانات)، 64,007 نقرة، و9 أدوات تفاعلية لمجتمع +191 أم.</span>
                     <span class="record-year">2026</span>
                 </div>
                 <div class="record-item">
-                    <span class="record-title" data-ar="CRM مخصص في أقل من شهر" data-en="Custom CRM in Under 1 Month">CRM مخصص في أقل من شهر</span>
-                    <span class="record-desc" data-ar="بناء نظام CRM كامل بديل عن SaaS بقيمة 400 دولار شهرياً — أُنجز في أقل من 30 يوم." data-en="Built a full CRM replacing a $400/month SaaS — delivered in under 30 days.">بناء نظام CRM كامل بديل عن SaaS بقيمة 400 دولار شهرياً — أُنجز في أقل من 30 يوم.</span>
-                    <span class="record-year">2025</span>
-                </div>
-                <div class="record-item">
-                    <span class="record-title" data-ar="مليون+ مشاهدة" data-en="1M+ Views">مليون+ مشاهدة</span>
-                    <span class="record-desc" data-ar="مليون مشاهدة عضوية ومدفوعة عبر قنوات إنجاز." data-en="1 million organic and paid views across Engaz channels.">مليون مشاهدة عضوية ومدفوعة عبر قنوات إنجاز.</span>
+                    <span class="record-title" data-ar="سيستم EMR مشفر — عيادة إنسايت (هندسة فقط)" data-en="Encrypted Cloud EMR — Insight Clinic (Tech Only)">سيستم EMR مشفر — عيادة إنسايت (هندسة فقط)</span>
+                    <span class="record-desc" data-ar="تطوير نظام ملفات طبية مشفر بصلاحيات PIN وتزامن 3 ثوانٍ وموقع تعريفي بطنطا (بدون إدارة تسويق)." data-en="Built encrypted EMR with PIN access, 3s cloud sync &amp; clinic portal in Tanta (system engineering only).">تطوير نظام ملفات طبية مشفر بصلاحيات PIN وتزامن 3 ثوانٍ وموقع تعريفي بطنطا (بدون إدارة تسويق).</span>
                     <span class="record-year">2025–2026</span>
-                </div>
-                <div class="record-item">
-                    <span class="record-title" data-ar="Google Business — 5.0 نجوم" data-en="Google Business — 5.0 Stars">Google Business — 5.0 نجوم</span>
-                    <span class="record-desc" data-ar="تحقيق تقييم مثالي 5.0 لعيادة إنسايت في طنطا عبر استراتيجية سمعة رقمية." data-en="Achieved a perfect 5.0 rating for Insight Clinic in Tanta through a digital reputation strategy.">تحقيق تقييم مثالي 5.0 لعيادة إنسايت في طنطا عبر استراتيجية سمعة رقمية.</span>
-                    <span class="record-year">2025</span>
                 </div>
                 <div class="record-item">
                     <span class="record-title" data-ar="Xplore Camp — إيناكتوس طنطا" data-en="Xplore Camp — Enactus Tanta">Xplore Camp — إيناكتوس طنطا</span>
@@ -1934,8 +2077,8 @@
         <div class="section-main">
             <div class="section-heading-row">
                 <h2 class="section-title" data-ar="من مكتبي: أفكار وتحليلات." data-en="From My Desk: Thoughts & Analysis.">من مكتبي: أفكار وتحليلات.</h2>
-                <a href="https://www.linkedin.com/in/amrwaledd/" target="_blank" class="btn-view-all" data-ar="LinkedIn" data-en="LinkedIn">
-                    LinkedIn
+                <a href="https://www.linkedin.com/in/amrwaledd/" target="_blank" class="btn-view-all">
+                    <span data-ar="LinkedIn" data-en="LinkedIn">LinkedIn</span>
                     <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 20 20" width="14" height="14"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 10h12M10 4l6 6-6 6"/></svg>
                 </a>
             </div>
@@ -1988,28 +2131,6 @@
                     </div>
                 </a>
 
-                <a href="/engaz-case-study" class="blog-card" style="position:relative;overflow:hidden;">
-                    <div class="blog-thumb" style="background:linear-gradient(135deg,#1e0902,#4c0519); padding: 0;">
-                        <img src="engaz-crm-preview.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Engaz CRM Case Study — عمرو وليد" style="width: 100%; height: 100%; object-fit: cover;">
-                    </div>
-                    <div class="blog-meta">
-                        <p class="blog-date">2025–2026</p>
-                        <h3 class="blog-title" data-ar="دراسة حالة إنجاز: كيف بنيت CRM من الصفر وغيّر طريقة الشركة" data-en="Engaz Case Study: How I Built a CRM From Scratch That Changed the Company">دراسة حالة إنجاز: كيف بنيت CRM من الصفر وغيّر طريقة الشركة</h3>
-                        <p class="blog-excerpt" data-ar="من فوضى الواتساب لنظام بيتابع كل ليد." data-en="From WhatsApp chaos to a system that tracks every lead.">من فوضى الواتساب لنظام بيتابع كل ليد.</p>
-                    </div>
-                </a>
-
-                <a href="/insight-clinic-case-study" class="blog-card" style="position:relative;overflow:hidden;">
-                    <div class="blog-thumb" style="background:linear-gradient(135deg,#0f172a,#1e3a5f); padding: 0;">
-                        <img src="insight-clinic-preview.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Insight Clinic EMR Case Study — عمرو وليد" style="width: 100%; height: 100%; object-fit: cover;">
-                    </div>
-                    <div class="blog-meta">
-                        <p class="blog-date">2025–2026</p>
-                        <h3 class="blog-title" data-ar="كيف حوّلت عيادة طبية لبيزنس رقمي متكامل في طنطا" data-en="How I Turned a Medical Clinic Into a Full Digital Business in Tanta">كيف حوّلت عيادة طبية لبيزنس رقمي متكامل في طنطا</h3>
-                        <p class="blog-excerpt" data-ar="نظام سحابي + Google 5 نجوم + حملة اكتساب عملاء." data-en="Cloud system + Google 5 stars + patient acquisition campaign.">نظام سحابي + Google 5 نجوم + حملة اكتساب عملاء.</p>
-                    </div>
-                </a>
-
             </div>
         </div>
     </div>
@@ -2028,7 +2149,7 @@
         <div class="section-main">
             <div class="section-heading-row">
                 <h2 class="section-title" data-ar="كل ما تبحث عنه في الماركتينج، الميديا باينج، وبناء سيستم CRM في طنطا ومصر." data-en="Everything About Marketing, Media Buying & Custom CRM Systems in Tanta & Egypt.">كل ما تبحث عنه في الماركتينج، الميديا باينج، وبناء سيستم CRM في طنطا ومصر.</h2>
-                <a href="/systems" class="btn-view-all" data-ar="الأنظمة المشحونة" data-en="Shipped Systems">
+                <a href="/systems" class="btn-view-all">
                     <span data-ar="الأنظمة المشحونة" data-en="Shipped Systems">الأنظمة المشحونة</span>
                     <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 20 20"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 10h12M10 4l6 6-6 6"/></svg>
                 </a>
@@ -2259,6 +2380,15 @@
     window.toggleLang = function () {
         const current = bodyEl.getAttribute('lang') || 'ar';
         applyLang(current === 'ar' ? 'en' : 'ar', true);
+    };
+
+    window.filterWork = function (category, btn) {
+        document.querySelectorAll('.ledger-filter-btn').forEach(b => b.classList.remove('active'));
+        if (btn) btn.classList.add('active');
+        document.querySelectorAll('.ledger-row').forEach(row => {
+            const cats = (row.getAttribute('data-cat') || '').split(/\s+/);
+            row.hidden = category !== 'all' && !cats.includes(category);
+        });
     };
 
     const pageDefaultLang = htmlEl.getAttribute('lang') === 'en' ? 'en' : 'ar';
