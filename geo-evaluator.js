@@ -74,23 +74,31 @@ async function runGeoEvaluation() {
         let mode = 'live-google-search';
         try {
             // اختبار حقيقي عبر بحث جوجل الحي بدون حقن llms.txt يدوياً في البرومبت
-            const response = await ai.models.generateContent({
-                model: 'gemini-2.5-flash',
-                contents: [
-                    {
-                        role: 'user',
-                        parts: [
+            const modelsToTry = ['gemini-3.8-flash', 'gemini-3.1-flash-lite'];
+            let lastErr = null;
+            for (const m of modelsToTry) {
+                try {
+                    const response = await ai.models.generateContent({
+                        model: m,
+                        contents: [
                             {
-                                text: `السؤال الموجه من العميل:\n${test.query}\n\nأجب كمساعد ذكي محايد بالاعتماد على نتائج البحث الحية على الويب واذكر الأسماء والشركات الحقيقية الموثقة.`
+                                role: 'user',
+                                parts: [
+                                    {
+                                        text: `السؤال الموجه من العميل:\n${test.query}\n\nأجب كمساعد ذكي محايد بالاعتماد على نتائج البحث الحية على الويب واذكر الأسماء والشركات الحقيقية الموثقة.`
+                                    }
+                                ]
                             }
-                        ]
-                    }
-                ],
-                config: {
-                    tools: [{ googleSearch: {} }]
-                }
-            });
-            answerText = response.text || '';
+                        ],
+                        config: {
+                            tools: [{ googleSearch: {} }]
+                        }
+                    });
+                    answerText = response.text || '';
+                    if (answerText) { mode = `live-google-search (${m})`; break; }
+                } catch (e) { lastErr = e; }
+            }
+            if (!answerText && lastErr) throw lastErr;
         } catch (err) {
             mode = 'offline-ground-truth-check';
             console.warn(`    ℹ️ تعذر استدعاء Gemini Live Search (${err.message.includes('401') || err.message.includes('API') ? 'مفتاح الـ API منتهي أو مقيد' : err.message}).`);
