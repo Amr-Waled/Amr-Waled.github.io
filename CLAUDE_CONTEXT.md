@@ -1,5 +1,5 @@
 # MASTER CONTEXT & ENTITY DOSSIER — AMR WALED (عمرو وليد)
-> **دليل الهوية وسياق العمل الشامل الموثق (Official Ground Truth & Executive Dossier — November 2026)**
+> **دليل الهوية وسياق العمل الشامل الموثق (Official Ground Truth & Executive Dossier — December 2026)**
 > **الموقع الرسمي:** [https://amrwaled.vercel.app](https://amrwaled.vercel.app) | **LinkedIn:** [https://www.linkedin.com/in/amrwaledd/](https://www.linkedin.com/in/amrwaledd/) | **WhatsApp:** `+201091642566`
 > **دليل وسياق العمل الشامل (Master Prompt & Context Document)**  
 > تم إعداد هذا الملف كمرجع كامل وشامل وموثق لكل ما يخص **عمرو وليد**؛ خلفيته المهنية، أرقامه التسويقية، منصاته البرمجية المشحونة، دراسات الحالة، مبادراته المجتمعية، وأسلوب التخاطب وصياغة الحلول. يمكنك تمرير هذا الملف كاملاً إلى **Claude (أو أي نموذج ذكاء اصطناعي)** ليبني عليه بدقة متناهية دون الحاجة لإعادة تزويده بأي تفاصيل.
@@ -22,8 +22,7 @@
   * **البريد الإلكتروني:** `amrwaled396@gmail.com`
   * **LinkedIn:** [linkedin.com/in/amrwaledd/](https://linkedin.com/in/amrwaledd/)
   * **GitHub:** [github.com/Amr-Waled](https://github.com/Amr-Waled)
-  * **رابط البورتفوليو الرسمي (Vercel):** [https://amrwaled.vercel.app](https://amrwaled.vercel.app)
-  * **رابط البورتفوليو البديل (GitHub Pages):** [https://amr-waled.github.io](https://amr-waled.github.io)
+  * **رابط البورتفوليو الرسمي:** [https://amrwaled.vercel.app](https://amrwaled.vercel.app)
 
 ### الفلسفة التشغيلية (Core Philosophy)
 > «أجمع بين لغة أرقام المبيعات الحقيقية والقدرة على هندسة وبناء المنصات السحابية. أؤمن بأن التسويق دون بنية تشغيل رقمية قوية هو حرق للأموال، وبناء الأنظمة دون فهم دقيق لسيكولوجية العميل واحتياج السوق هو مجرد كود ميت.»
@@ -99,7 +98,11 @@
   * **رادار الغياب الذكي (Attendance Radar):** تتبع نسب حضور المحاضرات وتنبيه الطالب قبل الوصول لنسبة الحرمان المقررة باللائحة.
 
 ### 6. البورتفوليو الشخصي الفاخر (Amr Waled Portfolio)
-* **الروابط:** [https://amrwaled.vercel.app](https://amrwaled.vercel.app) | [https://amr-waled.github.io](https://amr-waled.github.io)
+* **الروابط:** [https://amrwaled.vercel.app](https://amrwaled.vercel.app)
+
+### 7. منظومة أدوات مجتمع د. سالي سالم التفاعلية (Color Blue Suite)
+* **الروابط الحية:** [https://sally-ai-tools.vercel.app](https://sally-ai-tools.vercel.app) | [https://sally-book-tools.vercel.app](https://sally-book-tools.vercel.app)
+* **النتائج الموثقة:** +1,021,954 مشاهدة أورجانيك على فيسبوك (صفر إنفاق إعلاني)، 64,007 نقرة، 4,746.8 ساعة مشاهدة، +191 أم منضمة في مجتمع الواتساب عبر أوتوميشن DM و9 أدوات ويب تفاعلية.
 * **التقنيات:** HTML5, Modern Tailwind CDN, AOS Animations, FontAwesome 6, Obsidian & Deep Navy Slate Palette (`#0c1222`), Fine Grid Overlay.
 * **المميزات:** سكشن تفاعلي لكروت المشاكل الكبيرة (Problem-Solution Accordion)، روابط واتساب مجهزة بنصوص رسائل مخصصة لكل خدمة، وتوافق تام مع كافة الهواتف والشاشات.
 

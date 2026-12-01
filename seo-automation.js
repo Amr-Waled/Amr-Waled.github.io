@@ -90,8 +90,28 @@ function syncEnglishVersion() {
     );
     html = html.replace('<meta property="og:locale" content="ar_EG">', '<meta property="og:locale" content="en_US">');
     html = html.replace('<meta property="og:locale:alternate" content="en_US">', '<meta property="og:locale:alternate" content="ar_EG">');
+    html = html.replace(
+        /<meta property="og:title" content="[^"]*">/,
+        '<meta property="og:title" content="Amr Waled | Marketing Manager, Media Buyer & Custom CRM Developer in Tanta, Egypt">'
+    );
+    html = html.replace(
+        /<meta property="og:description" content="[^"]*">/,
+        '<meta property="og:description" content="Full-stack performance marketing, Meta Ads media buying, and custom CRM systems built in-house for companies in Tanta, Egypt, and the Gulf.">'
+    );
+    html = html.replace(
+        /<meta name="twitter:title" content="[^"]*">/,
+        '<meta name="twitter:title" content="Amr Waled — Marketing Manager, Media Buyer & Custom CRM in Egypt">'
+    );
+    html = html.replace(
+        /<meta name="twitter:description" content="[^"]*">/,
+        '<meta name="twitter:description" content="Performance marketing & custom CRM architecture turning ad spend into verifiable revenue.">'
+    );
     html = html.replace('<meta property="og:url" content="https://amrwaled.vercel.app/">', '<meta property="og:url" content="https://amrwaled.vercel.app/en">');
     html = html.replace('<link rel="canonical" href="https://amrwaled.vercel.app/">', '<link rel="canonical" href="https://amrwaled.vercel.app/en">');
+    html = html.replace(
+        '"@id": "https://amrwaled.vercel.app/#profilepage",\n          "url": "https://amrwaled.vercel.app/",',
+        '"@id": "https://amrwaled.vercel.app/#profilepage",\n          "url": "https://amrwaled.vercel.app/en",'
+    );
 
     html = html.replace(
         '<button type="button" id="btn-ar" class="active">AR</button>\n                    <button type="button" id="btn-en">EN</button>',
@@ -167,13 +187,15 @@ function auditAndFixCanonicals() {
             content = content.replace(/<\/body>/i, `${hubBlock}</body>`);
         }
 
-        // تنظيف الروابط الداخلية من امتداد .html لتفادي 308 Redirects
+        // تنظيف الروابط الداخلية وروابط JSON-LD من امتداد .html ومن الدومين القديم لتفادي 308 Redirects
         for (const [htmlFile, cleanPath] of Object.entries(CLEAN_LINK_MAP)) {
             const escaped = htmlFile.replace('.', '\\.');
-            content = content.replace(new RegExp(`href="${escaped}"`, 'g'), `href="${cleanPath}"`);
-            content = content.replace(new RegExp(`href="https://amrwaled\\.vercel\\.app/${escaped}"`, 'g'), `href="https://amrwaled.vercel.app${cleanPath}"`);
-            content = content.replace(new RegExp(`href="https://amr-waled\\.github\\.io/${escaped}"`, 'g'), `href="https://amrwaled.vercel.app${cleanPath}"`);
+            const normalizedPath = cleanPath === '/' ? '' : cleanPath;
+            content = content.replace(new RegExp(`href="/?${escaped}(#[^"]*)?"`, 'g'), (_, hash = '') => `href="${cleanPath}${hash}"`);
+            content = content.replace(new RegExp(`https://amrwaled\\.vercel\\.app/${escaped}`, 'g'), `https://amrwaled.vercel.app${normalizedPath}`);
+            content = content.replace(new RegExp(`https://amr-waled\\.github\\.io/${escaped}`, 'g'), `https://amrwaled.vercel.app${normalizedPath}`);
         }
+        content = content.replace(/https:\/\/amr-waled\.github\.io\/?/g, 'https://amrwaled.vercel.app/');
 
         fs.writeFileSync(filePath, content, 'utf8');
     }

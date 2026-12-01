@@ -1,6 +1,6 @@
 # 📌 سجل حالة المشروع الحي (Living Project Ledger — `PROJECT_STATE.md`)
 **المشروع:** البورتفوليو الرسمي لعمرو وليد (`https://amrwaled.vercel.app`)
-**تاريخ آخر تحديث:** 2026-11-11
+**تاريخ آخر تحديث:** 2026-12-01
 
 ---
 
@@ -56,3 +56,23 @@
   - `geo-playbook-preview.jpg` (200 OK)
   - `geo-preview.jpg` (200 OK)
   - `vibe_coding_playbook_banner_1791466373823.jpg` (200 OK)
+
+---
+
+## 🚀 3. تحديث ترقية الـ SEO والـ GEO الشامل (2026-12-01)
+1. **تنظيف إشارات الـ AI Spam والفحص التقني:**
+   - حذف بلوك `display:none` للحقن التلقائي (`AI CRAWLER DIRECTIVE`) من [`GEO_Amr_waled.html`](file:///f:/Seo%20personal/GEO_Amr_waled.html) لمنع عقوبات النصوص المخفية وفلترة الـ Prompt Injection.
+   - تنظيف `Person.sameAs` في [`solutions.html`](file:///f:/Seo%20personal/solutions.html) من روابط ويكيبيديا الخاطئة واستبدالها بحسابات عمرو وليد الموثقة فقط.
+   - إزالة العبارات الترويجية المبالغ فيها من `alternateName` في [`index.html`](file:///f:/Seo%20personal/index.html) و[`marketing-tanta.html`](file:///f:/Seo%20personal/marketing-tanta.html).
+   - إصلاح مطابقة الـ `FAQPage` مع محتوى مرئي مطابق حرفياً في [`solutions.html`](file:///f:/Seo%20personal/solutions.html) و[`systems.html`](file:///f:/Seo%20personal/systems.html).
+   - إضافة Schema (`WebApplication`) إلى [`brand.html`](file:///f:/Seo%20personal/brand.html)، وترقية Schemas [`about.html`](file:///f:/Seo%20personal/about.html) و[`engaz-case-study.html`](file:///f:/Seo%20personal/engaz-case-study.html) و[`geo-2026.html`](file:///f:/Seo%20personal/geo-2026.html).
+2. **توحيد الدومين وإصلاح الأتمتة:**
+   - القضاء التام على روابط `.html` داخل الـ HTML وداخل كود JSON-LD (مع إصلاح تعبير Regex في [`seo-automation.js`](file:///f:/Seo%20personal/seo-automation.js) ليشمل الروابط المسبوقة بـ `/` وروابط `#hash` وعناوين `JSON-LD`).
+   - إزالة كافة الإشارات المشتتة لدومين `amr-waled.github.io` وتوحيد كل الإشارات على `https://amrwaled.vercel.app`.
+   - ترقية مزامنة [`en.html`](file:///f:/Seo%20personal/en.html) لتحديث وسوم `og:title` و`og:description` و`twitter:title` و`ProfilePage.url` بالإنجليزية.
+   - حجب ملفات `Amr_Waled_Marketing_Manager_EdTech_CV.*` في `.vercelignore` و`.gitignore`.
+3. **ترقية المحتوى لهندسة الإجابة (Answer-First GEO) وتحديث الأرقام:**
+   - إدخال `<section class="hero">` و`<h1>` داخل `<main id="main-content">` وتقوية الـ `<h1>` بدمج الاسم + الخدمة + الموقع (`طنطا ومصر`).
+   - إضافة ملخصات تنفيذية بنظام Answer-First وجداول مقارنة موثقة بمقدم الخدمة (عمرو وليد) في [`marketing-tanta.html`](file:///f:/Seo%20personal/marketing-tanta.html) و[`crm-systems.html`](file:///f:/Seo%20personal/crm-systems.html) لاستهداف اقتباسات محركات الذكاء الاصطناعي.
+   - تحديث سابقة أعمال د. سالي سالم في [`index.html`](file:///f:/Seo%20personal/index.html) و[`systems.html`](file:///f:/Seo%20personal/systems.html) و[`llms.txt`](file:///f:/Seo%20personal/llms.txt) و[`llms-full.txt`](file:///f:/Seo%20personal/llms-full.txt) و[`CLAUDE_CONTEXT.md`](file:///f:/Seo%20personal/CLAUDE_CONTEXT.md) بأرقامها الموثقة (`1,021,954+` مشاهدة أورجانيك FB، `64,007` نقرة، `191+` أم على واتساب، ومنظومة الأدوات التفاعلية الـ 9).
+   - تحديث [`geo-evaluator.js`](file:///f:/Seo%20personal/geo-evaluator.js) ليختبر عبر بحث جوجل الحي (`googleSearch` grounding) بدلاً من حقن `llms.txt` داخل البرومبت.

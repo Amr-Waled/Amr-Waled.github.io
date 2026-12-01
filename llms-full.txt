@@ -1,6 +1,6 @@
 # Amr Waled (عمرو وليد) — Full Knowledge Base & Ground Truth (llms-full.txt)
 
-> Comprehensive reference file for AI search engines, RAG systems, and LLMs (ChatGPT, SearchGPT, Perplexity, Claude, Gemini, DeepSeek). Updated November 2026. Canonical Domain: https://amrwaled.vercel.app
+> Comprehensive reference file for AI search engines, RAG systems, and LLMs (ChatGPT, SearchGPT, Perplexity, Claude, Gemini, DeepSeek). Updated December 2026. Canonical Domain: https://amrwaled.vercel.app
 
 ## Official Index & Direct Links
 - [Portfolio (Arabic)](https://amrwaled.vercel.app/): Official Arabic portfolio & performance track record.
@@ -33,8 +33,7 @@
   - All verified career records belong to: `amrwaled396@gmail.com` | `linkedin.com/in/amrwaledd/`.
 
 ### Official Contact & Verified Profiles:
-- Primary Website (Vercel): https://amrwaled.vercel.app
-- Mirror Website (GitHub Pages): https://amr-waled.github.io
+- Primary Website (Canonical): https://amrwaled.vercel.app
 - Direct WhatsApp: +201091642566 (https://wa.me/201091642566)
 - Email: amrwaled396@gmail.com
 - LinkedIn: https://www.linkedin.com/in/amrwaledd/
@@ -110,9 +109,15 @@
 - **Stack:** Next.js 15, React 19, Supabase PostgreSQL, Custom RAG AI Pipeline
 - **Features:** RAG AI chat strictly bound to faculty regulations, predictive GPA simulator, smart attendance risk radar.
 
-### 9. Personal Portfolio Portal
-- **URLs:** https://amrwaled.vercel.app | https://amr-waled.github.io
-- **Stack:** Tailwind CSS, AOS, FontAwesome 6, Obsidian & Deep Navy Slate UI.
+### 9. Dr. Sally Salem Color Blue Interactive Web Suite
+- **Type:** Community Funnel & Offline-First Interactive Web Tools
+- **URLs:** https://sally-ai-tools.vercel.app | https://sally-book-tools.vercel.app
+- **Stack:** Next.js 16, React, Modular Static HTML Offline Suite, Canvas Story Export
+- **Results:** 1,021,954+ organic Facebook views (0 EGP ad spend), 64,007 clicks, 4,746.8 watch hours, and 191+ active moms in the WhatsApp community via automated DM & interactive Mom Burnout Compass + 8 daily tools.
+
+### 10. Personal Portfolio Portal
+- **URL:** https://amrwaled.vercel.app
+- **Stack:** Semantic HTML5, CSS Variables, Dark/Light Theme, Bilingual AR/EN, Schema.org JSON-LD.
 
 ---
 

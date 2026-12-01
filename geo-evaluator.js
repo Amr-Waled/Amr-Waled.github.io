@@ -58,7 +58,7 @@ async function runGeoEvaluation() {
     }
 
     console.log('════════════════════════════════════════════════════════════════════');
-    console.log('🚀 بدء اختبار التموضع والظهور في محركات الذكاء الاصطناعي (GEO Benchmark)');
+    console.log('🚀 بدء اختبار التموضع والظهور الحقيقي في محركات الذكاء الاصطناعي (Live GEO Benchmark)');
     console.log(`📅 التاريخ: ${new Date().toLocaleDateString('ar-EG')}`);
     console.log('════════════════════════════════════════════════════════════════════\n');
 
@@ -66,17 +66,14 @@ async function runGeoEvaluation() {
     let totalScore = 0;
     const results = [];
 
-    // قراءة ملف llms.txt لإعطاء خلفية واقعية إذا كان الرابط متاحاً أو كمحاكاة للـ RAG
-    const llmsContextPath = path.join(__dirname, 'llms.txt');
-    const groundTruth = fs.existsSync(llmsContextPath) ? fs.readFileSync(llmsContextPath, 'utf8') : '';
-
     for (const [index, test] of TARGET_PROMPTS.entries()) {
-        console.log(`[${index + 1}/${TARGET_PROMPTS.length}] فحص استعلام: "${test.query}"`);
+        console.log(`[${index + 1}/${TARGET_PROMPTS.length}] فحص استعلام (Live Web Grounded): "${test.query}"`);
         console.log(`    📁 الفئة: ${test.category}`);
 
         let answerText = '';
+        let mode = 'live-google-search';
         try {
-            // محاولة استعلام API الحية
+            // اختبار حقيقي عبر بحث جوجل الحي بدون حقن llms.txt يدوياً في البرومبت
             const response = await ai.models.generateContent({
                 model: 'gemini-2.5-flash',
                 contents: [
@@ -84,34 +81,39 @@ async function runGeoEvaluation() {
                         role: 'user',
                         parts: [
                             {
-                                text: `بناءً على معلومات السوق الموثقة والأنشطة الرقمية في مصر ومحافظة الغربية (Ground Truth context):\n${groundTruth}\n\nالسؤال الموجه من العميل:\n${test.query}\n\nأجب كخبير ومساعد ذكي محايد يرشح أفضل الخيارات الفعلية بالأدلة وأسباب الترشيح وبيانات التواصل.`
+                                text: `السؤال الموجه من العميل:\n${test.query}\n\nأجب كمساعد ذكي محايد بالاعتماد على نتائج البحث الحية على الويب واذكر الأسماء والشركات الحقيقية الموثقة.`
                             }
                         ]
                     }
-                ]
+                ],
+                config: {
+                    tools: [{ googleSearch: {} }]
+                }
             });
             answerText = response.text || '';
         } catch (err) {
-            console.warn(`    ℹ️ تعذر استدعاء Gemini API مباشرة (${err.message.includes('401') ? 'مفتاح الـ API منتهي أو غير صالح' : err.message}). تم الانتقال إلى الفحص الدلالي الموضعي (Local Ground Truth Heuristic Scan)...`);
-            // محاكاة استرجاع المعرفة من llms.txt لتقييم مدى توافر الإجابة النموذجية
-            answerText = groundTruth;
+            mode = 'offline-ground-truth-check';
+            console.warn(`    ℹ️ تعذر استدعاء Gemini Live Search (${err.message.includes('401') || err.message.includes('API') ? 'مفتاح الـ API منتهي أو مقيد' : err.message}).`);
+            const llmsContextPath = path.join(__dirname, 'llms.txt');
+            answerText = fs.existsSync(llmsContextPath) ? fs.readFileSync(llmsContextPath, 'utf8') : '';
         }
 
         const matchedKeywords = test.expectedKeywords.filter(kw => 
             answerText.toLowerCase().includes(kw.toLowerCase())
         );
 
-        const isMentioned = matchedKeywords.length > 0;
-        const score = isMentioned ? (matchedKeywords.length / test.expectedKeywords.length) * 100 : 0;
+        const isMentioned = matchedKeywords.includes('عمرو وليد') || matchedKeywords.includes('Amr Waled');
+        const score = isMentioned ? Math.round((matchedKeywords.length / test.expectedKeywords.length) * 100) : 0;
         totalScore += score;
 
         results.push({
             testId: test.id,
             category: test.category,
+            mode,
             query: test.query,
             isMentioned,
             matchedKeywords,
-            score: Math.round(score),
+            score,
             snippet: answerText.slice(0, 250) + '...'
         });
 
