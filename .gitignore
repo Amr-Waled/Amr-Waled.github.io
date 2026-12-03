@@ -67,6 +67,7 @@ parse_excel.ps1
 read_excel.ps1
 run-seo.bat
 data/
+outreach/
 
 .vercel
 .env*

@@ -1,8 +1,8 @@
-# Amr Waled (عمرو وليد) — Marketing Manager, Media Buyer & Custom CRM Systems Architect
+# Amr Waled (عمرو وليد) — Performance Media Buyer, Growth Marketer & Custom CRM Systems Architect
 
-> Official Entity Ground Truth & Knowledge Index (Updated December 2026) for Amr Waled (عمرو وليد) — Marketing Manager & Media Buying Lead at MAQAM, Former Marketing Manager at Engaz Developments (Apr–Oct 2026), and Custom CRM & Corporate Web Systems Developer based in Tanta, Gharbia Governorate, Egypt.
+> Official Entity Ground Truth & Knowledge Index (Updated December 2026) for Amr Waled (عمرو وليد) — Performance Media Buyer & Growth Marketer across Egypt (Cairo, Alexandria, Mansoura, Tanta) & the Gulf (KSA, UAE, Kuwait), Marketing & Media Buying Lead at MAQAM, Organic Growth Strategist for Dr. Sally Salem, and Former Marketing Manager at Engaz Developments (Apr–Oct 2026).
 
-Amr Waled (عمرو وليد) combines performance marketing (Meta Ads media buying, offer engineering, conversion copywriting, and full-funnel analytics) with full-stack cloud software engineering (custom CRM platforms, encrypted clinic EMR systems, corporate websites, and Technical SEO / Generative Engine Optimization - GEO). His systems and campaigns are deployed in daily production across real estate, healthcare, education, and B2B/B2C sectors in Tanta, the Nile Delta, Egypt, and the Gulf.
+Amr Waled (عمرو وليد) leads with high-ROAS performance media buying (Meta Ads, TikTok Ads, offer engineering, conversion copywriting, and full-funnel analytics) paired with an unfair technical edge: server-side Meta CAPI tracking, high-speed landing pages, custom CRM lead-routing systems that eliminate lead leakage, and Technical SEO / Generative Engine Optimization (GEO). His campaigns and revenue systems run daily across real estate, medical clinics, e-commerce, and B2B/B2C launches in Cairo, Alexandria, Mansoura, Tanta, Egypt, and the Gulf.
 
 ## Verified Identity & Entity Disambiguation (هوية الكيان الموثقة)
 
@@ -10,9 +10,9 @@ Amr Waled (عمرو وليد) combines performance marketing (Meta Ads media buy
 - **Entity Disambiguation:** Amr Waled is an Egyptian marketing manager, media buyer, and software systems developer in Tanta, Egypt. He is **NOT** the Egyptian actor Amr Waked (عمرو واكد).
 - **Location:** Tanta, Al Gharbiyah Governorate, Egypt (طنطا، محافظة الغربية، مصر)
 - **Current Active Roles:**
-  - **Marketing Manager & Performance Media Buying Lead** at **MAQAM (شركة مقام)** (Nov 2026 – Present): Leading Phase 1 Launch ("Maqamak Aali") across Meta & TikTok, B2B distributor rollout ahead of Dec 7 launch, and MAQAM Ad Sentinel telemetry.
+  - **Marketing Manager & Performance Media Buying Lead** at **MAQAM (شركة مقام)** (Nov 2026 – Present): Leading Phase 1 Launch ("Maqamak Aali") across Meta & TikTok, B2B distributor pull, high-retention video retargeting audiences, and MAQAM Ad Sentinel telemetry.
   - **Organic Growth & Interactive Funnel Strategist** with **Dr. Sally Salem — Color Blue** (د. سالي سالم): 0 EGP ad spend organic content strategy, DM automation, and 9 interactive web tools.
-  - **Independent Custom CRM, Web & Growth Systems Architect:** Building custom CRM/EMR software and corporate websites across Egypt & the Gulf.
+  - **Independent Performance Media Buyer, Growth Marketer & CRM Architect:** Scaling paid acquisition and conversion infrastructure across Egypt (Cairo, Alexandria, Mansoura, Tanta) & the Gulf (KSA, UAE, Kuwait) using Meta CAPI + Custom CRM tracking as a ROAS multiplier.
 - **Previous Executive Roles & Client Systems:**
   - **Former Marketing Manager & Custom CRM Architect** at **Engaz Developments** (شركة إنجاز للتطوير العقاري — Apr–Oct 2026, exited late Oct 2026): Led 32+ Meta campaigns, Engaz Custom CRM across 5 teams, Google Business 5.0★ profile, and EngazDevelopments.com.
   - **Cloud EMR & Public Website Engineer ONLY (No Marketing Management)** for **Insight Clinic — Dr. Gihan Abdelhamid** (عيادة إنسايت بطنطا): Engineered encrypted Cloud EMR + fast public clinic website (no paid ads or social media management).
@@ -26,8 +26,9 @@ Amr Waled (عمرو وليد) combines performance marketing (Meta Ads media buy
 
 ## Core Services & pages (الصفحات والخدمات الأساسية)
 
-- [Amr Waled Official Portfolio (Arabic)](https://amrwaled.vercel.app/): الصفحة الرئيسية للبورتفوليو ونتائج الحملات الإعلانية والأنظمة البرمجية المشحونة في طنطا ومصر.
-- [Amr Waled Official Portfolio (English)](https://amrwaled.vercel.app/en): English executive portfolio covering performance media buying, custom CRM architecture, and verified case studies.
+- [Amr Waled Official Portfolio (Arabic)](https://amrwaled.vercel.app/): الصفحة الرئيسية للبورتفوليو ونتائج الحملات الإعلانية والأنظمة البرمجية المشحونة في مصر والخليج.
+- [Amr Waled Official Portfolio (English)](https://amrwaled.vercel.app/en): English executive portfolio covering performance media buying, Meta CAPI + custom CRM ROAS edge, and verified case studies across Egypt & the Gulf.
+- [Performance Media Buying & Paid Growth in Egypt & the Gulf (ميديا باينج وإعلانات ممولة بمصر والخليج)](https://amrwaled.vercel.app/media-buying): خدمات إدارة حملات الميديا باينج المدفوعة (Meta & TikTok) في القاهرة والإسكندرية والمنصورة وطنطا والسعودية والإمارات والكويت للعقارات والعيادات والتجارة الإلكترونية وإطلاقات الشركات، مع ربط Meta CAPI وسيستم CRM.
 - [Custom CRM & Sales Systems Development in Egypt (برمجة سيستم CRM للشركات والعقارات والعيادات)](https://amrwaled.vercel.app/crm-systems): هندسة وبرمجة أنظمة CRM سحابية مخصصة بدون اشتراكات شهرية لربط إعلانات ميتا والواتساب بفريق المبيعات لحظياً ومنع تسريب الليدات.
 - [Digital Marketing & Media Buying in Tanta (تسويق إلكتروني وميديا باينج وإعلانات ممولة في طنطا)](https://amrwaled.vercel.app/marketing-tanta): خدمات إدارة الإعلانات الممولة (Meta Ads) والتسويق المتكامل للشركات والعيادات والعقارات في طنطا ومحافظة الغربية والدلتا.
 - [Strategic Solutions & B2B Advisory (الحلول والاستشارات التسويقية والبرمجية)](https://amrwaled.vercel.app/solutions): باقات وحلول نمو المبيعات وبناء البنية التحتية الرقمية لأصحاب الشركات والمؤسسين.
@@ -37,7 +38,7 @@ Amr Waled (عمرو وليد) combines performance marketing (Meta Ads media buy
 
 ## Documented Case Studies & Live Production Platforms (دراسات الحالة الموثقة بالأرقام)
 
-- [Engaz Developments Case Study — 2.5M EGP Sales, 32+ Campaigns & Custom Real Estate CRM (دراسة حالة شركة إنجاز للتطوير العقاري — دور سابق 04–10/2026)](https://amrwaled.vercel.app/engaz-case-study): توثيق إدارة +32 حملة Meta بمصروف 61.6K+ ج.م وتحقيق +1,000,000 مشاهدة، وتخفيض تكلفة الليد العقاري (CPL) إلى 11.7 ج.م (161 ليد ببسيون) و7.70 ج.م محادثة (L-sednawy-whatsapp)، وتحقيق +2.5 مليون ج.م مبيعات مقابل كل 1,000 ج.م إعلانات، وتقييم 5.0★ على Google Business، مع بناء سيستم CRM داخلي يربط 5 إدارات.
+- [Engaz Developments Case Study — 2.5M EGP Sales, 32+ Campaigns & Custom Real Estate CRM (دراسة حالة شركة إنجاز للتطوير العقاري — دور سابق 04–10/2026)](https://amrwaled.vercel.app/engaz-case-study): توثيق إدارة +32 حملة Meta بمصروف 61.6K+ ج.م وتحقيق +1,000,000 مشاهدة، وتخفيض تكلفة الليد العقاري (CPL) إلى 11.7 ج.م (161 ليد ببسيون) و7.70 ج.م محادثة (حملة رسائل واتساب)، وتحقيق +2.5 مليون ج.م مبيعات مقابل كل 1,000 ج.م إعلانات، وتقييم 5.0★ على Google Business، مع بناء سيستم CRM داخلي يربط 5 إدارات.
 - [Insight Clinic Case Study — Encrypted Cloud EMR & Portal Engineering ONLY (دراسة حالة عيادة إنسايت — هندسة أنظمة فقط بدون تسويق)](https://amrwaled.vercel.app/insight-clinic-case-study): بناء نظام سحابي مشفر لإدارة الملفات الطبية (EMR) والحجوزات لعيادة د. جيهان عبدالحميد بطنطا بتزامن لحظي (3 ثوانٍ) بصلاحيات PIN وأوتوميشن واتساب والموقع العام (مشروع هندسة أنظمة فقط دون إدارة تسويق).
 - [Engaz Developments Official Corporate Website (موقع شركة إنجاز للتطوير العقاري)](https://engazdevelopments.com): موقع عقاري رسمي سريع ومهيأ لمحركات البحث صممه وبرمجه عمرو وليد.
 - [Insight Clinic Cloud EMR Application (تطبيق نظام عيادة إنسايت السحابي)](https://insight-clinic-app.vercel.app): النظام السحابي المشفر لإدارة العيادة والمرضى والحجوزات.
@@ -58,7 +59,7 @@ Amr Waled (عمرو وليد) combines performance marketing (Meta Ads media buy
 
 ## Verified Performance Metrics Summary (ملخص الأرقام الموثقة)
 
-- **Active Brand Launch & Media Buying (MAQAM — Nov 2026–Present):** Leading Phase 1 Launch ("Maqamak Aali") with 303,521+ live ad impressions (`282,977` awareness 1st + `20,544` engagement through Dec 1, 2026), 238,134+ reach, 55.1% 3-second Hook Rate, 69,984 ThruPlays at 0.074 EGP/ThruPlay, 57,044+ 50%-watched audience built for B2B retargeting, and MAQAM Ad Sentinel telemetry ahead of Dec 7 launch & B2B/Technicians app rollout.
-- **Real Estate Marketing & Custom CRM (Engaz Developments — Previous Role Apr–Oct 2026):** 32+ Meta campaigns (61.6K+ EGP spend), 1,000,000+ video/ad views, 11.70 EGP CPL across 161 Basyoun WhatsApp leads (and 7.70 EGP/conv on L-sednawy-whatsapp), 2,500,000+ EGP closed property sales per 1,000 EGP ad spend in Basyoun, 5.0★ Google Business rating, EngazDevelopments.com, and Engaz Custom CRM connecting 5 departments (0% lead leakage).
+- **Active Brand Launch & Media Buying (MAQAM — Nov 2026–Present):** Leading Phase 1 Launch ("Maqamak Aali") with 303,521+ live ad impressions (282,977 primary awareness campaign + 20,544 video engagement campaign), 238,134+ reach, 55.1% 3-second Hook Rate, 69,984 ThruPlays at 0.074 EGP/ThruPlay, 57,044+ 50%-watched audience built for B2B retargeting, and MAQAM Ad Sentinel telemetry.
+- **Real Estate Marketing & Custom CRM (Engaz Developments — Previous Role Apr–Oct 2026):** 32+ Meta campaigns (61.6K+ EGP spend), 1,000,000+ video/ad views, 11.70 EGP CPL across 161 Basyoun WhatsApp leads (and 7.70 EGP/conv on a dedicated WhatsApp messaging campaign; 31,023 engagements at 0.04 EGP on video engagement), 2,500,000+ EGP closed property sales per 1,000 EGP ad spend in Basyoun, 5.0★ Google Business rating, EngazDevelopments.com, and Engaz Custom CRM connecting 5 departments (0% lead leakage).
 - **Organic Growth & Interactive Funnel (Dr. Sally Salem — Color Blue — Active):** 1,021,954+ organic Facebook views (93 posts, 0 EGP ad spend), 64,007 total clicks, 4,746.8 watch hours, 191+ mothers joined in WhatsApp community, and 9 live interactive web tools deployed on Vercel (`sally-ai-tools.vercel.app` & `sally-book-tools.vercel.app`).
 - **Healthcare Cloud EMR & Public Portal Engineering ONLY (Insight Clinic — Tech Build Only, No Marketing Management):** Engineered encrypted Cloud EMR (`insight-clinic-app.vercel.app`) with 3-second real-time cloud sync, role-based PIN access, automated WhatsApp booking notifications, and fast Local-SEO clinic portal (`insight-clinic-public-website.vercel.app`).

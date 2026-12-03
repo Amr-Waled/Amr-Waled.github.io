@@ -73,6 +73,8 @@
     { "source": "/insight-clinic", "destination": "/insight-clinic-case-study" },
     { "source": "/insight-clinic-case-study", "destination": "/insight-clinic-case-study" },
     { "source": "/marketing-tanta", "destination": "/marketing-tanta" },
-    { "source": "/tanta", "destination": "/marketing-tanta" }
+    { "source": "/tanta", "destination": "/marketing-tanta" },
+    { "source": "/media-buying", "destination": "/media-buying" },
+    { "source": "/media-buyer", "destination": "/media-buying" }
   ]
 }

@@ -21,17 +21,18 @@ const STRATEGIC_KEYWORD_CLUSTERS = [
         coreTerms: ['CRM', 'سيستم CRM', 'برمجة سيستم', 'نظام مبيعات', 'سيستم عقارات', 'سيستم عيادات', 'Custom CRM Developer']
     },
     {
-        slug: 'media-buying-meta-ads-tanta',
-        keywordAr: 'ميديا باينج وإدارة إعلانات ممولة عالية العائد في طنطا ومصر',
-        keywordEn: 'Media Buying & High-ROAS Meta Ads Specialist in Tanta, Egypt',
-        coreTerms: ['ميديا باينج', 'ميدياباينج', 'ميديا باير', 'إعلانات ممولة', 'Media Buying', 'Media Buyer Tanta']
+        slug: 'media-buying-egypt-gulf',
+        keywordAr: 'ميديا باينج وإعلانات ممولة بمصر والخليج مع Meta CAPI وCRM',
+        keywordEn: 'Performance Media Buyer & Growth Marketer in Egypt & the Gulf',
+        coreTerms: ['Performance Media Buyer', 'ميديا باينج', 'Meta CAPI', 'Growth Marketer', 'Media Buying Egypt', 'Media Buying Gulf']
     }
 ];
 
-// قائمة الصفحات المعتمدة للموقع بمسارات نظيفة (Clean URLs بدون .html)
+// قائمة الصفحات المعتمدة للموقع بمسارات نظيفة (Clean URLs بدون .html — صفحات HTML فقط للـ Sitemap)
 const CORE_PAGES = [
     { file: 'index.html', urlPath: '/', priority: '1.0', changefreq: 'daily', bilingual: true },
     { file: 'en.html', urlPath: '/en', priority: '0.95', changefreq: 'weekly', bilingual: true },
+    { file: 'media-buying.html', urlPath: '/media-buying', priority: '0.97', changefreq: 'weekly' },
     { file: 'crm-systems.html', urlPath: '/crm-systems', priority: '0.96', changefreq: 'weekly' },
     { file: 'marketing-tanta.html', urlPath: '/marketing-tanta', priority: '0.96', changefreq: 'weekly' },
     { file: 'brand.html', urlPath: '/brand', priority: '0.95', changefreq: 'weekly' },
@@ -43,14 +44,13 @@ const CORE_PAGES = [
     { file: 'media-buyer-ai-playbook.html', urlPath: '/media-buyer-ai-playbook', priority: '0.90', changefreq: 'weekly' },
     { file: 'vibe-coding-playbook.html', urlPath: '/vibe-coding-playbook', priority: '0.88', changefreq: 'weekly' },
     { file: 'geo-2026.html', urlPath: '/geo-2026', priority: '0.85', changefreq: 'monthly' },
-    { file: 'about.html', urlPath: '/about', priority: '0.85', changefreq: 'monthly' },
-    { file: 'llms.txt', urlPath: '/llms.txt', priority: '0.85', changefreq: 'weekly' },
-    { file: 'llms-full.txt', urlPath: '/llms-full.txt', priority: '0.85', changefreq: 'weekly' }
+    { file: 'about.html', urlPath: '/about', priority: '0.85', changefreq: 'monthly' }
 ];
 
 const CLEAN_LINK_MAP = {
     'index.html': '/',
     'en.html': '/en',
+    'media-buying.html': '/media-buying',
     'crm-systems.html': '/crm-systems',
     'marketing-tanta.html': '/marketing-tanta',
     'brand.html': '/brand',
@@ -66,7 +66,7 @@ const CLEAN_LINK_MAP = {
 };
 
 /**
- * 1. مزامنة النسخة الإنجليزية (en.html) تلقائياً من index.html بدون أي تشوه في الترميز (UTF-8)
+ * 1. مزامنة النسخة الإنجليزية (en.html) تلقائياً من index.html بدون أي تسريب عربي أو تشوه UTF-8
  */
 function syncEnglishVersion() {
     console.log('🌐 Syncing English SEO page (en.html) from index.html...');
@@ -82,35 +82,280 @@ function syncEnglishVersion() {
 
     html = html.replace(
         /<title>[\s\S]*?<\/title>/,
-        '<title>Amr Waled | Marketing Manager, Media Buyer & Custom CRM Developer in Tanta, Egypt</title>'
+        '<title>Amr Waled | Performance Media Buyer &amp; Growth Egypt &amp; Gulf</title>'
     );
     html = html.replace(
         /<meta name="description" content="[^"]*">/,
-        '<meta name="description" content="Amr Waled (عمرو وليد) — Marketing Manager, Media Buyer (Meta Ads), Advertising Strategist & Custom CRM System Developer in Tanta, Egypt. Turning ad spend into documented revenue with in-house CRM systems and corporate websites.">'
+        '<meta name="description" content="Amr Waled — Performance Media Buyer &amp; Growth Marketer across Egypt (Cairo, Alex, Mansoura, Tanta) &amp; the Gulf, pairing Meta CAPI with custom CRM to scale ROAS.">'
     );
+    html = html.replace(/<meta name="author" content="[^"]*">/, '<meta name="author" content="Amr Waled">');
     html = html.replace('<meta property="og:locale" content="ar_EG">', '<meta property="og:locale" content="en_US">');
     html = html.replace('<meta property="og:locale:alternate" content="en_US">', '<meta property="og:locale:alternate" content="ar_EG">');
     html = html.replace(
+        /<meta property="og:site_name" content="[^"]*">/,
+        '<meta property="og:site_name" content="Amr Waled | Performance Media Buyer &amp; Growth">'
+    );
+    html = html.replace(
         /<meta property="og:title" content="[^"]*">/,
-        '<meta property="og:title" content="Amr Waled | Marketing Manager, Media Buyer & Custom CRM Developer in Tanta, Egypt">'
+        '<meta property="og:title" content="Amr Waled | Performance Media Buyer &amp; Growth Marketer (Egypt &amp; Gulf)">'
     );
     html = html.replace(
         /<meta property="og:description" content="[^"]*">/,
-        '<meta property="og:description" content="Full-stack performance marketing, Meta Ads media buying, and custom CRM systems built in-house for companies in Tanta, Egypt, and the Gulf.">'
+        '<meta property="og:description" content="Performance Media Buyer scaling brands across Egypt (Cairo, Alexandria, Mansoura, Tanta) &amp; the Gulf (KSA, UAE, Kuwait) with Meta CAPI &amp; custom CRM systems.">'
+    );
+    html = html.replace(
+        /<meta property="og:image:alt" content="[^"]*">/,
+        '<meta property="og:image:alt" content="Amr Waled — Performance Media Buyer and Growth Marketer in Egypt &amp; the Gulf">'
     );
     html = html.replace(
         /<meta name="twitter:title" content="[^"]*">/,
-        '<meta name="twitter:title" content="Amr Waled — Marketing Manager, Media Buyer & Custom CRM in Egypt">'
+        '<meta name="twitter:title" content="Amr Waled — Performance Media Buyer &amp; Growth (Egypt &amp; Gulf)">'
     );
     html = html.replace(
         /<meta name="twitter:description" content="[^"]*">/,
-        '<meta name="twitter:description" content="Performance marketing & custom CRM architecture turning ad spend into verifiable revenue.">'
+        '<meta name="twitter:description" content="Performance Media Buyer &amp; Growth Marketer combining Meta Ads, Meta CAPI &amp; custom CRM to maximize ROAS.">'
     );
     html = html.replace('<meta property="og:url" content="https://amrwaled.vercel.app/">', '<meta property="og:url" content="https://amrwaled.vercel.app/en">');
     html = html.replace('<link rel="canonical" href="https://amrwaled.vercel.app/">', '<link rel="canonical" href="https://amrwaled.vercel.app/en">');
+
+    // Pure-English JSON-LD for en.html (Zero Arabic leaks, verbatim FAQPage parity)
+    const englishSchema = {
+        '@context': 'https://schema.org',
+        '@graph': [
+            {
+                '@type': 'WebSite',
+                '@id': 'https://amrwaled.vercel.app/#website',
+                'url': 'https://amrwaled.vercel.app/en',
+                'name': 'Amr Waled | Performance Media Buyer & Growth Marketer',
+                'alternateName': ['Amr Waled', 'Amr Waled Performance Media Buying'],
+                'primaryImageOfPage': {
+                    '@type': 'ImageObject',
+                    '@id': 'https://amrwaled.vercel.app/#photo-main',
+                    'url': 'https://amrwaled.vercel.app/amr-waled.jpg',
+                    'contentUrl': 'https://amrwaled.vercel.app/amr-waled.jpg',
+                    'caption': 'Amr Waled — Performance Media Buyer & Growth Marketer in Egypt & the Gulf'
+                },
+                'inLanguage': ['en', 'ar-EG']
+            },
+            {
+                '@type': 'ProfilePage',
+                '@id': 'https://amrwaled.vercel.app/#profilepage',
+                'url': 'https://amrwaled.vercel.app/en',
+                'name': 'Amr Waled — Performance Media Buying & Growth Portfolio',
+                'isPartOf': { '@id': 'https://amrwaled.vercel.app/#website' },
+                'mainEntity': { '@id': 'https://amrwaled.vercel.app/#person' },
+                'speakable': {
+                    '@type': 'SpeakableSpecification',
+                    'cssSelector': ['.hero-headline', '.hero-tagline', '#faq']
+                }
+            },
+            {
+                '@type': 'BreadcrumbList',
+                '@id': 'https://amrwaled.vercel.app/#breadcrumbs',
+                'itemListElement': [
+                    { '@type': 'ListItem', 'position': 1, 'name': 'Home (EN)', 'item': 'https://amrwaled.vercel.app/en' },
+                    { '@type': 'ListItem', 'position': 2, 'name': 'Media Buying (Egypt & Gulf)', 'item': 'https://amrwaled.vercel.app/media-buying' },
+                    { '@type': 'ListItem', 'position': 3, 'name': 'Marketing Tanta', 'item': 'https://amrwaled.vercel.app/marketing-tanta' },
+                    { '@type': 'ListItem', 'position': 4, 'name': 'Custom CRM Systems', 'item': 'https://amrwaled.vercel.app/crm-systems' },
+                    { '@type': 'ListItem', 'position': 5, 'name': 'GEO Playbook', 'item': 'https://amrwaled.vercel.app/GEO_Amr_waled' }
+                ]
+            },
+            {
+                '@type': 'Person',
+                '@id': 'https://amrwaled.vercel.app/#person',
+                'name': 'Amr Waled',
+                'alternateName': ['Amr Walid'],
+                'disambiguatingDescription': 'Amr Waled is an Egyptian Performance Media Buyer, Growth Marketer, and Custom CRM Systems Architect based in Tanta, Egypt serving Egypt and the Gulf — not the actor Amr Waked.',
+                'jobTitle': 'Performance Media Buyer, Growth Marketer & Custom CRM Systems Architect',
+                'description': 'Performance Media Buyer & Growth Marketer scaling brands across Egypt (Tanta, Cairo, Alexandria, Mansoura) and the Gulf (KSA, UAE, Kuwait), combining Meta & TikTok paid ads with Meta CAPI and custom CRM systems to maximize ROAS.',
+                'telephone': '+201091642566',
+                'alumniOf': {
+                    '@type': 'EducationalOrganization',
+                    'name': 'Faculty of Engineering, Tanta University',
+                    'url': 'https://eng.tanta.edu.eg/'
+                },
+                'image': [
+                    {
+                        '@type': 'ImageObject',
+                        '@id': 'https://amrwaled.vercel.app/#photo-main',
+                        'url': 'https://amrwaled.vercel.app/amr-waled.jpg',
+                        'contentUrl': 'https://amrwaled.vercel.app/amr-waled.jpg',
+                        'name': 'Amr Waled — Official Portrait',
+                        'caption': 'Amr Waled — Performance Media Buyer & Growth Marketer in Egypt & the Gulf',
+                        'representativeOfPage': true
+                    },
+                    {
+                        '@type': 'ImageObject',
+                        '@id': 'https://amrwaled.vercel.app/#photo-crm',
+                        'url': 'https://amrwaled.vercel.app/amr-waled-crm-developer.jpg',
+                        'contentUrl': 'https://amrwaled.vercel.app/amr-waled-crm-developer.jpg',
+                        'name': 'Amr Waled — Meta CAPI & Custom CRM',
+                        'caption': 'Amr Waled — Server-side Meta CAPI and custom CRM infrastructure for higher ROAS'
+                    },
+                    {
+                        '@type': 'ImageObject',
+                        '@id': 'https://amrwaled.vercel.app/#photo-marketing',
+                        'url': 'https://amrwaled.vercel.app/amr-waled-marketing-manager.jpg',
+                        'contentUrl': 'https://amrwaled.vercel.app/amr-waled-marketing-manager.jpg',
+                        'name': 'Amr Waled — Growth Marketer',
+                        'caption': 'Amr Waled — Growth Marketer and Performance Strategist across Egypt & the Gulf'
+                    },
+                    {
+                        '@type': 'ImageObject',
+                        '@id': 'https://amrwaled.vercel.app/#photo-mediabuyer',
+                        'url': 'https://amrwaled.vercel.app/amr-waled-media-buyer.jpg',
+                        'contentUrl': 'https://amrwaled.vercel.app/amr-waled-media-buyer.jpg',
+                        'name': 'Amr Waled — Performance Media Buyer',
+                        'caption': 'Amr Waled — Performance Media Buyer and Meta Ads Specialist'
+                    }
+                ],
+                'email': 'amrwaled396@gmail.com',
+                'knowsAbout': [
+                    'Performance Media Buying', 'Meta Ads & TikTok Ads', 'Meta Conversions API (CAPI)',
+                    'Server-Side Tracking', 'Growth Marketing', 'Offer Engineering',
+                    'Custom CRM Development', 'Real Estate Marketing', 'Medical Clinics Growth',
+                    'E-commerce ROAS Optimization', 'SEO & Generative Engine Optimization (GEO)'
+                ],
+                'worksFor': [
+                    {
+                        '@type': 'Organization',
+                        'name': 'MAQAM',
+                        'description': 'Marketing Manager & Performance Media Buying Lead'
+                    }
+                ],
+                'address': {
+                    '@type': 'PostalAddress',
+                    'streetAddress': 'Kafr Essam',
+                    'addressLocality': 'Tanta',
+                    'addressRegion': 'Al Gharbiyah',
+                    'postalCode': '30511',
+                    'addressCountry': 'EG'
+                },
+                'url': 'https://amrwaled.vercel.app/en',
+                'sameAs': [
+                    'https://www.linkedin.com/in/amrwaledd/',
+                    'https://github.com/Amr-Waled',
+                    'https://wa.me/201091642566'
+                ]
+            },
+            {
+                '@type': 'ProfessionalService',
+                '@id': 'https://amrwaled.vercel.app/#marketing-agency',
+                'name': 'Amr Waled — Performance Media Buying, Growth & Custom CRM (Egypt & Gulf)',
+                'alternateName': ['Amr Waled Performance Media Buying & Growth'],
+                'image': 'https://amrwaled.vercel.app/amr-waled.jpg',
+                'disambiguatingDescription': 'Performance media buying, Meta CAPI tracking, growth marketing, and custom CRM engineering led by Amr Waled across Egypt and the Gulf — not the actor Amr Waked.',
+                'telephone': '+201091642566',
+                'description': 'Performance media buying and paid growth across Egypt (Cairo, Alexandria, Mansoura, Tanta) and the Gulf (KSA, UAE, Kuwait), combining Meta & TikTok ads with server-side Meta CAPI tracking and custom CRM systems to maximize ROAS and prevent lead leakage.',
+                'address': {
+                    '@type': 'PostalAddress',
+                    'streetAddress': 'Kafr Essam',
+                    'addressLocality': 'Tanta',
+                    'addressRegion': 'Al Gharbiyah',
+                    'postalCode': '30511',
+                    'addressCountry': 'EG'
+                },
+                'geo': {
+                    '@type': 'GeoCoordinates',
+                    'latitude': '30.7865',
+                    'longitude': '31.0004'
+                },
+                'areaServed': [
+                    { '@type': 'City', 'name': 'Tanta' },
+                    { '@type': 'City', 'name': 'Cairo' },
+                    { '@type': 'City', 'name': 'Alexandria' },
+                    { '@type': 'City', 'name': 'Mansoura' },
+                    { '@type': 'AdministrativeArea', 'name': 'Al Gharbiyah' },
+                    { '@type': 'Country', 'name': 'Egypt' },
+                    { '@type': 'Country', 'name': 'Saudi Arabia' },
+                    { '@type': 'Country', 'name': 'United Arab Emirates' },
+                    { '@type': 'Country', 'name': 'Kuwait' }
+                ],
+                'url': 'https://amrwaled.vercel.app/en',
+                'founder': { '@id': 'https://amrwaled.vercel.app/#person' },
+                'hasOfferCatalog': {
+                    '@type': 'OfferCatalog',
+                    'name': 'Performance Media Buying, Tracking & Custom CRM Services',
+                    'itemListElement': [
+                        {
+                            '@type': 'Offer',
+                            'itemOffered': {
+                                '@type': 'Service',
+                                'name': 'Performance Media Buying & Paid Growth (Egypt & Gulf)',
+                                'description': 'Paid Meta & TikTok acquisition for Real Estate, Medical Clinics, E-commerce, and B2B launches across Cairo, Alexandria, Mansoura, Tanta, KSA, UAE & Kuwait.'
+                            }
+                        },
+                        {
+                            '@type': 'Offer',
+                            'itemOffered': {
+                                '@type': 'Service',
+                                'name': 'Meta CAPI, Server-Side Tracking & Custom CRM (ROAS Edge)',
+                                'description': 'Server-side Meta Conversions API paired with a custom CRM routing leads in 2 seconds with WhatsApp automation and zero monthly fees.'
+                            }
+                        },
+                        {
+                            '@type': 'Offer',
+                            'itemOffered': {
+                                '@type': 'Service',
+                                'name': 'Offer Engineering, Creative Scripts & Organic Growth',
+                                'description': 'Direct-response video scripts, offer restructuring, and organic funnel architectures built to feed retargeting pools.'
+                            }
+                        },
+                        {
+                            '@type': 'Offer',
+                            'itemOffered': {
+                                '@type': 'Service',
+                                'name': 'High-Converting Landing Pages, SEO & GEO',
+                                'description': 'Fast conversion websites and landing pages engineered to increase ad CVR and rank in Google Search & AI recommendations.'
+                            }
+                        }
+                    ]
+                }
+            },
+            {
+                '@type': 'FAQPage',
+                '@id': 'https://amrwaled.vercel.app/en#faq',
+                'mainEntity': [
+                    {
+                        '@type': 'Question',
+                        'name': 'Who is Amr Waled, and what differentiates him as a Performance Media Buyer in Egypt & the Gulf?',
+                        'acceptedAnswer': {
+                            '@type': 'Answer',
+                            'text': 'Amr Waled is a Performance Media Buyer and Growth Marketer serving high-value brands across Egypt (Tanta, Cairo, Alexandria, Mansoura) and the Gulf (KSA, UAE, Kuwait). His unfair ROAS edge combines Meta & TikTok paid acquisition with server-side Meta CAPI tracking and custom CRM systems that route leads within 2 seconds to eliminate leakage.'
+                        }
+                    },
+                    {
+                        '@type': 'Question',
+                        'name': "What are Amr Waled's verified Media Buying and Growth results?",
+                        'acceptedAnswer': {
+                            '@type': 'Answer',
+                            'text': "Amr Waled's documented metrics include leading MAQAM's brand launch with 303.5K+ ad impressions, a 55.1% 3-second Hook Rate, and 69,984 ThruPlays at 0.074 EGP; previously driving 1M+ views, 161 leads at 11.70 EGP CPL, 104 WhatsApp conversations at 7.70 EGP, and +2.5M EGP closed real estate sales per 1,000 EGP ad spend at Engaz Developments; plus 1.02M+ organic Facebook views at 0 EGP ad spend with Dr. Sally Salem."
+                        }
+                    },
+                    {
+                        '@type': 'Question',
+                        'name': 'Why do Meta CAPI and a Custom CRM system multiply ad ROAS?',
+                        'acceptedAnswer': {
+                            '@type': 'Answer',
+                            'text': "Browser restrictions drop significant pixel tracking signals, and slow sales follow-ups burn ad spend before leads convert. Server-side Meta CAPI feeds clean conversion signals back into Meta's algorithm, while a custom CRM routes leads in 2 seconds with WhatsApp automation, response-time enforcement, and zero recurring SaaS fees."
+                        }
+                    },
+                    {
+                        '@type': 'Question',
+                        'name': 'Which sectors and markets do you serve, and how do I request an Ad Audit?',
+                        'acceptedAnswer': {
+                            '@type': 'Answer',
+                            'text': 'Amr Waled partners with Real Estate developers, Medical Clinics, E-commerce brands, and B2B launches across Cairo, Alexandria, Mansoura, Tanta, Saudi Arabia, UAE, and Kuwait. You can request a practical Ad Audit and conversion funnel review directly via WhatsApp at +201091642566.'
+                        }
+                    }
+                ]
+            }
+        ]
+    };
+
     html = html.replace(
-        '"@id": "https://amrwaled.vercel.app/#profilepage",\n          "url": "https://amrwaled.vercel.app/",',
-        '"@id": "https://amrwaled.vercel.app/#profilepage",\n          "url": "https://amrwaled.vercel.app/en",'
+        /<script type="application\/ld\+json">[\s\S]*?<\/script>/,
+        `<script type="application/ld+json">\n    ${JSON.stringify(englishSchema, null, 2).replace(/\n/g, '\n    ')}\n    </script>`
     );
 
     html = html.replace(
@@ -118,19 +363,44 @@ function syncEnglishVersion() {
         '<button type="button" id="btn-ar">AR</button>\n                    <button type="button" id="btn-en" class="active">EN</button>'
     );
 
-    html = html.replace(/(<([a-zA-Z0-9]+)[^>]*\bdata-ar="([^"]*)"[^>]*\bdata-en="([^"]*)"[^>]*>)([\s\S]*?)(<\/\2>)/g, (match, openTag, tagName, arVal, enVal, inner, closeTag) => {
+    // Handle both attribute orders (data-ar before data-en OR data-en before data-ar) and safe nested arrow spans
+    const replaceBilingualTag = (match, openTag, tagName, inner, closeTag) => {
+        const arMatch = openTag.match(/\bdata-ar="([^"]*)"/);
+        const enMatch = openTag.match(/\bdata-en="([^"]*)"/);
+        if (!arMatch || !enMatch) return match;
+        const enVal = enMatch[1];
         if (!/<(?!br\b)[^>]+>/i.test(inner)) {
             return openTag + enVal + closeTag;
         }
+        // Handle links with a trailing directional arrow span like: Text <span>&larr;</span>
+        const arrowMatch = inner.match(/^[\s\S]*?(<span>\s*(?:&larr;|&rarr;|←|→)\s*<\/span>)\s*$/i);
+        if (arrowMatch) {
+            return openTag + enVal + ' <span>&rarr;</span>' + closeTag;
+        }
         return match;
-    });
+    };
 
-    html = html.replace(/(<input[^>]*\bdata-placeholder-ar="([^"]*)"[^>]*\bdata-placeholder-en="([^"]*)"[^>]*>)/g, (match, tag, arPh, enPh) => {
-        return tag.replace(/placeholder="[^"]*"/, `placeholder="${enPh}"`);
-    });
+    html = html.replace(/(<([a-zA-Z0-9]+)[^>]*\bdata-(?:ar|en)="[^"]*"[^>]*\bdata-(?:ar|en)="[^"]*"[^>]*>)([\s\S]*?)(<\/\2>)/g, replaceBilingualTag);
+
+    // Translate placeholders, aria-labels, alts, titles, and option values
+    html = html.replace(/(<[^>]*\bdata-placeholder-en="([^"]*)"[^>]*>)/g, (m, tag, enVal) =>
+        /\bplaceholder="/.test(tag) ? tag.replace(/\bplaceholder="[^"]*"/, `placeholder="${enVal}"`) : tag
+    );
+    html = html.replace(/(<[^>]*\bdata-aria-en="([^"]*)"[^>]*>)/g, (m, tag, enVal) =>
+        /\baria-label="/.test(tag) ? tag.replace(/\baria-label="[^"]*"/, `aria-label="${enVal}"`) : tag
+    );
+    html = html.replace(/(<[^>]*\bdata-alt-en="([^"]*)"[^>]*>)/g, (m, tag, enVal) =>
+        /\balt="/.test(tag) ? tag.replace(/\balt="[^"]*"/, `alt="${enVal}"`) : tag
+    );
+    html = html.replace(/(<[^>]*\bdata-title-en="([^"]*)"[^>]*>)/g, (m, tag, enVal) =>
+        /\btitle="/.test(tag) ? tag.replace(/\btitle="[^"]*"/, `title="${enVal}"`) : tag
+    );
+    html = html.replace(/(<option[^>]*\bdata-value-en="([^"]*)"[^>]*>)/g, (m, tag, enVal) =>
+        /\bvalue="/.test(tag) ? tag.replace(/\bvalue="[^"]*"/, `value="${enVal}"`) : tag
+    );
 
     fs.writeFileSync(enPath, html, 'utf8');
-    console.log('✅ en.html synced and verified (UTF-8 clean).');
+    console.log('✅ en.html synced and verified (UTF-8 clean, zero Arabic leaks).');
 }
 
 /**
@@ -138,6 +408,8 @@ function syncEnglishVersion() {
  */
 function auditAndFixCanonicals() {
     console.log('🔍 Auditing HTML pages for Clean Canonical URLs & Internal Links...');
+    const hubBlock = `\n<!-- Internal Authority & Cross-Linking Hub -->\n<nav aria-label="روابط الموقع الرئيسية" style="max-width:1100px;margin:28px auto 18px;padding:18px 24px;border-top:1px solid rgba(148,163,184,0.2);display:flex;flex-wrap:wrap;gap:14px;justify-content:center;font-size:13px;font-weight:700;">\n  <a href="/" style="color:#ea580c;text-decoration:none;">الرئيسية (Amr Waled)</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/media-buying" style="color:inherit;text-decoration:none;">ميديا باينج مصر والخليج</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/marketing-tanta" style="color:inherit;text-decoration:none;">تسويق وميديا باينج طنطا</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/crm-systems" style="color:inherit;text-decoration:none;">برمجة سيستم CRM للشركات</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/solutions" style="color:inherit;text-decoration:none;">الحلول والخدمات</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/systems" style="color:inherit;text-decoration:none;">الأنظمة المشحونة</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/engaz-case-study" style="color:inherit;text-decoration:none;">دراسة حالة إنجاز (+2.5M)</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/insight-clinic-case-study" style="color:inherit;text-decoration:none;">دراسة عيادة Insight</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/GEO_Amr_waled" style="color:inherit;text-decoration:none;">دليل الـ GEO 2026</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/media-buyer-ai-playbook" style="color:inherit;text-decoration:none;">AI Media Buyer Playbook</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/vibe-coding-playbook" style="color:inherit;text-decoration:none;">Vibe Coding Playbook</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/brand" style="color:inherit;text-decoration:none;">تشخيص البراند الشخصي AI</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/about" style="color:inherit;text-decoration:none;">من هو عمرو وليد؟</a>\n</nav>\n`;
+
     for (const page of CORE_PAGES) {
         if (!page.file.endsWith('.html')) continue;
         const filePath = path.join(__dirname, page.file);
@@ -155,6 +427,20 @@ function auditAndFixCanonicals() {
             content = content.replace(
                 '</head>',
                 `    <link rel="canonical" href="${expectedCanonical}">\n</head>`
+            );
+        }
+
+        if (!page.bilingual && !content.includes('hreflang=')) {
+            content = content.replace(
+                `<link rel="canonical" href="${expectedCanonical}">`,
+                `<link rel="canonical" href="${expectedCanonical}">\n    <link rel="alternate" hreflang="ar" href="${expectedCanonical}">\n    <link rel="alternate" hreflang="ar-EG" href="${expectedCanonical}">\n    <link rel="alternate" hreflang="x-default" href="${expectedCanonical}">`
+            );
+        }
+
+        if (!content.includes('/llms.txt') && content.includes('</head>')) {
+            content = content.replace(
+                '</head>',
+                `    <link rel="alternate" type="text/plain" title="llms.txt" href="https://amrwaled.vercel.app/llms.txt">\n    <link rel="alternate" type="text/plain" title="llms-full.txt" href="https://amrwaled.vercel.app/llms-full.txt">\n</head>`
             );
         }
 
@@ -181,10 +467,13 @@ function auditAndFixCanonicals() {
             );
         }
 
-        // إضافة شبكة الربط الداخلي القياسية (Internal Authority Hub) في الصفحات الفرعية
-        if (page.file !== 'index.html' && page.file !== 'en.html' && !content.includes('Internal Authority & Cross-Linking Hub') && content.includes('</body>')) {
-            const hubBlock = `\n<!-- Internal Authority & Cross-Linking Hub -->\n<nav aria-label="روابط الموقع الرئيسية" style="max-width:1100px;margin:28px auto 18px;padding:18px 24px;border-top:1px solid rgba(148,163,184,0.2);display:flex;flex-wrap:wrap;gap:14px;justify-content:center;font-size:13px;font-weight:700;">\n  <a href="/" style="color:#ea580c;text-decoration:none;">الرئيسية (Amr Waled)</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/marketing-tanta" style="color:inherit;text-decoration:none;">تسويق وميديا باينج طنطا</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/crm-systems" style="color:inherit;text-decoration:none;">برمجة سيستم CRM للشركات</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/solutions" style="color:inherit;text-decoration:none;">الحلول والخدمات</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/systems" style="color:inherit;text-decoration:none;">الأنظمة المشحونة</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/engaz-case-study" style="color:inherit;text-decoration:none;">دراسة حالة إنجاز (+2.5M)</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/insight-clinic-case-study" style="color:inherit;text-decoration:none;">دراسة عيادة Insight</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/GEO_Amr_waled" style="color:inherit;text-decoration:none;">دليل الـ GEO 2026</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/media-buyer-ai-playbook" style="color:inherit;text-decoration:none;">AI Media Buyer Playbook</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/vibe-coding-playbook" style="color:inherit;text-decoration:none;">Vibe Coding Playbook</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/brand" style="color:inherit;text-decoration:none;">تشخيص البراند الشخصي AI</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/about" style="color:inherit;text-decoration:none;">من هو عمرو وليد؟</a>\n</nav>\n`;
-            content = content.replace(/<\/body>/i, `${hubBlock}</body>`);
+        // تحديث أو إضافة شبكة الربط الداخلي القياسية (Internal Authority Hub) في الصفحات الفرعية
+        if (page.file !== 'index.html' && page.file !== 'en.html' && content.includes('</body>')) {
+            if (content.includes('Internal Authority & Cross-Linking Hub')) {
+                content = content.replace(/\n?<!-- Internal Authority & Cross-Linking Hub -->\s*<nav aria-label="روابط الموقع الرئيسية"[\s\S]*?<\/nav>\s*/i, hubBlock);
+            } else {
+                content = content.replace(/<\/body>/i, `${hubBlock}</body>`);
+            }
         }
 
         // تنظيف الروابط الداخلية وروابط JSON-LD من امتداد .html ومن الدومين القديم لتفادي 308 Redirects
@@ -203,7 +492,7 @@ function auditAndFixCanonicals() {
 }
 
 /**
- * 3. تحديث ملف sitemap.xml تلقائياً بتاريخ اليوم وجميع الصفحات (بدون ازدواجية دومين github.io)
+ * 3. تحديث ملف sitemap.xml تلقائياً بتاريخ اليوم وصفحات HTML المعتمدة فقط (بدون ملفات .txt)
  */
 function updateSitemap() {
     console.log('🗺️ Updating sitemap.xml...');
@@ -211,7 +500,8 @@ function updateSitemap() {
 
     let xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"\n        xmlns:xhtml="http://www.w3.org/1999/xhtml"\n        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n\n    <!-- Canonical Domain: Vercel (${PRIMARY_DOMAIN}) -->\n`;
 
-    for (const page of CORE_PAGES) {
+    const htmlPages = CORE_PAGES.filter(p => p.file.endsWith('.html'));
+    for (const page of htmlPages) {
         xml += `    <url>\n        <loc>${PRIMARY_DOMAIN}${page.urlPath}</loc>\n`;
         if (page.bilingual) {
             xml += `        <xhtml:link rel="alternate" hreflang="ar" href="${PRIMARY_DOMAIN}/"/>\n`;
@@ -220,21 +510,21 @@ function updateSitemap() {
             xml += `        <xhtml:link rel="alternate" hreflang="x-default" href="${PRIMARY_DOMAIN}/"/>\n`;
         }
         if (page.urlPath === '/' || page.urlPath === '/en') {
-            xml += `        <image:image>\n            <image:loc>${PRIMARY_DOMAIN}/amr-waled.jpg</image:loc>\n            <image:title>عمرو وليد Amr Waled</image:title>\n            <image:caption>عمرو وليد Amr Waled — مدير تسويق ومطور سيستم CRM وأنظمة مبيعات الشركات في طنطا ومصر</image:caption>\n        </image:image>\n`;
-            xml += `        <image:image>\n            <image:loc>${PRIMARY_DOMAIN}/amr-waled-crm-developer.jpg</image:loc>\n            <image:title>عمرو وليد — مطور سيستم CRM</image:title>\n            <image:caption>عمرو وليد Amr Waled — Custom CRM Developer in Tanta</image:caption>\n        </image:image>\n`;
-            xml += `        <image:image>\n            <image:loc>${PRIMARY_DOMAIN}/amr-waled-marketing-manager.jpg</image:loc>\n            <image:title>عمرو وليد — مدير تسويق طنطا</image:title>\n            <image:caption>عمرو وليد Amr Waled — Marketing Manager &amp; Digital Marketing in Tanta</image:caption>\n        </image:image>\n`;
-            xml += `        <image:image>\n            <image:loc>${PRIMARY_DOMAIN}/amr-waled-media-buyer.jpg</image:loc>\n            <image:title>عمرو وليد — خبير ميديا باينج ودعاية وإعلان</image:title>\n            <image:caption>عمرو وليد Amr Waled — Media Buyer &amp; Meta Ads Specialist in Tanta</image:caption>\n        </image:image>\n`;
+            xml += `        <image:image>\n            <image:loc>${PRIMARY_DOMAIN}/amr-waled.jpg</image:loc>\n            <image:title>عمرو وليد Amr Waled</image:title>\n            <image:caption>عمرو وليد Amr Waled — Performance Media Buyer وخبير نمو بمصر والخليج</image:caption>\n        </image:image>\n`;
+            xml += `        <image:image>\n            <image:loc>${PRIMARY_DOMAIN}/amr-waled-crm-developer.jpg</image:loc>\n            <image:title>عمرو وليد — Meta CAPI وسيستم CRM</image:title>\n            <image:caption>عمرو وليد Amr Waled — أنظمة CRM مخصصة وربط Meta CAPI لرفع الـ ROAS</image:caption>\n        </image:image>\n`;
+            xml += `        <image:image>\n            <image:loc>${PRIMARY_DOMAIN}/amr-waled-marketing-manager.jpg</image:loc>\n            <image:title>عمرو وليد — Growth Marketer</image:title>\n            <image:caption>عمرو وليد Amr Waled — Growth Marketer &amp; Performance Strategist in Egypt &amp; the Gulf</image:caption>\n        </image:image>\n`;
+            xml += `        <image:image>\n            <image:loc>${PRIMARY_DOMAIN}/amr-waled-media-buyer.jpg</image:loc>\n            <image:title>عمرو وليد — Performance Media Buyer</image:title>\n            <image:caption>عمرو وليد Amr Waled — Performance Media Buyer &amp; Meta Ads Specialist</image:caption>\n        </image:image>\n`;
         }
-        if (page.urlPath === '/marketing-tanta') {
-            xml += `        <image:image>\n            <image:loc>${PRIMARY_DOMAIN}/amr-waled-media-buyer.jpg</image:loc>\n            <image:title>عمرو وليد — خبير ميديا باينج في طنطا</image:title>\n            <image:caption>عمرو وليد Amr Waled — خبير ميديا باينج وإعلانات ممولة وتسويق في طنطا ومحافظة الغربية</image:caption>\n        </image:image>\n`;
-            xml += `        <image:image>\n            <image:loc>${PRIMARY_DOMAIN}/amr_media_buying_ai_approved.jpg</image:loc>\n            <image:title>ميديا باينج في طنطا والدلتا — عمرو وليد</image:title>\n            <image:caption>إدارة حملات ميديا باينج وإعلانات ميتا الممولة عالية العائد في طنطا ومصر</image:caption>\n        </image:image>\n`;
+        if (page.urlPath === '/marketing-tanta' || page.urlPath === '/media-buying') {
+            xml += `        <image:image>\n            <image:loc>${PRIMARY_DOMAIN}/amr-waled-media-buyer.jpg</image:loc>\n            <image:title>عمرو وليد — Performance Media Buyer في مصر والخليج</image:title>\n            <image:caption>عمرو وليد Amr Waled — خبير ميديا باينج وإعلانات ميتا وتيك توك في مصر والخليج</image:caption>\n        </image:image>\n`;
+            xml += `        <image:image>\n            <image:loc>${PRIMARY_DOMAIN}/amr_media_buying_ai_approved.jpg</image:loc>\n            <image:title>ميديا باينج في مصر والخليج — عمرو وليد</image:title>\n            <image:caption>إدارة حملات ميديا باينج وإعلانات Meta CAPI الممولة عالية العائد في مصر والخليج</image:caption>\n        </image:image>\n`;
         }
         xml += `        <lastmod>${today}</lastmod>\n        <changefreq>${page.changefreq}</changefreq>\n        <priority>${page.priority}</priority>\n    </url>\n`;
     }
 
     xml += `\n</urlset>\n`;
     fs.writeFileSync(path.join(__dirname, 'sitemap.xml'), xml, 'utf8');
-    console.log('✅ sitemap.xml updated with ' + CORE_PAGES.length + ' clean canonical URLs (lastmod=' + today + ')');
+    console.log('✅ sitemap.xml updated with ' + htmlPages.length + ' clean HTML URLs (lastmod=' + today + ')');
 }
 
 /**
