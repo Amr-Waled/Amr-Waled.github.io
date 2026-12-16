@@ -41,7 +41,7 @@
       ]
     },
     {
-      "source": "/(llms.txt|llms-full.txt|CLAUDE_CONTEXT.md|robots.txt)",
+      "source": "/(llms.txt|llms-full.txt|CLAUDE_CONTEXT.md|robots.txt|services.md)",
       "headers": [
         { "key": "Content-Type", "value": "text/plain; charset=utf-8" },
         { "key": "Access-Control-Allow-Origin", "value": "*" },
@@ -75,6 +75,11 @@
     { "source": "/marketing-tanta", "destination": "/marketing-tanta" },
     { "source": "/tanta", "destination": "/marketing-tanta" },
     { "source": "/media-buying", "destination": "/media-buying" },
-    { "source": "/media-buyer", "destination": "/media-buying" }
+    { "source": "/media-buyer", "destination": "/media-buying" },
+    { "source": "/media-buying-en", "destination": "/media-buying-en" },
+    { "source": "/media-buyer-gulf", "destination": "/media-buyer-gulf" },
+    { "source": "/best-media-buyer-egypt", "destination": "/best-media-buyer-egypt" },
+    { "source": "/best-media-buyer-egypt-en", "destination": "/best-media-buyer-egypt-en" },
+    { "source": "/services.md", "destination": "/services.md" }
   ]
 }

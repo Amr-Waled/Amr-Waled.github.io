@@ -7,6 +7,7 @@
     "seo": "node seo-automation.js",
     "seo:push": "node seo-automation.js --push",
     "eval:geo": "node geo-evaluator.js",
+    "daily:seo-geo": "node scripts/daily_seo_geo_engine.mjs",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {

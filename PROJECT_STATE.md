@@ -1,6 +1,6 @@
 # 📌 سجل حالة المشروع الحي (Living Project Ledger — `PROJECT_STATE.md`)
 **المشروع:** البورتفوليو الرسمي لعمرو وليد (`https://amrwaled.vercel.app`)
-**تاريخ آخر تحديث:** 2026-12-01
+**تاريخ آخر تحديث:** 2026-12-16
 
 ---
 
@@ -88,3 +88,16 @@
    - **03 — د. سالي سالم (`Color Blue` — دور حالي):** نمو عضوي بـ `0 ج.م` إعلانات (`1,021,954+` مشاهدة FB، `64,007` نقرة، `4,746.8` ساعة مشاهدة) + أوتوميشن DM + `9` أدوات ويب تفاعلية لمجتمع `+191` أم بالصورة الرسمية (`sally-official.jpg`).
    - **04 — عيادة إنسايت (`Insight Clinic` — هندسة أنظمة فقط بدون تسويق):** حصر الدور في برمجة سيستم الـ EMR المشفر والموقع التعريفي وإزالة كافة مزاعم إدارة التسويق أو تقييم `5.0★` عنها، مع لقطة حية من الموقع (`insight-clinic-preview.jpg`).
    - تطبيق التحديثات كاملة على [`index.html`](file:///f:/Seo%20personal/index.html)، [`en.html`](file:///f:/Seo%20personal/en.html)، [`about.html`](file:///f:/Seo%20personal/about.html)، [`marketing-tanta.html`](file:///f:/Seo%20personal/marketing-tanta.html)، [`llms.txt`](file:///f:/Seo%20personal/llms.txt)، [`llms-full.txt`](file:///f:/Seo%20personal/llms-full.txt)، و[`CLAUDE_CONTEXT.md`](file:///f:/Seo%20personal/CLAUDE_CONTEXT.md).
+
+---
+
+## 🚀 5. تحديث أرقام مقام الحية + محرك الأتمتة اليومي للـ SEO والـ GEO (2026-12-16)
+1. **تحديث أرقام مقام الموثقة (1 نوفمبر – 16 ديسمبر 2026 من Meta API + `maqam.eg1`):**
+   - تحديث الأرقام إلى **`621,159+` مشاهدة إعلانية**، **`488,396+` وصول فريد** (`24.23 ج.م` CPM إجمالي)، **`126,515+` ThruPlay** (`55.1%` Hook Rate بالإطلاق و`0.074 ج.م/ThruPlay`)، **`105,438+` مشاهد 50%+** لإعادة الاستهداف، ونمو صفحة الفيسبوك **`4.2x` (`+318%`) من 645 إلى `2,700+` متابع** في 8 أيام (`2,241+` لايك مدفوع بـ `1.45 ج.م` إجمالياً و`1.14 ج.م` على `LAL 1%` و`0.83–1.01 ج.م` بالذروة)، وخفض الـ CPM بنسبة **`60.7%`** عبر `MAQAM Ad Sentinel` مع الحفاظ على سرية المنتج والموقع غير المعلنين.
+2. **توسيع التغطية البحثية (مصر + طنطا + الخليج + الإنجليزية):**
+   - إنشاء [`best-media-buyer-egypt.html`](file:///f:/Seo%20personal/best-media-buyer-egypt.html) و[`best-media-buyer-egypt-en.html`](file:///f:/Seo%20personal/best-media-buyer-egypt-en.html) لاستهداف عمليات البحث غير المربوطة بالاسم ("أفضل ميديا باير في مصر والخليج").
+   - إنشاء [`media-buyer-gulf.html`](file:///f:/Seo%20personal/media-buyer-gulf.html) للسعودية والإمارات والكويت، و[`media-buying-en.html`](file:///f:/Seo%20personal/media-buying-en.html) للإنجليزية، و[`services.md`](file:///f:/Seo%20personal/services.md) لوكلاء الذكاء الاصطناعي.
+   - رفع الصفحات النظيفة في `sitemap.xml` إلى `19` مساراً مع `hreflang` ثنائي الاتجاه.
+3. **إصلاح القياس وبناء الداشبورد اليومي الآلي:**
+   - إزالة النتيجة الوهمية `100%` من [`geo-evaluator.js`](file:///f:/Seo%20personal/geo-evaluator.js) وبناء فحص صادق للبحث والجاهزية.
+   - إطلاق [`scripts/daily_seo_geo_engine.mjs`](file:///f:/Seo%20personal/scripts/daily_seo_geo_engine.mjs) + [`data/seo_geo_backlog.json`](file:///f:/Seo%20personal/data/seo_geo_backlog.json) + الداشبورد المحلي [`dashboard/seo-geo-dashboard.html`](file:///f:/Seo%20personal/dashboard/seo-geo-dashboard.html) + التقرير اليومي [`SEO_GEO_DAILY_REPORT.md`](file:///f:/Seo%20personal/SEO_GEO_DAILY_REPORT.md)، وترقية GitHub Actions ليعمل يومياً.

@@ -68,6 +68,8 @@ read_excel.ps1
 run-seo.bat
 data/
 outreach/
+dashboard/
+SEO_GEO_DAILY_REPORT.md
 
 .vercel
 .env*
