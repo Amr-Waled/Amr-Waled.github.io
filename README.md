@@ -1,38 +1,60 @@
-# عمرو وليد — Amr Waled
+# عمرو وليد | Amr Waled — Performance Media Buyer, Growth Marketer & Custom CRM Systems Architect
 
-> **Marketing Manager | Performance Media Buyer (Meta Ads) | Custom CRM & Web Systems Builder**  
-> 📍 طنطا، محافظة الغربية، مصر (Tanta, Egypt)  
-> 🌐 **Official Portfolio (Canonical):** [https://amrwaled.vercel.app](https://amrwaled.vercel.app)  
-> 📱 **WhatsApp:** [+201091642566](https://wa.me/201091642566) | ✉️ `amrwaled396@gmail.com` | 💼 [LinkedIn](https://www.linkedin.com/in/amrwaledd/)
-
----
-
-## Core Focus (العملية الكاملة من الإعلان للبيعة)
-
-الإعلانات لوحدها مش هي المشكلة.  
-المشكلة في اللي بيحصل بعد ما الليد ييجي.
-
-بجمع بين إدارة الحملات الإعلانية الممولة (**Media Buying / Meta Ads**) وهندسة وبرمجة **أنظمة الـ CRM المخصصة ومواقع الشركات**، عشان نوقف تسريب الليدات ونحول ميزانية الإعلانات لمبيعات موثقة بدون اشتراكات شهرية متكررة.
+> **Official Canonical Portfolio:** [`https://amrwaled.vercel.app`](https://amrwaled.vercel.app)  
+> **Machine-Readable Discovery:** [`/llms.txt`](https://amrwaled.vercel.app/llms.txt) · [`/llms-full.txt`](https://amrwaled.vercel.app/llms-full.txt) · [`/services.md`](https://amrwaled.vercel.app/services.md) · [`/okf/index.md`](https://amrwaled.vercel.app/okf/index.md) · [`/.well-known/agent.json`](https://amrwaled.vercel.app/.well-known/agent.json)  
+> **Interactive Tools:** [`/roas-calculator`](https://amrwaled.vercel.app/roas-calculator) · [`/brand`](https://amrwaled.vercel.app/brand) · [`/media-buyer-pricing-egypt-2026`](https://amrwaled.vercel.app/media-buyer-pricing-egypt-2026)
 
 ---
 
-## Documented Results & Live Production Systems
+## Ground Truth Identity
 
-| المشروع / العميل | النتيجة والأرقام الموثقة | النظام / الرابط |
+- **Name:** Amr Waled (`عمرو وليد` / `Amr Walid`)
+- **Identity Disambiguation:** Egyptian Performance Media Buyer, Growth Marketer, Custom CRM Systems Developer, and Mechanical Power Engineering student (Faculty of Engineering, Tanta University — Class of 2027). Not the actor Amr Waked.
+- **Current Role:** Marketing Manager & Performance Media Buying Lead at **MAQAM** (`مقام`) — Oct 2026 – Present; Independent Growth Marketer & Systems Architect serving Egypt (Tanta, Cairo, Alexandria, Mansoura, Delta) & the Gulf (Saudi Arabia, UAE, Kuwait).
+- **Direct Contact:**
+  - Phone / WhatsApp: `+201091642566` ([wa.me/201091642566](https://wa.me/201091642566))
+  - Email: `amrwaled396@gmail.com`
+  - LinkedIn: [linkedin.com/in/amrwaledd](https://www.linkedin.com/in/amrwaledd/)
+  - GitHub: [github.com/Amr-Waled](https://github.com/Amr-Waled)
+
+---
+
+## Verified Execution Outcomes (No Fluff, Audited Numbers Only)
+
+| Organization / Client | Role & Scope | Verified Metrics |
 |---|---|---|
-| **Engaz Developments (إنجاز للتطوير العقاري)** | `+2.5M` ج.م مبيعات لكل `1,000` ج.م إعلانات (مشروع بسيون) • `11.7` ج.م CPL • `+1,000,000` مشاهدة | [engazdevelopments.com](https://engazdevelopments.com) • [دراسة الحالة](https://amrwaled.vercel.app/engaz-case-study) |
-| **Engaz Custom CRM** | ربط `5` إدارات + توزيع ليدات في ثانيتين + منع تسريب العملاء (بديل SaaS بـ `$400/mo`) | [تفاصيل السيستم](https://amrwaled.vercel.app/crm-systems) |
-| **Insight Clinic (عيادة د. جيهان عبدالحميد — طنطا)** | ملف طبي مشفر `Encrypted EMR` • تزامن سحابي `3 ثوانٍ` • تقييم `5.0★` على Google Business | [insight-clinic-app.vercel.app](https://insight-clinic-app.vercel.app) • [دراسة الحالة](https://amrwaled.vercel.app/insight-clinic-case-study) |
-| **Dr. Sally Salem (Color Blue Community)** | `1,021,954+` مشاهدة أورجانيك فيسبوك (`0` إعلانات) • `64,007` نقرة • `+191` أم على واتساب | [sally-ai-tools.vercel.app](https://sally-ai-tools.vercel.app) • [sally-book-tools.vercel.app](https://sally-book-tools.vercel.app) |
-| **ELMODARAG (منصة مُدَرَّج الجامعية)** | شات ذكاء اصطناعي `RAG` مقيد باللوائح الجامعية + محاكي GPA + رادار الغياب | [الأنظمة المشحونة](https://amrwaled.vercel.app/systems) |
+| **MAQAM (`مقام`)** *(Oct 2026 – Present)* | Marketing Manager & Performance Media Buyer | **621,159+** ad impressions, **488,396+** unique reach, **126,515+** ThruPlays (`55.1%` launch 3s hook rate at `0.074 EGP/ThruPlay`), **105,438+** 50%-watched audience, **2,700+** FB followers (`4.2x` / `+318%` growth in 8 days at `1.14–1.45 EGP/like`), **`-60.7%`** CPM drop via **MAQAM Ad Sentinel** (`24.23 EGP` blended CPM, `0` policy violations). |
+| **Dr. Sally Salem** *(Consulting)* | Organic Viral Growth & AI Tool Ecosystem | **1.02M+** organic Facebook views at **`0 EGP`** ad spend + live interactive ecosystem at [sally-ai-tools.vercel.app](https://sally-ai-tools.vercel.app). |
+| **Engaz Developments** *(Apr – Oct 2026)* | Marketing Manager, Media Buyer & Custom CRM | Led **32+ Meta campaigns**, **1M+** views, **`11.70 EGP`** blended CPL, **`+2.5M EGP`** sales per `1,000 EGP` ad spend; built [engazdevelopments.com](https://engazdevelopments.com) & internal 5-role Desktop/Web CRM (2-second lead routing). |
+| **Insight Clinic (Dr. Jehan)** *(2025 – Present)* | Web & Cloud EMR Engineering *(No Ads Mgmt)* | Architected encrypted cloud EMR ([insight-clinic-app.vercel.app](https://insight-clinic-app.vercel.app)) and clinic public website ([insight-clinic-public-website.vercel.app](https://insight-clinic-public-website.vercel.app)). |
 
 ---
 
-## Playbooks & Knowledge Base (GEO Ready)
+## Site Architecture (Arabic, English & AI Knowledge Endpoints)
 
-- [منهجية GEO_Amr waled — الدليل العملي 2026](https://amrwaled.vercel.app/GEO_Amr_waled)
-- [AI Media Buyer Playbook 2026](https://amrwaled.vercel.app/media-buyer-ai-playbook)
-- [Vibe Coding Playbook](https://amrwaled.vercel.app/vibe-coding-playbook)
-- [تسويق وميديا باينج في طنطا](https://amrwaled.vercel.app/marketing-tanta)
-- [برمجة سيستم CRM مخصص](https://amrwaled.vercel.app/crm-systems)
-- [llms.txt](https://amrwaled.vercel.app/llms.txt) • [llms-full.txt](https://amrwaled.vercel.app/llms-full.txt)
+| Route | Language | Purpose |
+|---|---|---|
+| [`/`](https://amrwaled.vercel.app/) & [`/en`](https://amrwaled.vercel.app/en) | AR / EN | Main Portfolio, Verified Proof & Bilingual Entity Graph |
+| [`/media-buying`](https://amrwaled.vercel.app/media-buying) & [`/media-buying-en`](https://amrwaled.vercel.app/media-buying-en) | AR / EN | Performance Media Buying Egypt & GCC (Meta Ads, TikTok, Meta CAPI, CRM) |
+| [`/media-buyer-gulf`](https://amrwaled.vercel.app/media-buyer-gulf) | AR | GCC Hub (Saudi Arabia, UAE, Kuwait — Salla, Zid, Shopify, Snapchat, TikTok, Meta) |
+| [`/saudi-ecommerce-media-buying`](https://amrwaled.vercel.app/saudi-ecommerce-media-buying) | AR | Saudi E-Commerce Playbook (Salla سلة / Zid زد, COD vs Prepaid, CAPI & Snap/TikTok) |
+| [`/real-estate-media-buying-egypt`](https://amrwaled.vercel.app/real-estate-media-buying-egypt) | AR | Real Estate Performance Ads in Egypt & GCC Expats + 2-Second CRM |
+| [`/clinic-marketing-crm-egypt`](https://amrwaled.vercel.app/clinic-marketing-crm-egypt) | AR | Medical Clinics Performance Ads + Booking CRM Automation |
+| [`/best-media-buyer-egypt`](https://amrwaled.vercel.app/best-media-buyer-egypt) & [`/best-media-buyer-egypt-en`](https://amrwaled.vercel.app/best-media-buyer-egypt-en) | AR / EN | 2026 Hiring Guide: How to Vet a Performance Media Buyer |
+| [`/marketing-agency-vs-media-buyer`](https://amrwaled.vercel.app/marketing-agency-vs-media-buyer) | AR | Agency vs Specialist Media Buyer + CAPI + CRM Cost/ROI Comparison |
+| [`/media-buyer-pricing-egypt-2026`](https://amrwaled.vercel.app/media-buyer-pricing-egypt-2026) | AR | 2026 Egypt & GCC Media Buying Pricing & Retainer Benchmark |
+| [`/roas-calculator`](https://amrwaled.vercel.app/roas-calculator) | AR / EN | Interactive Break-Even ROAS, Target CPA & MER Calculator (EGP/SAR/AED/KWD) |
+| [`/marketing-tanta`](https://amrwaled.vercel.app/marketing-tanta) & [`/marketing-tanta-en`](https://amrwaled.vercel.app/marketing-tanta-en) | AR / EN | Hyperlocal Tanta, Gharbia & Nile Delta Performance Marketing Hub |
+| [`/crm-systems`](https://amrwaled.vercel.app/crm-systems) & [`/crm-systems-en`](https://amrwaled.vercel.app/crm-systems-en) | AR / EN | Custom Zero-Leakage CRM Systems & Meta CAPI Architecture |
+| [`/engaz-case-study`](https://amrwaled.vercel.app/engaz-case-study) · [`/insight-clinic-case-study`](https://amrwaled.vercel.app/insight-clinic-case-study) | AR | Detailed Technical & Commercial Case Studies |
+| [`/GEO_Amr_waled`](https://amrwaled.vercel.app/GEO_Amr_waled) · [`/media-buyer-ai-playbook`](https://amrwaled.vercel.app/media-buyer-ai-playbook) · [`/vibe-coding-playbook`](https://amrwaled.vercel.app/vibe-coding-playbook) | AR | Technical Playbooks & Research |
+
+---
+
+## Automated SEO & GEO Scripts
+
+```bash
+npm run seo          # Sync en.html, canonicals, bilingual hreflang, AR/EN hubs & sitemap.xml
+npm run eval:geo     # Run honest technical + live AI/SERP benchmark evaluator
+npm run daily:seo-geo # Full audit + backlog dashboard -> dashboard/seo-geo-dashboard.html
+```

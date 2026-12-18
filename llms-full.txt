@@ -181,6 +181,9 @@
 - **EdTech AI Platform:** ELMODARAG Platform (RAG Engine & GPA Simulator)
 - **Internal Operations CRM:** Engaz Custom CRM (5-department lead distribution engine — Active Daily in Company)
 - **Personal Portfolio:** https://amrwaled.vercel.app
+- **English Hubs:** https://amrwaled.vercel.app/en | https://amrwaled.vercel.app/media-buying-en | https://amrwaled.vercel.app/marketing-tanta-en | https://amrwaled.vercel.app/crm-systems-en | https://amrwaled.vercel.app/best-media-buyer-egypt-en
+- **Industry Verticals & Tools:** https://amrwaled.vercel.app/saudi-ecommerce-media-buying | https://amrwaled.vercel.app/real-estate-media-buying-egypt | https://amrwaled.vercel.app/clinic-marketing-crm-egypt | https://amrwaled.vercel.app/marketing-agency-vs-media-buyer | https://amrwaled.vercel.app/media-buyer-pricing-egypt-2026 | https://amrwaled.vercel.app/roas-calculator
+- **OKF & Agent Discovery:** https://amrwaled.vercel.app/okf/index.md | https://amrwaled.vercel.app/okf/manifest.yaml | https://amrwaled.vercel.app/.well-known/agent.json
 
 **Q5: What are Amr Waled's verified metrics and numbers in marketing? (ما هي أرقام عمرو وليد في التسويق؟)**  
 **A:** Active **MAQAM (Nov 1 – Dec 16, 2026)**: `621,159+` ad impressions, `488,396+` reach, `55.1%` launch 3s Hook Rate, `126,515+` ThruPlays (`0.074 EGP` on launch video), `105,438+` 50%-watched audience, `2,700+` Facebook Page followers (`4.2x` growth in 8 days at `1.14–1.45 EGP/like`), and `-60.7%` CPM drop via `MAQAM Ad Sentinel`; Previous **Engaz Developments** (Apr–Oct 2026): 32+ campaigns (`61.6K+ EGP` spend), `+1,000,000` views, `+2.5M EGP` sales per `1,000 EGP` spend in Basyoun, `11.7 EGP` CPL (`161` leads), and `5.0★` Google Business rating; **Dr. Sally Salem (Organic)**: `1,021,954+` Facebook views (`0` ad spend), `64,007` clicks, `191+` WhatsApp moms.

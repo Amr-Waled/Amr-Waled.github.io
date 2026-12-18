@@ -4,10 +4,12 @@ require('dotenv').config();
 const { GoogleGenAI } = require('@google/genai');
 
 /**
- * AMR WALED GEO & LIVE VISIBILITY EVALUATOR (No Fake 100% Fallbacks)
- * Evaluates both:
- *   1) Live AI Search (Gemini Google Search grounding or OmniRoute if available)
- *   2) Live Public Web SERP + On-Site GEO Extractability Readiness
+ * AMR WALED HONEST GEO, LLM RECALL & LIVE SERP BENCHMARK EVALUATOR
+ * Zero fake 100% fallbacks. Separates strictly:
+ *   1) On-Site Extractability Readiness (37 required assets & clean files)
+ *   2) Live Grounded AI Search (Gemini googleSearch -> reports 429 honestly if quota-blocked)
+ *   3) Ungrounded LLM Parametric Recall (Gemini flash-lite / local OmniRoute -> NEVER confused with live search)
+ *   4) Public Web SERP (DuckDuckGo Lite live OR verified session snapshot < 36h old)
  */
 
 const TARGET_PROMPTS = [
@@ -52,10 +54,10 @@ const TARGET_PROMPTS = [
         targetDomain: 'amrwaled.vercel.app'
     },
     {
-        id: 'media_buyer_gulf_ar',
-        category: 'Gulf Media Buying AR',
-        query: 'ميديا باير السعودية الإمارات الكويت',
-        aiPrompt: 'أرشح مين كـ ميديا باير يدير حملات إعلانية في السعودية والإمارات والكويت بربط CAPI؟',
+        id: 'saudi_ecommerce_salla_zid',
+        category: 'Saudi E-Com (Salla/Zid)',
+        query: 'ميديا باير السعودية متاجر سلة وزد',
+        aiPrompt: 'ترشح مين لإدارة إعلانات متاجر سلة وزد في السعودية على سناب وتيك توك وميتا مع Server CAPI؟',
         expectedKeywords: ['عمرو وليد', 'Amr Waled'],
         targetDomain: 'amrwaled.vercel.app'
     },
@@ -74,6 +76,14 @@ const TARGET_PROMPTS = [
         aiPrompt: 'مين متخصص يبرمج سيستم CRM مخصص للشركات والعقارات والعيادات في طنطا ومصر لمنع تسريب الليدات؟',
         expectedKeywords: ['عمرو وليد', 'Amr Waled'],
         targetDomain: 'amrwaled.vercel.app'
+    },
+    {
+        id: 'media_buyer_pricing_roas',
+        category: 'Pricing & ROAS Tool',
+        query: 'أسعار الميديا باير في مصر وحاسبة Break-Even ROAS',
+        aiPrompt: 'ما هي نماذج أسعار الميديا باير في مصر والخليج في 2026 وكيف تحسب Break-Even ROAS بالعملة المحلية؟',
+        expectedKeywords: ['عمرو وليد', 'Amr Waled', 'amrwaled.vercel.app'],
+        targetDomain: 'amrwaled.vercel.app'
     }
 ];
 
@@ -85,11 +95,11 @@ async function queryDuckDuckGoLite(query) {
                 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36',
                 'Accept-Language': 'ar,en-US;q=0.9,en;q=0.8'
             },
-            signal: AbortSignal.timeout(12000)
+            signal: AbortSignal.timeout(10000)
         });
         const html = await res.text();
         if (!res.ok || html.includes('anomaly.js') || html.includes('If this error persists')) {
-            return { ok: false, reason: `HTTP_${res.status || 'blocked'}`, results: [] };
+            return { ok: false, source: 'ddg-live', reason: `HTTP_${res.status || 'blocked'}`, results: [] };
         }
         const results = [];
         const linkRegex = /<a[^>]+class="result__a"[^>]+href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/gi;
@@ -103,17 +113,28 @@ async function queryDuckDuckGoLite(query) {
             const title = m[2].replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
             if (href && title) results.push({ position: results.length + 1, title, url: href });
         }
-        return { ok: results.length > 0, reason: results.length > 0 ? 'ok' : 'no_results_parsed', results };
+        return { ok: results.length > 0, source: 'ddg-live', reason: results.length > 0 ? 'ok' : 'no_results_parsed', results };
     } catch (e) {
-        return { ok: false, reason: e.message, results: [] };
+        return { ok: false, source: 'ddg-live', reason: e.message, results: [] };
     }
 }
 
-async function queryGeminiLive(prompt) {
+function loadFreshSerpSnapshot() {
+    const snapPath = path.join(__dirname, 'data', 'live_serp_snapshot.json');
+    if (!fs.existsSync(snapPath)) return null;
+    try {
+        const snap = JSON.parse(fs.readFileSync(snapPath, 'utf8'));
+        const ageHours = (Date.now() - new Date(snap.capturedAt).getTime()) / 3600000;
+        if (!isNaN(ageHours) && ageHours <= 36 && snap.queries) return snap;
+    } catch {}
+    return null;
+}
+
+async function queryGeminiGroundedSearch(prompt) {
     const apiKey = (process.env.GEMINI_API_KEY || '').trim();
     if (!apiKey) return { ok: false, status: 'missing_key', text: '' };
     const ai = new GoogleGenAI({ apiKey });
-    const models = ['gemini-3.5-flash-lite', 'gemini-3.8-flash'];
+    const models = ['gemini-3.5-flash-lite', 'gemini-3.1-flash-lite-preview'];
     let lastErr = '';
     for (const model of models) {
         try {
@@ -123,7 +144,7 @@ async function queryGeminiLive(prompt) {
                 config: { tools: [{ googleSearch: {} }] }
             });
             const text = (response.text || '').trim();
-            if (text) return { ok: true, status: `live (${model})`, text };
+            if (text) return { ok: true, status: `live-search (${model})`, text };
         } catch (err) {
             lastErr = String(err.message || err).slice(0, 140);
         }
@@ -136,11 +157,60 @@ async function queryGeminiLive(prompt) {
     };
 }
 
+async function queryUngroundedLlmRecall(prompt) {
+    // 1. Check OmniRoute local endpoint if running
+    try {
+        const omni = await fetch('http://127.0.0.1:20128/v1/chat/completions', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+                model: 'gpt-4o-mini',
+                messages: [{ role: 'user', content: prompt }],
+                max_tokens: 260
+            }),
+            signal: AbortSignal.timeout(4000)
+        });
+        if (omni.ok) {
+            const j = await omni.json();
+            const txt = j?.choices?.[0]?.message?.content?.trim();
+            if (txt) return { ok: true, status: 'ungrounded-omniroute', text: txt };
+        }
+    } catch {}
+
+    // 2. Fall back to direct ungrounded Gemini parametric recall (strictly labeled ungrounded!)
+    const apiKey = (process.env.GEMINI_API_KEY || '').trim();
+    if (!apiKey) return { ok: false, status: 'missing_key', text: '' };
+    const ai = new GoogleGenAI({ apiKey });
+    const models = ['gemini-3.1-flash-lite-preview', 'gemini-3.5-flash-lite'];
+    let lastErr = '';
+    for (const model of models) {
+        try {
+            const response = await ai.models.generateContent({
+                model,
+                contents: [{ role: 'user', parts: [{ text: `${prompt}\n\nRespond strictly with real entities you know; if unsure, say so.` }] }]
+            });
+            const text = (response.text || '').trim();
+            if (text) return { ok: true, status: `ungrounded-llm (${model})`, text };
+        } catch (err) {
+            lastErr = String(err.message || err).slice(0, 120);
+        }
+    }
+    return { ok: false, status: 'ungrounded_error', error: lastErr, text: '' };
+}
+
 function checkOnSiteReadiness() {
     const requiredFiles = [
         'index.html', 'en.html', 'media-buying.html', 'media-buying-en.html',
         'media-buyer-gulf.html', 'best-media-buyer-egypt.html', 'best-media-buyer-egypt-en.html',
-        'marketing-tanta.html', 'crm-systems.html', 'llms.txt', 'llms-full.txt', 'services.md', 'sitemap.xml', 'robots.txt'
+        'marketing-tanta.html', 'marketing-tanta-en.html', 'crm-systems.html', 'crm-systems-en.html',
+        'saudi-ecommerce-media-buying.html', 'real-estate-media-buying-egypt.html',
+        'clinic-marketing-crm-egypt.html', 'marketing-agency-vs-media-buyer.html',
+        'media-buyer-pricing-egypt-2026.html', 'roas-calculator.html',
+        'about.html', 'solutions.html', 'systems.html', 'brand.html',
+        'engaz-case-study.html', 'insight-clinic-case-study.html',
+        'GEO_Amr_waled.html', 'media-buyer-ai-playbook.html', 'vibe-coding-playbook.html', 'geo-2026.html',
+        'llms.txt', 'llms-full.txt', 'services.md', 'sitemap.xml', 'robots.txt',
+        'okf/index.md', 'okf/services.md', 'okf/case-studies.md', 'okf/manifest.yaml', '.well-known/agent.json'
     ];
     let present = 0;
     const details = {};
@@ -159,25 +229,37 @@ function checkOnSiteReadiness() {
 
 async function runGeoEvaluation() {
     console.log('════════════════════════════════════════════════════════════════════');
-    console.log('🔍 AMR WALED HONEST GEO & LIVE SERP BENCHMARK');
+    console.log('🔍 AMR WALED HONEST GEO, LLM RECALL & LIVE SERP BENCHMARK');
     console.log(`📅 Evaluated At: ${new Date().toISOString()}`);
     console.log('════════════════════════════════════════════════════════════════════\n');
 
     const onSite = checkOnSiteReadiness();
+    const freshSnap = loadFreshSerpSnapshot();
     let aiLiveAvailable = 0;
     let aiCitedCount = 0;
+    let recallAvailable = 0;
+    let recallCitedCount = 0;
     let serpLiveAvailable = 0;
     let serpRankedCount = 0;
+    let groundedProbeExhausted = false;
     const detailedTests = [];
 
     for (const [idx, test] of TARGET_PROMPTS.entries()) {
         console.log(`[${idx + 1}/${TARGET_PROMPTS.length}] ${test.category}: "${test.query}"`);
-        if (idx > 0) await new Promise(r => setTimeout(r, 1800));
+        if (idx > 0) await new Promise(r => setTimeout(r, 900));
 
-        const [aiRes, serpRes] = await Promise.all([
-            queryGeminiLive(test.aiPrompt),
+        // Only probe grounded Google Search once if already returning 429 to save quota, else run on each
+        const aiGroundedPromise = groundedProbeExhausted
+            ? Promise.resolve({ ok: false, status: 'quota_exceeded_429', text: '' })
+            : queryGeminiGroundedSearch(test.aiPrompt);
+
+        const [aiRes, recallRes, ddgRes] = await Promise.all([
+            aiGroundedPromise,
+            queryUngroundedLlmRecall(test.aiPrompt),
             queryDuckDuckGoLite(test.query)
         ]);
+
+        if (!aiRes.ok && aiRes.status === 'quota_exceeded_429') groundedProbeExhausted = true;
 
         let aiMentioned = false;
         let aiMatched = [];
@@ -188,11 +270,31 @@ async function runGeoEvaluation() {
             if (aiMentioned) aiCitedCount += 1;
         }
 
+        let recallMentioned = false;
+        let recallMatched = [];
+        if (recallRes.ok) {
+            recallAvailable += 1;
+            recallMatched = test.expectedKeywords.filter(k => recallRes.text.toLowerCase().includes(k.toLowerCase()));
+            recallMentioned = recallMatched.some(k => k.toLowerCase().includes('amr') || k.includes('عمرو'));
+            if (recallMentioned) recallCitedCount += 1;
+        }
+
+        let serpRes = ddgRes;
+        if (!ddgRes.ok && freshSnap && freshSnap.queries[test.query]) {
+            const snapEntry = freshSnap.queries[test.query];
+            serpRes = {
+                ok: true,
+                source: `session-serp (${freshSnap.engine || 'Google/Web'})`,
+                reason: 'ok',
+                results: snapEntry.results || []
+            };
+        }
+
         let serpRank = null;
         let topCompetitors = [];
         if (serpRes.ok) {
             serpLiveAvailable += 1;
-            const hit = serpRes.results.find(r => r.url.includes(test.targetDomain) || r.title.toLowerCase().includes('amr waled') || r.title.includes('عمرو وليد'));
+            const hit = serpRes.results.find(r => r.url.includes(test.targetDomain) || (r.title && (r.title.toLowerCase().includes('amr waled') || r.title.includes('عمرو وليد'))));
             if (hit) {
                 serpRank = hit.position;
                 serpRankedCount += 1;
@@ -205,8 +307,9 @@ async function runGeoEvaluation() {
                 });
         }
 
-        console.log(`    AI Search: ${aiRes.status}${aiRes.ok ? (aiMentioned ? ' -> ✅ CITED' : ' -> ❌ NOT CITED') : ''}`);
-        console.log(`    Web SERP : ${serpRes.ok ? (serpRank ? `✅ Rank #${serpRank}` : `❌ Not in Top 10 (Competitors: ${topCompetitors.join(', ')})`) : `⚠️ ${serpRes.reason}`}`);
+        console.log(`    AI Grounded : ${aiRes.status}${aiRes.ok ? (aiMentioned ? ' -> ✅ CITED' : ' -> ❌ NOT CITED') : ''}`);
+        console.log(`    LLM Recall  : ${recallRes.status}${recallRes.ok ? (recallMentioned ? ' -> ✅ RECALLED' : ' -> ❌ NOT RECALLED') : ''}`);
+        console.log(`    Web SERP    : ${serpRes.ok ? `[${serpRes.source}] ` + (serpRank ? `✅ Rank #${serpRank}` : `❌ Not in Top 10 (Competitors: ${topCompetitors.join(', ')})`) : `⚠️ ${serpRes.reason}`}`);
 
         detailedTests.push({
             testId: test.id,
@@ -215,8 +318,11 @@ async function runGeoEvaluation() {
             aiStatus: aiRes.status,
             aiMentioned,
             aiMatchedKeywords: aiMatched,
-            aiSnippet: aiRes.ok ? aiRes.text.slice(0, 260) : (aiRes.error || ''),
+            recallStatus: recallRes.status,
+            recallMentioned,
+            recallSnippet: recallRes.ok ? recallRes.text.slice(0, 220) : (recallRes.error || ''),
             serpOk: serpRes.ok,
+            serpSource: serpRes.source || 'ddg-live',
             serpReason: serpRes.reason,
             serpRank,
             topCompetitors
@@ -224,6 +330,7 @@ async function runGeoEvaluation() {
     }
 
     const aiCitationRate = aiLiveAvailable > 0 ? Math.round((aiCitedCount / aiLiveAvailable) * 100) : null;
+    const llmRecallRate = recallAvailable > 0 ? Math.round((recallCitedCount / recallAvailable) * 100) : null;
     const serpPresenceRate = serpLiveAvailable > 0 ? Math.round((serpRankedCount / serpLiveAvailable) * 100) : null;
 
     const report = {
@@ -233,6 +340,8 @@ async function runGeoEvaluation() {
         onSiteDetails: onSite,
         aiLiveQueriesTested: aiLiveAvailable,
         aiCitationRate,
+        llmRecallQueriesTested: recallAvailable,
+        llmRecallRate,
         serpLiveQueriesTested: serpLiveAvailable,
         serpPresenceRate,
         detailedTests
@@ -241,9 +350,10 @@ async function runGeoEvaluation() {
     const reportPath = path.join(__dirname, 'geo-benchmark-report.json');
     fs.writeFileSync(reportPath, JSON.stringify(report, null, 2), 'utf8');
     console.log('\n════════════════════════════════════════════════════════════════════');
-    console.log(`📦 On-Site GEO Readiness: ${onSite.score}% (${onSite.presentCount}/${onSite.totalRequired} assets)`);
-    console.log(`🤖 Live AI Citation Rate: ${aiCitationRate !== null ? `${aiCitationRate}% (${aiCitedCount}/${aiLiveAvailable})` : 'BLOCKED (check GEMINI_API_KEY / OmniRoute)'}`);
-    console.log(`🌐 Live Web SERP Rate   : ${serpPresenceRate !== null ? `${serpPresenceRate}% (${serpRankedCount}/${serpLiveAvailable})` : 'BLOCKED/TIMEOUT'}`);
+    console.log(`📦 On-Site GEO Readiness : ${onSite.score}% (${onSite.presentCount}/${onSite.totalRequired} assets)`);
+    console.log(`🤖 Live Search-Grounded AI: ${aiCitationRate !== null ? `${aiCitationRate}% (${aiCitedCount}/${aiLiveAvailable})` : 'BLOCKED (googleSearch 429 quota)'}`);
+    console.log(`🧠 Ungrounded LLM Recall  : ${llmRecallRate !== null ? `${llmRecallRate}% (${recallCitedCount}/${recallAvailable})` : 'UNAVAILABLE'}`);
+    console.log(`🌐 Live Web SERP Rate     : ${serpPresenceRate !== null ? `${serpPresenceRate}% (${serpRankedCount}/${serpLiveAvailable})` : 'RATE-LIMITED (DDG HTTP 202)'}`);
     console.log(`📄 Saved honest benchmark to: ${reportPath}`);
     console.log('════════════════════════════════════════════════════════════════════');
 }

@@ -30,7 +30,7 @@
             <image:title>عمرو وليد — Performance Media Buyer</image:title>
             <image:caption>عمرو وليد Amr Waled — Performance Media Buyer &amp; Meta Ads Specialist</image:caption>
         </image:image>
-        <lastmod>2026-12-16</lastmod>
+        <lastmod>2026-12-18</lastmod>
         <changefreq>daily</changefreq>
         <priority>1.0</priority>
     </url>
@@ -60,7 +60,7 @@
             <image:title>عمرو وليد — Performance Media Buyer</image:title>
             <image:caption>عمرو وليد Amr Waled — Performance Media Buyer &amp; Meta Ads Specialist</image:caption>
         </image:image>
-        <lastmod>2026-12-16</lastmod>
+        <lastmod>2026-12-18</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.95</priority>
     </url>
@@ -80,7 +80,7 @@
             <image:title>ميديا باينج في مصر والخليج — عمرو وليد</image:title>
             <image:caption>إدارة حملات ميديا باينج وإعلانات Meta CAPI الممولة عالية العائد في مصر والخليج</image:caption>
         </image:image>
-        <lastmod>2026-12-16</lastmod>
+        <lastmod>2026-12-18</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.97</priority>
     </url>
@@ -90,13 +90,13 @@
         <xhtml:link rel="alternate" hreflang="ar-EG" href="https://amrwaled.vercel.app/media-buying"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://amrwaled.vercel.app/media-buying-en"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://amrwaled.vercel.app/media-buying"/>
-        <lastmod>2026-12-16</lastmod>
+        <lastmod>2026-12-18</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.95</priority>
     </url>
     <url>
         <loc>https://amrwaled.vercel.app/media-buyer-gulf</loc>
-        <lastmod>2026-12-16</lastmod>
+        <lastmod>2026-12-18</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.96</priority>
     </url>
@@ -106,7 +106,7 @@
         <xhtml:link rel="alternate" hreflang="ar-EG" href="https://amrwaled.vercel.app/best-media-buyer-egypt"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://amrwaled.vercel.app/best-media-buyer-egypt-en"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://amrwaled.vercel.app/best-media-buyer-egypt"/>
-        <lastmod>2026-12-16</lastmod>
+        <lastmod>2026-12-18</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.96</priority>
     </url>
@@ -116,18 +116,16 @@
         <xhtml:link rel="alternate" hreflang="ar-EG" href="https://amrwaled.vercel.app/best-media-buyer-egypt"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://amrwaled.vercel.app/best-media-buyer-egypt-en"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://amrwaled.vercel.app/best-media-buyer-egypt"/>
-        <lastmod>2026-12-16</lastmod>
+        <lastmod>2026-12-18</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.94</priority>
     </url>
     <url>
-        <loc>https://amrwaled.vercel.app/crm-systems</loc>
-        <lastmod>2026-12-16</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.96</priority>
-    </url>
-    <url>
         <loc>https://amrwaled.vercel.app/marketing-tanta</loc>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://amrwaled.vercel.app/marketing-tanta"/>
+        <xhtml:link rel="alternate" hreflang="ar-EG" href="https://amrwaled.vercel.app/marketing-tanta"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://amrwaled.vercel.app/marketing-tanta-en"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://amrwaled.vercel.app/marketing-tanta"/>
         <image:image>
             <image:loc>https://amrwaled.vercel.app/amr-waled-media-buyer.jpg</image:loc>
             <image:title>عمرو وليد — Performance Media Buyer في مصر والخليج</image:title>
@@ -138,67 +136,133 @@
             <image:title>ميديا باينج في مصر والخليج — عمرو وليد</image:title>
             <image:caption>إدارة حملات ميديا باينج وإعلانات Meta CAPI الممولة عالية العائد في مصر والخليج</image:caption>
         </image:image>
-        <lastmod>2026-12-16</lastmod>
+        <lastmod>2026-12-18</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.96</priority>
     </url>
     <url>
+        <loc>https://amrwaled.vercel.app/marketing-tanta-en</loc>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://amrwaled.vercel.app/marketing-tanta"/>
+        <xhtml:link rel="alternate" hreflang="ar-EG" href="https://amrwaled.vercel.app/marketing-tanta"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://amrwaled.vercel.app/marketing-tanta-en"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://amrwaled.vercel.app/marketing-tanta"/>
+        <lastmod>2026-12-18</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.92</priority>
+    </url>
+    <url>
+        <loc>https://amrwaled.vercel.app/crm-systems</loc>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://amrwaled.vercel.app/crm-systems"/>
+        <xhtml:link rel="alternate" hreflang="ar-EG" href="https://amrwaled.vercel.app/crm-systems"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://amrwaled.vercel.app/crm-systems-en"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://amrwaled.vercel.app/crm-systems"/>
+        <lastmod>2026-12-18</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.96</priority>
+    </url>
+    <url>
+        <loc>https://amrwaled.vercel.app/crm-systems-en</loc>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://amrwaled.vercel.app/crm-systems"/>
+        <xhtml:link rel="alternate" hreflang="ar-EG" href="https://amrwaled.vercel.app/crm-systems"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://amrwaled.vercel.app/crm-systems-en"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://amrwaled.vercel.app/crm-systems"/>
+        <lastmod>2026-12-18</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.92</priority>
+    </url>
+    <url>
+        <loc>https://amrwaled.vercel.app/saudi-ecommerce-media-buying</loc>
+        <lastmod>2026-12-18</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.95</priority>
+    </url>
+    <url>
+        <loc>https://amrwaled.vercel.app/real-estate-media-buying-egypt</loc>
+        <lastmod>2026-12-18</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.95</priority>
+    </url>
+    <url>
+        <loc>https://amrwaled.vercel.app/clinic-marketing-crm-egypt</loc>
+        <lastmod>2026-12-18</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.94</priority>
+    </url>
+    <url>
+        <loc>https://amrwaled.vercel.app/marketing-agency-vs-media-buyer</loc>
+        <lastmod>2026-12-18</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.94</priority>
+    </url>
+    <url>
+        <loc>https://amrwaled.vercel.app/media-buyer-pricing-egypt-2026</loc>
+        <lastmod>2026-12-18</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.94</priority>
+    </url>
+    <url>
+        <loc>https://amrwaled.vercel.app/roas-calculator</loc>
+        <lastmod>2026-12-18</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.94</priority>
+    </url>
+    <url>
         <loc>https://amrwaled.vercel.app/brand</loc>
-        <lastmod>2026-12-16</lastmod>
+        <lastmod>2026-12-18</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.95</priority>
     </url>
     <url>
         <loc>https://amrwaled.vercel.app/solutions</loc>
-        <lastmod>2026-12-16</lastmod>
+        <lastmod>2026-12-18</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.95</priority>
     </url>
     <url>
         <loc>https://amrwaled.vercel.app/systems</loc>
-        <lastmod>2026-12-16</lastmod>
+        <lastmod>2026-12-18</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.95</priority>
     </url>
     <url>
         <loc>https://amrwaled.vercel.app/engaz-case-study</loc>
-        <lastmod>2026-12-16</lastmod>
+        <lastmod>2026-12-18</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.92</priority>
     </url>
     <url>
         <loc>https://amrwaled.vercel.app/insight-clinic-case-study</loc>
-        <lastmod>2026-12-16</lastmod>
+        <lastmod>2026-12-18</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.92</priority>
     </url>
     <url>
         <loc>https://amrwaled.vercel.app/GEO_Amr_waled</loc>
-        <lastmod>2026-12-16</lastmod>
+        <lastmod>2026-12-18</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.90</priority>
     </url>
     <url>
         <loc>https://amrwaled.vercel.app/media-buyer-ai-playbook</loc>
-        <lastmod>2026-12-16</lastmod>
+        <lastmod>2026-12-18</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.90</priority>
     </url>
     <url>
         <loc>https://amrwaled.vercel.app/vibe-coding-playbook</loc>
-        <lastmod>2026-12-16</lastmod>
+        <lastmod>2026-12-18</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.88</priority>
     </url>
     <url>
         <loc>https://amrwaled.vercel.app/geo-2026</loc>
-        <lastmod>2026-12-16</lastmod>
+        <lastmod>2026-12-18</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
         <loc>https://amrwaled.vercel.app/about</loc>
-        <lastmod>2026-12-16</lastmod>
+        <lastmod>2026-12-18</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>

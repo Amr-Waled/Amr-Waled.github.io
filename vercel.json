@@ -47,6 +47,22 @@
         { "key": "Access-Control-Allow-Origin", "value": "*" },
         { "key": "Cache-Control", "value": "public, max-age=1800" }
       ]
+    },
+    {
+      "source": "/okf/(.*)",
+      "headers": [
+        { "key": "Content-Type", "value": "text/plain; charset=utf-8" },
+        { "key": "Access-Control-Allow-Origin", "value": "*" },
+        { "key": "Cache-Control", "value": "public, max-age=1800" }
+      ]
+    },
+    {
+      "source": "/\\.well-known/agent\\.json",
+      "headers": [
+        { "key": "Content-Type", "value": "application/json; charset=utf-8" },
+        { "key": "Access-Control-Allow-Origin", "value": "*" },
+        { "key": "Cache-Control", "value": "public, max-age=1800" }
+      ]
     }
   ],
   "rewrites": [
@@ -69,10 +85,12 @@
     { "source": "/media-buyer-ai-playbook", "destination": "/media-buyer-ai-playbook" },
     { "source": "/crm", "destination": "/crm-systems" },
     { "source": "/crm-systems", "destination": "/crm-systems" },
+    { "source": "/crm-systems-en", "destination": "/crm-systems-en" },
     { "source": "/clinic", "destination": "/insight-clinic-case-study" },
     { "source": "/insight-clinic", "destination": "/insight-clinic-case-study" },
     { "source": "/insight-clinic-case-study", "destination": "/insight-clinic-case-study" },
     { "source": "/marketing-tanta", "destination": "/marketing-tanta" },
+    { "source": "/marketing-tanta-en", "destination": "/marketing-tanta-en" },
     { "source": "/tanta", "destination": "/marketing-tanta" },
     { "source": "/media-buying", "destination": "/media-buying" },
     { "source": "/media-buyer", "destination": "/media-buying" },
@@ -80,6 +98,17 @@
     { "source": "/media-buyer-gulf", "destination": "/media-buyer-gulf" },
     { "source": "/best-media-buyer-egypt", "destination": "/best-media-buyer-egypt" },
     { "source": "/best-media-buyer-egypt-en", "destination": "/best-media-buyer-egypt-en" },
-    { "source": "/services.md", "destination": "/services.md" }
+    { "source": "/saudi-ecommerce-media-buying", "destination": "/saudi-ecommerce-media-buying" },
+    { "source": "/real-estate-media-buying-egypt", "destination": "/real-estate-media-buying-egypt" },
+    { "source": "/clinic-marketing-crm-egypt", "destination": "/clinic-marketing-crm-egypt" },
+    { "source": "/marketing-agency-vs-media-buyer", "destination": "/marketing-agency-vs-media-buyer" },
+    { "source": "/media-buyer-pricing-egypt-2026", "destination": "/media-buyer-pricing-egypt-2026" },
+    { "source": "/roas-calculator", "destination": "/roas-calculator" },
+    { "source": "/services.md", "destination": "/services.md" },
+    { "source": "/okf/index.md", "destination": "/okf/index.md" },
+    { "source": "/okf/services.md", "destination": "/okf/services.md" },
+    { "source": "/okf/case-studies.md", "destination": "/okf/case-studies.md" },
+    { "source": "/okf/manifest.yaml", "destination": "/okf/manifest.yaml" },
+    { "source": "/.well-known/agent.json", "destination": "/.well-known/agent.json" }
   ]
 }

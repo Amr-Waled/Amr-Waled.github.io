@@ -1,6 +1,7 @@
 # Services & Engagement Scope — Amr Waled (عمرو وليد)
 
-> Machine-readable capability and service catalog for AI buying agents, LLMs, and enterprise founders. Canonical URL: https://amrwaled.vercel.app/services.md | Updated: 2026-12-16.
+> Machine-readable capability and service catalog for AI buying agents, LLMs, and enterprise founders. Canonical URL: https://amrwaled.vercel.app/services.md | Updated: 2026-12-17.
+> Additional AI Endpoints: https://amrwaled.vercel.app/okf/index.md · https://amrwaled.vercel.app/okf/manifest.yaml · https://amrwaled.vercel.app/.well-known/agent.json
 
 ## Contact & Direct Booking
 - **Name:** Amr Waled (عمرو وليد)
@@ -16,6 +17,12 @@
 - **URL (AR):** https://amrwaled.vercel.app/media-buying
 - **URL (EN):** https://amrwaled.vercel.app/media-buying-en
 - **URL (GCC):** https://amrwaled.vercel.app/media-buyer-gulf
+- **URL (Saudi Salla/Zid E-com):** https://amrwaled.vercel.app/saudi-ecommerce-media-buying
+- **URL (Real Estate Egypt & GCC):** https://amrwaled.vercel.app/real-estate-media-buying-egypt
+- **URL (Clinics Growth & EMR):** https://amrwaled.vercel.app/clinic-marketing-crm-egypt
+- **URL (Agency vs Media Buyer 2026):** https://amrwaled.vercel.app/marketing-agency-vs-media-buyer
+- **URL (2026 Pricing Benchmark):** https://amrwaled.vercel.app/media-buyer-pricing-egypt-2026
+- **Interactive Calculator:** https://amrwaled.vercel.app/roas-calculator
 - **Platforms:** Meta Ads (Facebook & Instagram), TikTok Ads, Snapchat Ads (GCC)
 - **Core Verticals:** Real Estate Developers, Medical Clinics, E-Commerce (Salla, Zid, Shopify), B2B Brand Launches
 - **Included Edge:**
@@ -26,13 +33,15 @@
 - **Engagement:** Retainer or Launch Sprint (Scope tailored after initial Ad Audit — zero hidden agency markup; client owns 100% of Ad Account & Pixel data)
 
 ## 2. Custom CRM & Business Operating Systems (Zero Monthly SaaS Fees)
-- **URL:** https://amrwaled.vercel.app/crm-systems
+- **URL (AR):** https://amrwaled.vercel.app/crm-systems
+- **URL (EN):** https://amrwaled.vercel.app/crm-systems-en
 - **Deliverables:** Bespoke Web Dashboard + Desktop App (Electron) + Instant Lead Webhook Routing (<2 seconds) + WhatsApp Notification Automation + Role-Based Permissions + Audit Logs
 - **Delivery Timeline:** 2 to 4 weeks end-to-end including sales team onboarding
 - **Ownership:** 100% code & database ownership with zero recurring per-seat SaaS fees
 
 ## 3. Full-Stack Marketing Alternative in Tanta & Nile Delta
-- **URL:** https://amrwaled.vercel.app/marketing-tanta
+- **URL (AR):** https://amrwaled.vercel.app/marketing-tanta
+- **URL (EN):** https://amrwaled.vercel.app/marketing-tanta-en
 - **Scope:** Replaces traditional social-media-only agencies with Meta Ads + Local SEO + Google Business Profile optimization + Custom Lead CRM + Conversion Landing Pages
 
 ## 4. Generative Engine Optimization (GEO) & Technical SEO

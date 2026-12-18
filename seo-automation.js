@@ -34,11 +34,19 @@ const CORE_PAGES = [
     { file: 'en.html', urlPath: '/en', priority: '0.95', changefreq: 'weekly', bilingual: true },
     { file: 'media-buying.html', urlPath: '/media-buying', priority: '0.97', changefreq: 'daily', arUrl: '/media-buying', enUrl: '/media-buying-en' },
     { file: 'media-buying-en.html', urlPath: '/media-buying-en', priority: '0.95', changefreq: 'weekly', arUrl: '/media-buying', enUrl: '/media-buying-en' },
-    { file: 'media-buyer-gulf.html', urlPath: '/media-buyer-gulf', priority: '0.96', changefreq: 'weekly' },
+    { file: 'media-buyer-gulf.html', urlPath: '/media-buyer-gulf', priority: '0.96', changefreq: 'weekly', regionalGulf: true },
     { file: 'best-media-buyer-egypt.html', urlPath: '/best-media-buyer-egypt', priority: '0.96', changefreq: 'daily', arUrl: '/best-media-buyer-egypt', enUrl: '/best-media-buyer-egypt-en' },
     { file: 'best-media-buyer-egypt-en.html', urlPath: '/best-media-buyer-egypt-en', priority: '0.94', changefreq: 'weekly', arUrl: '/best-media-buyer-egypt', enUrl: '/best-media-buyer-egypt-en' },
-    { file: 'crm-systems.html', urlPath: '/crm-systems', priority: '0.96', changefreq: 'weekly' },
-    { file: 'marketing-tanta.html', urlPath: '/marketing-tanta', priority: '0.96', changefreq: 'daily' },
+    { file: 'marketing-tanta.html', urlPath: '/marketing-tanta', priority: '0.96', changefreq: 'daily', arUrl: '/marketing-tanta', enUrl: '/marketing-tanta-en' },
+    { file: 'marketing-tanta-en.html', urlPath: '/marketing-tanta-en', priority: '0.92', changefreq: 'weekly', arUrl: '/marketing-tanta', enUrl: '/marketing-tanta-en' },
+    { file: 'crm-systems.html', urlPath: '/crm-systems', priority: '0.96', changefreq: 'weekly', arUrl: '/crm-systems', enUrl: '/crm-systems-en' },
+    { file: 'crm-systems-en.html', urlPath: '/crm-systems-en', priority: '0.92', changefreq: 'weekly', arUrl: '/crm-systems', enUrl: '/crm-systems-en' },
+    { file: 'saudi-ecommerce-media-buying.html', urlPath: '/saudi-ecommerce-media-buying', priority: '0.95', changefreq: 'weekly' },
+    { file: 'real-estate-media-buying-egypt.html', urlPath: '/real-estate-media-buying-egypt', priority: '0.95', changefreq: 'weekly' },
+    { file: 'clinic-marketing-crm-egypt.html', urlPath: '/clinic-marketing-crm-egypt', priority: '0.94', changefreq: 'weekly' },
+    { file: 'marketing-agency-vs-media-buyer.html', urlPath: '/marketing-agency-vs-media-buyer', priority: '0.94', changefreq: 'weekly' },
+    { file: 'media-buyer-pricing-egypt-2026.html', urlPath: '/media-buyer-pricing-egypt-2026', priority: '0.94', changefreq: 'weekly' },
+    { file: 'roas-calculator.html', urlPath: '/roas-calculator', priority: '0.94', changefreq: 'weekly' },
     { file: 'brand.html', urlPath: '/brand', priority: '0.95', changefreq: 'weekly' },
     { file: 'solutions.html', urlPath: '/solutions', priority: '0.95', changefreq: 'weekly' },
     { file: 'systems.html', urlPath: '/systems', priority: '0.95', changefreq: 'weekly' },
@@ -59,8 +67,16 @@ const CLEAN_LINK_MAP = {
     'media-buyer-gulf.html': '/media-buyer-gulf',
     'best-media-buyer-egypt.html': '/best-media-buyer-egypt',
     'best-media-buyer-egypt-en.html': '/best-media-buyer-egypt-en',
-    'crm-systems.html': '/crm-systems',
     'marketing-tanta.html': '/marketing-tanta',
+    'marketing-tanta-en.html': '/marketing-tanta-en',
+    'crm-systems.html': '/crm-systems',
+    'crm-systems-en.html': '/crm-systems-en',
+    'saudi-ecommerce-media-buying.html': '/saudi-ecommerce-media-buying',
+    'real-estate-media-buying-egypt.html': '/real-estate-media-buying-egypt',
+    'clinic-marketing-crm-egypt.html': '/clinic-marketing-crm-egypt',
+    'marketing-agency-vs-media-buyer.html': '/marketing-agency-vs-media-buyer',
+    'media-buyer-pricing-egypt-2026.html': '/media-buyer-pricing-egypt-2026',
+    'roas-calculator.html': '/roas-calculator',
     'brand.html': '/brand',
     'solutions.html': '/solutions',
     'systems.html': '/systems',
@@ -90,11 +106,11 @@ function syncEnglishVersion() {
 
     html = html.replace(
         /<title>[\s\S]*?<\/title>/,
-        '<title>Amr Waled | Performance Media Buyer &amp; Growth Egypt &amp; Gulf</title>'
+        '<title>Amr Waled | Performance Media Buyer Egypt &amp; GCC</title>'
     );
     html = html.replace(
         /<meta name="description" content="[^"]*">/,
-        '<meta name="description" content="Amr Waled — Performance Media Buyer &amp; Growth Marketer across Egypt (Cairo, Alex, Mansoura, Tanta) &amp; the Gulf, pairing Meta CAPI with custom CRM to scale ROAS.">'
+        '<meta name="description" content="Amr Waled — Performance Media Buyer in Egypt (Cairo, Alex, Mansoura, Tanta) &amp; the Gulf, pairing Meta CAPI with custom CRM systems to scale ROAS.">'
     );
     html = html.replace(/<meta name="author" content="[^"]*">/, '<meta name="author" content="Amr Waled">');
     html = html.replace('<meta property="og:locale" content="ar_EG">', '<meta property="og:locale" content="en_US">');
@@ -136,6 +152,7 @@ function syncEnglishVersion() {
                 'url': 'https://amrwaled.vercel.app/en',
                 'name': 'Amr Waled | Performance Media Buyer & Growth Marketer',
                 'alternateName': ['Amr Waled', 'Amr Waled Performance Media Buying'],
+                'dateModified': new Date().toISOString().split('T')[0],
                 'primaryImageOfPage': {
                     '@type': 'ImageObject',
                     '@id': 'https://amrwaled.vercel.app/#photo-main',
@@ -150,6 +167,7 @@ function syncEnglishVersion() {
                 '@id': 'https://amrwaled.vercel.app/#profilepage',
                 'url': 'https://amrwaled.vercel.app/en',
                 'name': 'Amr Waled — Performance Media Buying & Growth Portfolio',
+                'dateModified': new Date().toISOString().split('T')[0],
                 'isPartOf': { '@id': 'https://amrwaled.vercel.app/#website' },
                 'mainEntity': { '@id': 'https://amrwaled.vercel.app/#person' },
                 'speakable': {
@@ -416,7 +434,9 @@ function syncEnglishVersion() {
  */
 function auditAndFixCanonicals() {
     console.log('🔍 Auditing HTML pages for Clean Canonical URLs & Internal Links...');
-    const hubBlock = `\n<!-- Internal Authority & Cross-Linking Hub -->\n<nav aria-label="روابط الموقع الرئيسية" style="max-width:1100px;margin:28px auto 18px;padding:18px 24px;border-top:1px solid rgba(148,163,184,0.2);display:flex;flex-wrap:wrap;gap:14px;justify-content:center;font-size:13px;font-weight:700;">\n  <a href="/" style="color:#ea580c;text-decoration:none;">الرئيسية (Amr Waled)</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/media-buying" style="color:inherit;text-decoration:none;">ميديا باينج مصر والخليج</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/media-buyer-gulf" style="color:inherit;text-decoration:none;">ميديا باير الخليج</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/best-media-buyer-egypt" style="color:inherit;text-decoration:none;">دليل اختيار أفضل ميديا باير</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/marketing-tanta" style="color:inherit;text-decoration:none;">تسويق وميديا باينج طنطا</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/crm-systems" style="color:inherit;text-decoration:none;">برمجة سيستم CRM للشركات</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/solutions" style="color:inherit;text-decoration:none;">الحلول والخدمات</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/systems" style="color:inherit;text-decoration:none;">الأنظمة المشحونة</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/engaz-case-study" style="color:inherit;text-decoration:none;">دراسة حالة إنجاز (+2.5M)</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/insight-clinic-case-study" style="color:inherit;text-decoration:none;">دراسة عيادة Insight</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/GEO_Amr_waled" style="color:inherit;text-decoration:none;">دليل الـ GEO 2026</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/media-buyer-ai-playbook" style="color:inherit;text-decoration:none;">AI Media Buyer Playbook</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/vibe-coding-playbook" style="color:inherit;text-decoration:none;">Vibe Coding Playbook</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/brand" style="color:inherit;text-decoration:none;">تشخيص البراند الشخصي AI</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/about" style="color:inherit;text-decoration:none;">من هو عمرو وليد؟</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/en" style="color:inherit;text-decoration:none;">English</a>\n</nav>\n`;
+    const hubBlockAr = `\n<!-- Internal Authority & Cross-Linking Hub -->\n<nav aria-label="روابط الموقع الرئيسية" style="max-width:1100px;margin:28px auto 18px;padding:18px 24px;border-top:1px solid rgba(148,163,184,0.2);display:flex;flex-wrap:wrap;gap:12px 14px;justify-content:center;font-size:13px;font-weight:700;">\n  <a href="/" style="color:#ea580c;text-decoration:none;">الرئيسية (Amr Waled)</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/media-buying" style="color:inherit;text-decoration:none;">ميديا باينج مصر والخليج</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/media-buyer-gulf" style="color:inherit;text-decoration:none;">ميديا باير الخليج</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/saudi-ecommerce-media-buying" style="color:inherit;text-decoration:none;">ميديا باير السعودية (سلة وزد)</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/real-estate-media-buying-egypt" style="color:inherit;text-decoration:none;">تسويق العقارات مصر والخليج</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/clinic-marketing-crm-egypt" style="color:inherit;text-decoration:none;">تسويق العيادات وسيستم الحجوزات</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/best-media-buyer-egypt" style="color:inherit;text-decoration:none;">دليل اختيار أفضل ميديا باير</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/marketing-agency-vs-media-buyer" style="color:inherit;text-decoration:none;">شركة تسويق vs ميديا باير</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/media-buyer-pricing-egypt-2026" style="color:inherit;text-decoration:none;">أسعار الميديا باير 2026</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/roas-calculator" style="color:#fb923c;text-decoration:none;">حاسبة Break-Even ROAS</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/marketing-tanta" style="color:inherit;text-decoration:none;">تسويق وميديا باينج طنطا</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/crm-systems" style="color:inherit;text-decoration:none;">برمجة سيستم CRM للشركات</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/solutions" style="color:inherit;text-decoration:none;">الحلول والخدمات</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/systems" style="color:inherit;text-decoration:none;">الأنظمة المشحونة</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/engaz-case-study" style="color:inherit;text-decoration:none;">دراسة حالة إنجاز (+2.5M)</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/insight-clinic-case-study" style="color:inherit;text-decoration:none;">دراسة عيادة Insight</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/GEO_Amr_waled" style="color:inherit;text-decoration:none;">دليل الـ GEO 2026</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/media-buyer-ai-playbook" style="color:inherit;text-decoration:none;">AI Media Buyer Playbook</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/vibe-coding-playbook" style="color:inherit;text-decoration:none;">Vibe Coding Playbook</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/brand" style="color:inherit;text-decoration:none;">تشخيص البراند الشخصي AI</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/about" style="color:inherit;text-decoration:none;">من هو عمرو وليد؟</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/en" style="color:inherit;text-decoration:none;" lang="en">English</a>\n</nav>\n`;
+
+    const hubBlockEn = `\n<!-- Internal Authority & Cross-Linking Hub -->\n<nav aria-label="Site Navigation Links" style="max-width:1100px;margin:28px auto 18px;padding:18px 24px;border-top:1px solid rgba(148,163,184,0.2);display:flex;flex-wrap:wrap;gap:12px 14px;justify-content:center;font-size:13px;font-weight:700;">\n  <a href="/en" style="color:#ea580c;text-decoration:none;">Home (Amr Waled)</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/media-buying-en" style="color:inherit;text-decoration:none;">Media Buying Egypt &amp; GCC</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/best-media-buyer-egypt-en" style="color:inherit;text-decoration:none;">Hiring Guide 2026</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/marketing-tanta-en" style="color:inherit;text-decoration:none;">Marketing in Tanta</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/crm-systems-en" style="color:inherit;text-decoration:none;">Custom CRM Systems</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/roas-calculator" style="color:#fb923c;text-decoration:none;">ROAS &amp; CPA Calculator</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/media-buyer-gulf" style="color:inherit;text-decoration:none;" lang="ar">GCC Ads (AR)</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/media-buyer-pricing-egypt-2026" style="color:inherit;text-decoration:none;">2026 Pricing Benchmark</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/engaz-case-study" style="color:inherit;text-decoration:none;">Engaz Case Study</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/insight-clinic-case-study" style="color:inherit;text-decoration:none;">Insight Clinic Architecture</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/services.md" style="color:inherit;text-decoration:none;">services.md</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/" style="color:inherit;text-decoration:none;" lang="ar">النسخة العربية</a>\n</nav>\n`;
 
     for (const page of CORE_PAGES) {
         if (!page.file.endsWith('.html')) continue;
@@ -438,11 +458,23 @@ function auditAndFixCanonicals() {
             );
         }
 
-        if (!page.bilingual && !content.includes('hreflang=')) {
-            content = content.replace(
-                `<link rel="canonical" href="${expectedCanonical}">`,
-                `<link rel="canonical" href="${expectedCanonical}">\n    <link rel="alternate" hreflang="ar" href="${expectedCanonical}">\n    <link rel="alternate" hreflang="ar-EG" href="${expectedCanonical}">\n    <link rel="alternate" hreflang="x-default" href="${expectedCanonical}">`
-            );
+        if (!page.bilingual) {
+            if (page.arUrl && page.enUrl) {
+                content = content.replace(/\n?\s*<link rel="alternate" hreflang="(?:ar|ar-EG|en|x-default)" href="[^"]*">/g, '');
+                const pairAlternates = [
+                    `<link rel="canonical" href="${expectedCanonical}">`,
+                    `    <link rel="alternate" hreflang="ar" href="${PRIMARY_DOMAIN}${page.arUrl}">`,
+                    `    <link rel="alternate" hreflang="ar-EG" href="${PRIMARY_DOMAIN}${page.arUrl}">`,
+                    `    <link rel="alternate" hreflang="en" href="${PRIMARY_DOMAIN}${page.enUrl}">`,
+                    `    <link rel="alternate" hreflang="x-default" href="${PRIMARY_DOMAIN}${page.arUrl}">`
+                ].join('\n');
+                content = content.replace(`<link rel="canonical" href="${expectedCanonical}">`, pairAlternates);
+            } else if (!content.includes('hreflang=')) {
+                content = content.replace(
+                    `<link rel="canonical" href="${expectedCanonical}">`,
+                    `<link rel="canonical" href="${expectedCanonical}">\n    <link rel="alternate" hreflang="ar" href="${expectedCanonical}">\n    <link rel="alternate" hreflang="ar-EG" href="${expectedCanonical}">\n    <link rel="alternate" hreflang="x-default" href="${expectedCanonical}">`
+                );
+            }
         }
 
         if (!content.includes('/llms.txt') && content.includes('</head>')) {
@@ -475,10 +507,12 @@ function auditAndFixCanonicals() {
             );
         }
 
-        // تحديث أو إضافة شبكة الربط الداخلي القياسية (Internal Authority Hub) في الصفحات الفرعية
+        // تحديث أو إضافة شبكة الربط الداخلي القياسية (Internal Authority Hub) حسب لغة الصفحة
+        const isEnglishPage = page.file.endsWith('-en.html') || /<html[^>]+lang=["']en["']/i.test(content);
+        const hubBlock = isEnglishPage ? hubBlockEn : hubBlockAr;
         if (page.file !== 'index.html' && page.file !== 'en.html' && content.includes('</body>')) {
             if (content.includes('Internal Authority & Cross-Linking Hub')) {
-                content = content.replace(/\n?<!-- Internal Authority & Cross-Linking Hub -->\s*<nav aria-label="روابط الموقع الرئيسية"[\s\S]*?<\/nav>\s*/i, hubBlock);
+                content = content.replace(/\n?<!-- Internal Authority & Cross-Linking Hub -->\s*<nav[^>]*>[\s\S]*?<\/nav>\s*/i, hubBlock);
             } else {
                 content = content.replace(/<\/body>/i, `${hubBlock}</body>`);
             }
@@ -508,7 +542,7 @@ function updateSitemap() {
 
     let xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"\n        xmlns:xhtml="http://www.w3.org/1999/xhtml"\n        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n\n    <!-- Canonical Domain: Vercel (${PRIMARY_DOMAIN}) -->\n`;
 
-    const htmlPages = CORE_PAGES.filter(p => p.file.endsWith('.html'));
+    const htmlPages = CORE_PAGES.filter(p => p.file.endsWith('.html') && fs.existsSync(path.join(__dirname, p.file)));
     for (const page of htmlPages) {
         xml += `    <url>\n        <loc>${PRIMARY_DOMAIN}${page.urlPath}</loc>\n`;
         if (page.bilingual) {

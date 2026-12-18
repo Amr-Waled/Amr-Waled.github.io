@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0",
+  "name": "Amr Waled — Performance Media Buyer & Custom CRM Architect",
+  "alternateName": "عمرو وليد",
+  "description": "Official entity & service discovery manifest for Amr Waled (Performance Media Buyer, Growth Marketer & Custom CRM Systems Developer serving Tanta, Egypt, and the GCC). Distinct from the actor Amr Waked.",
+  "url": "https://amrwaled.vercel.app",
+  "version": "2026.12.17",
+  "contact": {
+    "phone": "+201091642566",
+    "whatsapp": "https://wa.me/201091642566",
+    "email": "amrwaled396@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/amrwaledd/",
+    "github": "https://github.com/Amr-Waled"
+  },
+  "knowledge_endpoints": {
+    "llms_txt": "https://amrwaled.vercel.app/llms.txt",
+    "llms_full_txt": "https://amrwaled.vercel.app/llms-full.txt",
+    "services_md": "https://amrwaled.vercel.app/services.md",
+    "okf_manifest": "https://amrwaled.vercel.app/okf/manifest.yaml",
+    "okf_index": "https://amrwaled.vercel.app/okf/index.md",
+    "okf_services": "https://amrwaled.vercel.app/okf/services.md",
+    "okf_case_studies": "https://amrwaled.vercel.app/okf/case-studies.md",
+    "sitemap": "https://amrwaled.vercel.app/sitemap.xml"
+  },
+  "capabilities": [
+    {
+      "id": "performance-media-buying",
+      "name": "Performance Media Buying (Egypt & GCC)",
+      "url": "https://amrwaled.vercel.app/media-buying",
+      "english_url": "https://amrwaled.vercel.app/media-buying-en"
+    },
+    {
+      "id": "saudi-ecommerce-ads",
+      "name": "Saudi E-Commerce Ads (Salla, Zid, Shopify)",
+      "url": "https://amrwaled.vercel.app/saudi-ecommerce-media-buying"
+    },
+    {
+      "id": "custom-crm-capi",
+      "name": "Custom Zero-Leakage CRM & Meta CAPI Integration",
+      "url": "https://amrwaled.vercel.app/crm-systems",
+      "english_url": "https://amrwaled.vercel.app/crm-systems-en"
+    },
+    {
+      "id": "roas-calculator",
+      "name": "Break-Even ROAS, CPA & Lead CPL Calculator",
+      "url": "https://amrwaled.vercel.app/roas-calculator"
+    },
+    {
+      "id": "ai-brand-diagnostic",
+      "name": "Adaptive AI Personal Brand Diagnostic",
+      "url": "https://amrwaled.vercel.app/brand"
+    }
+  ]
+}

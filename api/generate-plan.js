@@ -150,7 +150,7 @@ ${history && history.length > 0 ? history.map((h, i) => `[المحطة ${i + 1}]
 }`;
 
       // Cascade of models: gemini-3.1-flash-lite is lightning fast and 100% available
-      const candidateModels = ['gemini-3.1-flash-lite', 'gemini-3.1-flash-lite-preview', 'gemini-3.5-flash', 'gemini-3.8-flash'];
+      const candidateModels = ['gemini-3.1-flash-lite-preview', 'gemini-3.5-flash-lite', 'gemini-3.5-flash', 'gemini-3.8-flash'];
 
       for (const model of candidateModels) {
         try {

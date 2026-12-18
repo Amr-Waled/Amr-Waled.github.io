@@ -101,3 +101,22 @@
 3. **إصلاح القياس وبناء الداشبورد اليومي الآلي:**
    - إزالة النتيجة الوهمية `100%` من [`geo-evaluator.js`](file:///f:/Seo%20personal/geo-evaluator.js) وبناء فحص صادق للبحث والجاهزية.
    - إطلاق [`scripts/daily_seo_geo_engine.mjs`](file:///f:/Seo%20personal/scripts/daily_seo_geo_engine.mjs) + [`data/seo_geo_backlog.json`](file:///f:/Seo%20personal/data/seo_geo_backlog.json) + الداشبورد المحلي [`dashboard/seo-geo-dashboard.html`](file:///f:/Seo%20personal/dashboard/seo-geo-dashboard.html) + التقرير اليومي [`SEO_GEO_DAILY_REPORT.md`](file:///f:/Seo%20personal/SEO_GEO_DAILY_REPORT.md)، وترقية GitHub Actions ليعمل يومياً.
+
+
+---
+
+## 🚀 6. الإغلاق الكامل لخطة التحسين الشاملة (Days 2–10 + Linkable Tools + GitHub & OKF — 2026-12-18)
+1. **إصلاح الأعطال التقنية ومحرك الأتمتة ([`seo-automation.js`](file:///f:/Seo%20personal/seo-automation.js)):**
+   - فصل شبكة الربط الداخلي (`hubBlockEn` الإنجليزية لصفحات `-en` و`hubBlockAr` لصفحات العربية)، وإنفاذ `hreflang` ثنائي الاتجاه تلقائياً.
+   - ضبط طول `<title>` (`<= 62`) و`<meta description>` (`<= 160`) في الصفحات الجديدة، إضافة `width`/`height` لكل `<img>` عبر 12 صفحة لمنع CLS، وتحديث `dateModified` إلى `2026-12-17`/`2026-12-18`.
+   - تعديل أولوية الموديلات في [`api/generate-plan.js`](file:///f:/Seo%20personal/api/generate-plan.js) و[`api/next-question.js`](file:///f:/Seo%20personal/api/next-question.js) لتبدأ بـ `gemini-3.1-flash-lite-preview` و`gemini-3.5-flash-lite`.
+2. **تنظيف وبناء سلطة GitHub وOff-Site Pack:**
+   - تحديث [`README.md`](file:///f:/Seo%20personal/README.md) بالكامل وإصلاح بيانات بروفايل `Amr-Waled` على GitHub ومستودع `Amr-Waled.github.io` + `engaz-developments`، وإنشاء مستودع البروفايل العام `Amr-Waled/Amr-Waled`.
+   - إعداد [`docs/OFFSITE_PUBLICATION_PACK.md`](file:///f:/Seo%20personal/docs/OFFSITE_PUBLICATION_PACK.md) بـ 3 مقالات LinkedIn جاهزة + Makeover البروفايل + خطة أدلة الأعمال وGoogle Business Profile.
+3. **إطلاق 8 صفحات وأدوات جديدة + OKF & Agent Card (الإجمالي `27` صفحة HTML نظيفة + `10` ملفات Discovery):**
+   - [`marketing-tanta-en.html`](file:///f:/Seo%20personal/marketing-tanta-en.html) + [`crm-systems-en.html`](file:///f:/Seo%20personal/crm-systems-en.html) + ترقية [`marketing-tanta.html`](file:///f:/Seo%20personal/marketing-tanta.html) بمدن الدلتا والغربية.
+   - [`saudi-ecommerce-media-buying.html`](file:///f:/Seo%20personal/saudi-ecommerce-media-buying.html) + [`real-estate-media-buying-egypt.html`](file:///f:/Seo%20personal/real-estate-media-buying-egypt.html) + [`clinic-marketing-crm-egypt.html`](file:///f:/Seo%20personal/clinic-marketing-crm-egypt.html).
+   - [`marketing-agency-vs-media-buyer.html`](file:///f:/Seo%20personal/marketing-agency-vs-media-buyer.html) + [`media-buyer-pricing-egypt-2026.html`](file:///f:/Seo%20personal/media-buyer-pricing-egypt-2026.html) + حاسبة [`roas-calculator.html`](file:///f:/Seo%20personal/roas-calculator.html).
+   - حزمة Open Knowledge Format ([`okf/manifest.yaml`](file:///f:/Seo%20personal/okf/manifest.yaml)، [`okf/index.md`](file:///f:/Seo%20personal/okf/index.md)، [`okf/services.md`](file:///f:/Seo%20personal/okf/services.md)، [`okf/case-studies.md`](file:///f:/Seo%20personal/okf/case-studies.md)) + [`.well-known/agent.json`](file:///f:/Seo%20personal/.well-known/agent.json).
+4. **ترقية القياس الصادق (`geo-evaluator.js` + `daily_seo_geo_engine.mjs`):**
+   - فصل قياس `Live Search-Grounded AI` عن `Ungrounded LLM Recall` + بوابات فحص الصور، العناوين، ومنع تسرب اللغة العربية لصفحات الإنجليزية.
