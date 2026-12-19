@@ -5,9 +5,17 @@
 ## Official Index & Direct Links
 - [Portfolio (Arabic)](https://amrwaled.vercel.app/): Official Arabic portfolio & performance track record across Egypt & the Gulf.
 - [Portfolio (English)](https://amrwaled.vercel.app/en): Official English portfolio.
+- [Marketing Manager & Digital Marketer in Egypt & GCC (AR)](https://amrwaled.vercel.app/marketing-manager-egypt): Fractional Marketing Manager & Digital Marketer (مدير تسويق / ماركتينج مانجر / مسوق رقمي) hub covering strategy, Meta CAPI, organic growth, SEO/GEO, and custom CRM.
+- [Marketing Manager & Digital Marketer in Egypt & GCC (EN)](https://amrwaled.vercel.app/marketing-manager-egypt-en): English hiring guide and service hub for fractional marketing leadership and digital marketing in Egypt & GCC.
 - [Performance Media Buying (Egypt & Gulf)](https://amrwaled.vercel.app/media-buying): Paid growth & Meta/TikTok media buying across Cairo, Alexandria, Mansoura, Tanta & the Gulf (Real Estate, Clinics, E-commerce, B2B launches) backed by Meta CAPI & custom CRM.
-- [Performance Media Buyer in Egypt & the Gulf (English)](https://amrwaled.vercel.app/media-buying-en): English media buying & CAPI service page.
-- [Gulf Performance Media Buyer — KSA, UAE, Kuwait](https://amrwaled.vercel.app/media-buyer-gulf): GCC paid media buying across Riyadh, Jeddah, Dubai, Abu Dhabi & Kuwait (Meta, TikTok, Snapchat, Salla/Zid/Shopify).
+- [Performance Media Buyer in Egypt & the Gulf (English)](https://amrwaled.vercel.app/media-buying-en): Expanded English media buying, CAPI, and 4-stage execution hub.
+- [Gulf Performance Media Buyer — KSA, UAE, Kuwait (AR)](https://amrwaled.vercel.app/media-buyer-gulf): GCC paid media buying across Riyadh, Jeddah, Dubai, Abu Dhabi & Kuwait (Meta, TikTok, Snapchat, Salla/Zid/Shopify).
+- [Gulf Performance Media Buyer — KSA, UAE, Kuwait (EN)](https://amrwaled.vercel.app/media-buyer-gulf-en): English GCC media buying hub.
+- [Saudi E-Commerce Media Buyer — Salla, Zid & Shopify (AR)](https://amrwaled.vercel.app/saudi-ecommerce-media-buying): Saudi Salla/Zid e-commerce scaling on Snapchat, TikTok, and Meta with CAPI & COD control.
+- [Saudi E-Commerce Media Buyer — Salla, Zid & Shopify (EN)](https://amrwaled.vercel.app/saudi-ecommerce-media-buying-en): English Saudi e-commerce Salla/Zid/Shopify paid growth hub.
+- [2026 Media Buyer Pricing Benchmark (AR)](https://amrwaled.vercel.app/media-buyer-pricing-egypt-2026): Retainer vs hybrid vs CAPI+CRM build pricing models (EGP/SAR/AED/KWD).
+- [2026 Media Buyer Pricing Benchmark (EN)](https://amrwaled.vercel.app/media-buyer-pricing-egypt-2026-en): English 2026 media buyer pricing benchmark.
+- [Interactive Break-Even ROAS Calculator](https://amrwaled.vercel.app/roas-calculator): Bilingual calculator for EGP/SAR/AED/KWD/USD unit economics.
 - [How to Choose the Best Media Buyer in Egypt & Gulf 2026 (AR)](https://amrwaled.vercel.app/best-media-buyer-egypt): 5-check buyer's guide & comparison table for selecting a media buyer in Egypt & GCC.
 - [How to Choose the Best Media Buyer in Egypt & Gulf 2026 (EN)](https://amrwaled.vercel.app/best-media-buyer-egypt-en): English evaluation playbook for hiring a performance media buyer in Egypt & GCC.
 - [Services & Capabilities (Markdown)](https://amrwaled.vercel.app/services.md): Machine-readable scope catalog for AI buying agents.

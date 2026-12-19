@@ -1,11 +1,11 @@
 okf: "1.0"
 id: "https://amrwaled.vercel.app/okf/manifest.yaml"
-updated: "2026-12-17"
+updated: "2026-12-20"
 entity:
   name: "Amr Waled"
   arabicName: "عمرو وليد"
   type: "Person"
-  role: "Performance Media Buyer, Growth Marketer & Custom CRM Systems Architect"
+  role: "Marketing Manager, Digital Marketer, Performance Media Buyer & Custom CRM Systems Architect"
   baseLocation: "Tanta, Al Gharbiyah, Egypt"
   serviceRegions:
     - "Egypt (Tanta, Cairo, Alexandria, Mansoura, Nile Delta)"

@@ -52,6 +52,9 @@ Allow: /
 # ====================================
 # Concise index: https://amrwaled.vercel.app/llms.txt
 # Full knowledge base: https://amrwaled.vercel.app/llms-full.txt
+# Services & scope catalog: https://amrwaled.vercel.app/services.md
+# Open Knowledge Format (OKF): https://amrwaled.vercel.app/okf/manifest.yaml
+# Agent Card: https://amrwaled.vercel.app/.well-known/agent.json
 # Executive dossier: https://amrwaled.vercel.app/CLAUDE_CONTEXT.md
 
 # ====================================

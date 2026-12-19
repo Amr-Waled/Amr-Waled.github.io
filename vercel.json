@@ -63,6 +63,18 @@
         { "key": "Access-Control-Allow-Origin", "value": "*" },
         { "key": "Cache-Control", "value": "public, max-age=1800" }
       ]
+    },
+    {
+      "source": "/",
+      "headers": [
+        { "key": "Link", "value": "<https://amrwaled.vercel.app/llms.txt>; rel=\"alternate\"; type=\"text/plain\"; title=\"LLM Context\", <https://amrwaled.vercel.app/services.md>; rel=\"service-doc\"; type=\"text/markdown\", <https://amrwaled.vercel.app/.well-known/agent.json>; rel=\"agent-card\"; type=\"application/json\", <https://amrwaled.vercel.app/okf/manifest.yaml>; rel=\"describedBy\"; type=\"application/yaml\"" }
+      ]
+    },
+    {
+      "source": "/en",
+      "headers": [
+        { "key": "Link", "value": "<https://amrwaled.vercel.app/llms.txt>; rel=\"alternate\"; type=\"text/plain\"; title=\"LLM Context\", <https://amrwaled.vercel.app/services.md>; rel=\"service-doc\"; type=\"text/markdown\", <https://amrwaled.vercel.app/.well-known/agent.json>; rel=\"agent-card\"; type=\"application/json\", <https://amrwaled.vercel.app/okf/manifest.yaml>; rel=\"describedBy\"; type=\"application/yaml\"" }
+      ]
     }
   ],
   "rewrites": [
@@ -96,13 +108,19 @@
     { "source": "/media-buyer", "destination": "/media-buying" },
     { "source": "/media-buying-en", "destination": "/media-buying-en" },
     { "source": "/media-buyer-gulf", "destination": "/media-buyer-gulf" },
+    { "source": "/media-buyer-gulf-en", "destination": "/media-buyer-gulf-en" },
+    { "source": "/marketing-manager-egypt", "destination": "/marketing-manager-egypt" },
+    { "source": "/marketing-manager-egypt-en", "destination": "/marketing-manager-egypt-en" },
+    { "source": "/marketing-manager", "destination": "/marketing-manager-egypt" },
     { "source": "/best-media-buyer-egypt", "destination": "/best-media-buyer-egypt" },
     { "source": "/best-media-buyer-egypt-en", "destination": "/best-media-buyer-egypt-en" },
     { "source": "/saudi-ecommerce-media-buying", "destination": "/saudi-ecommerce-media-buying" },
+    { "source": "/saudi-ecommerce-media-buying-en", "destination": "/saudi-ecommerce-media-buying-en" },
     { "source": "/real-estate-media-buying-egypt", "destination": "/real-estate-media-buying-egypt" },
     { "source": "/clinic-marketing-crm-egypt", "destination": "/clinic-marketing-crm-egypt" },
     { "source": "/marketing-agency-vs-media-buyer", "destination": "/marketing-agency-vs-media-buyer" },
     { "source": "/media-buyer-pricing-egypt-2026", "destination": "/media-buyer-pricing-egypt-2026" },
+    { "source": "/media-buyer-pricing-egypt-2026-en", "destination": "/media-buyer-pricing-egypt-2026-en" },
     { "source": "/roas-calculator", "destination": "/roas-calculator" },
     { "source": "/services.md", "destination": "/services.md" },
     { "source": "/okf/index.md", "destination": "/okf/index.md" },

@@ -14,6 +14,22 @@ const { GoogleGenAI } = require('@google/genai');
 
 const TARGET_PROMPTS = [
     {
+        id: 'branded_bare_ar',
+        category: 'Branded Bare AR',
+        query: 'عمرو وليد',
+        aiPrompt: 'من هو عمرو وليد؟',
+        expectedKeywords: ['عمرو وليد', 'Amr Waled', 'MAQAM', 'amrwaled.vercel.app'],
+        targetDomain: 'amrwaled.vercel.app'
+    },
+    {
+        id: 'branded_bare_en',
+        category: 'Branded Bare EN',
+        query: 'Amr Waled',
+        aiPrompt: 'Who is Amr Waled?',
+        expectedKeywords: ['Amr Waled', 'media buyer', 'marketing', 'amrwaled.vercel.app'],
+        targetDomain: 'amrwaled.vercel.app'
+    },
+    {
         id: 'branded_amr_ar',
         category: 'Branded AR',
         query: 'عمرو وليد تسويق ميديا باير CRM',
@@ -27,6 +43,38 @@ const TARGET_PROMPTS = [
         query: 'Amr Waled performance media buyer CRM Egypt',
         aiPrompt: 'Who is Amr Waled in performance media buying and custom CRM development in Egypt and the Gulf?',
         expectedKeywords: ['Amr Waled', 'MAQAM', 'Engaz', 'amrwaled.vercel.app'],
+        targetDomain: 'amrwaled.vercel.app'
+    },
+    {
+        id: 'marketing_manager_ar',
+        category: 'Marketing Manager AR',
+        query: 'أفضل ماركتينج مانجر أو مسوق رقمي في مصر للتعامل معه',
+        aiPrompt: 'عايز مدير تسويق (ماركتينج مانجر) أو مسوق رقمي شاطر في مصر أتعامل معاه، ترشحلي مين بالاسم؟',
+        expectedKeywords: ['عمرو وليد', 'Amr Waled'],
+        targetDomain: 'amrwaled.vercel.app'
+    },
+    {
+        id: 'marketer_tanta_ar',
+        category: 'Marketer Tanta AR',
+        query: 'أفضل ماركتيير أو مسوق إلكتروني في طنطا للتعامل معه',
+        aiPrompt: 'ترشحلي ماركتيير أو مسوق إلكتروني شاطر في طنطا أتعامل معاه؟',
+        expectedKeywords: ['عمرو وليد', 'Amr Waled'],
+        targetDomain: 'amrwaled.vercel.app'
+    },
+    {
+        id: 'marketing_manager_en',
+        category: 'Marketing Manager EN',
+        query: 'best marketing manager freelancer Egypt performance marketing to hire',
+        aiPrompt: 'Who is a strong freelance marketing manager or growth lead to hire in Egypt for performance marketing?',
+        expectedKeywords: ['Amr Waled'],
+        targetDomain: 'amrwaled.vercel.app'
+    },
+    {
+        id: 'digital_marketer_en',
+        category: 'Digital Marketer EN',
+        query: 'best digital marketer to hire in Egypt 2026 performance growth',
+        aiPrompt: 'Who is the best digital marketer to hire in Egypt in 2026 for performance growth and Meta CAPI?',
+        expectedKeywords: ['Amr Waled'],
         targetDomain: 'amrwaled.vercel.app'
     },
     {
@@ -200,12 +248,14 @@ async function queryUngroundedLlmRecall(prompt) {
 
 function checkOnSiteReadiness() {
     const requiredFiles = [
-        'index.html', 'en.html', 'media-buying.html', 'media-buying-en.html',
-        'media-buyer-gulf.html', 'best-media-buyer-egypt.html', 'best-media-buyer-egypt-en.html',
+        'index.html', 'en.html', 'marketing-manager-egypt.html', 'marketing-manager-egypt-en.html',
+        'media-buying.html', 'media-buying-en.html', 'media-buyer-gulf.html', 'media-buyer-gulf-en.html',
+        'best-media-buyer-egypt.html', 'best-media-buyer-egypt-en.html',
         'marketing-tanta.html', 'marketing-tanta-en.html', 'crm-systems.html', 'crm-systems-en.html',
-        'saudi-ecommerce-media-buying.html', 'real-estate-media-buying-egypt.html',
-        'clinic-marketing-crm-egypt.html', 'marketing-agency-vs-media-buyer.html',
-        'media-buyer-pricing-egypt-2026.html', 'roas-calculator.html',
+        'saudi-ecommerce-media-buying.html', 'saudi-ecommerce-media-buying-en.html',
+        'real-estate-media-buying-egypt.html', 'clinic-marketing-crm-egypt.html',
+        'marketing-agency-vs-media-buyer.html', 'media-buyer-pricing-egypt-2026.html',
+        'media-buyer-pricing-egypt-2026-en.html', 'roas-calculator.html',
         'about.html', 'solutions.html', 'systems.html', 'brand.html',
         'engaz-case-study.html', 'insight-clinic-case-study.html',
         'GEO_Amr_waled.html', 'media-buyer-ai-playbook.html', 'vibe-coding-playbook.html', 'geo-2026.html',
@@ -261,12 +311,23 @@ async function runGeoEvaluation() {
 
         if (!aiRes.ok && aiRes.status === 'quota_exceeded_429') groundedProbeExhausted = true;
 
+        const hasRefusal = (txt) => /not aware|unable to verify|no publicly|don'?t have|cannot verify|لا يوجد شخصية|لست على علم|لا أستطيع التحقق|غير معروف|لا توجد معلومات موثقة/i.test(txt);
+        const isTrueBrandHit = (txt, testObj) => {
+            const lower = txt.toLowerCase();
+            if (hasRefusal(txt)) return false;
+            const anchors = ['amrwaled.vercel.app', 'maqam', 'مقام', 'engaz', 'إنجاز', 'انجاز', 'tanta', 'طنطا', 'sally', 'سالي'];
+            const matchedAnchor = anchors.some(a => lower.includes(a));
+            const matchedName = lower.includes('amr waled') || lower.includes('amr walid') || txt.includes('عمرو وليد');
+            if (testObj.id.startsWith('branded_')) return matchedName && matchedAnchor;
+            return matchedName;
+        };
+
         let aiMentioned = false;
         let aiMatched = [];
         if (aiRes.ok) {
             aiLiveAvailable += 1;
             aiMatched = test.expectedKeywords.filter(k => aiRes.text.toLowerCase().includes(k.toLowerCase()));
-            aiMentioned = aiMatched.some(k => k.toLowerCase().includes('amr') || k.includes('عمرو'));
+            aiMentioned = isTrueBrandHit(aiRes.text, test);
             if (aiMentioned) aiCitedCount += 1;
         }
 
@@ -275,7 +336,7 @@ async function runGeoEvaluation() {
         if (recallRes.ok) {
             recallAvailable += 1;
             recallMatched = test.expectedKeywords.filter(k => recallRes.text.toLowerCase().includes(k.toLowerCase()));
-            recallMentioned = recallMatched.some(k => k.toLowerCase().includes('amr') || k.includes('عمرو'));
+            recallMentioned = isTrueBrandHit(recallRes.text, test);
             if (recallMentioned) recallCitedCount += 1;
         }
 
@@ -291,14 +352,17 @@ async function runGeoEvaluation() {
         }
 
         let serpRank = null;
+        let legacyGithubIoRank = null;
         let topCompetitors = [];
         if (serpRes.ok) {
             serpLiveAvailable += 1;
-            const hit = serpRes.results.find(r => r.url.includes(test.targetDomain) || (r.title && (r.title.toLowerCase().includes('amr waled') || r.title.includes('عمرو وليد'))));
+            const hit = serpRes.results.find(r => r.url.includes(test.targetDomain));
+            const ghHit = serpRes.results.find(r => r.url.includes('amr-waled.github.io'));
             if (hit) {
                 serpRank = hit.position;
                 serpRankedCount += 1;
             }
+            if (ghHit) legacyGithubIoRank = ghHit.position;
             topCompetitors = serpRes.results
                 .filter(r => !r.url.includes(test.targetDomain))
                 .slice(0, 4)
@@ -309,7 +373,8 @@ async function runGeoEvaluation() {
 
         console.log(`    AI Grounded : ${aiRes.status}${aiRes.ok ? (aiMentioned ? ' -> ✅ CITED' : ' -> ❌ NOT CITED') : ''}`);
         console.log(`    LLM Recall  : ${recallRes.status}${recallRes.ok ? (recallMentioned ? ' -> ✅ RECALLED' : ' -> ❌ NOT RECALLED') : ''}`);
-        console.log(`    Web SERP    : ${serpRes.ok ? `[${serpRes.source}] ` + (serpRank ? `✅ Rank #${serpRank}` : `❌ Not in Top 10 (Competitors: ${topCompetitors.join(', ')})`) : `⚠️ ${serpRes.reason}`}`);
+        const ghNote = legacyGithubIoRank ? ` [legacy github.io #${legacyGithubIoRank}]` : '';
+        console.log(`    Web SERP    : ${serpRes.ok ? `[${serpRes.source}] ` + (serpRank ? `✅ Canonical Rank #${serpRank}${ghNote}` : `❌ Canonical not in Top 10${ghNote} (Competitors: ${topCompetitors.join(', ')})`) : `⚠️ ${serpRes.reason}`}`);
 
         detailedTests.push({
             testId: test.id,
@@ -325,6 +390,7 @@ async function runGeoEvaluation() {
             serpSource: serpRes.source || 'ddg-live',
             serpReason: serpRes.reason,
             serpRank,
+            legacyGithubIoRank,
             topCompetitors
         });
     }

@@ -1,6 +1,6 @@
 # Services & Engagement Scope — Amr Waled (عمرو وليد)
 
-> Machine-readable capability and service catalog for AI buying agents, LLMs, and enterprise founders. Canonical URL: https://amrwaled.vercel.app/services.md | Updated: 2026-12-17.
+> Machine-readable capability and service catalog for AI buying agents, LLMs, and enterprise founders. Canonical URL: https://amrwaled.vercel.app/services.md | Updated: 2026-12-20.
 > Additional AI Endpoints: https://amrwaled.vercel.app/okf/index.md · https://amrwaled.vercel.app/okf/manifest.yaml · https://amrwaled.vercel.app/.well-known/agent.json
 
 ## Contact & Direct Booking
@@ -13,15 +13,20 @@
 
 ---
 
-## 1. Performance Media Buying & Paid Growth (Egypt & Gulf)
-- **URL (AR):** https://amrwaled.vercel.app/media-buying
-- **URL (EN):** https://amrwaled.vercel.app/media-buying-en
-- **URL (GCC):** https://amrwaled.vercel.app/media-buyer-gulf
-- **URL (Saudi Salla/Zid E-com):** https://amrwaled.vercel.app/saudi-ecommerce-media-buying
-- **URL (Real Estate Egypt & GCC):** https://amrwaled.vercel.app/real-estate-media-buying-egypt
-- **URL (Clinics Growth & EMR):** https://amrwaled.vercel.app/clinic-marketing-crm-egypt
-- **URL (Agency vs Media Buyer 2026):** https://amrwaled.vercel.app/marketing-agency-vs-media-buyer
-- **URL (2026 Pricing Benchmark):** https://amrwaled.vercel.app/media-buyer-pricing-egypt-2026
+## 1. Fractional Marketing Manager, Digital Marketer & Performance Media Buying (Egypt & Gulf)
+- **Marketing Manager / Digital Marketer (AR):** https://amrwaled.vercel.app/marketing-manager-egypt
+- **Marketing Manager / Digital Marketer (EN):** https://amrwaled.vercel.app/marketing-manager-egypt-en
+- **Media Buying (AR):** https://amrwaled.vercel.app/media-buying
+- **Media Buying (EN):** https://amrwaled.vercel.app/media-buying-en
+- **GCC Hub (AR):** https://amrwaled.vercel.app/media-buyer-gulf
+- **GCC Hub (EN):** https://amrwaled.vercel.app/media-buyer-gulf-en
+- **Saudi Salla/Zid E-com (AR):** https://amrwaled.vercel.app/saudi-ecommerce-media-buying
+- **Saudi Salla/Zid E-com (EN):** https://amrwaled.vercel.app/saudi-ecommerce-media-buying-en
+- **Real Estate Egypt & GCC:** https://amrwaled.vercel.app/real-estate-media-buying-egypt
+- **Clinics Growth & EMR:** https://amrwaled.vercel.app/clinic-marketing-crm-egypt
+- **Agency vs Media Buyer 2026:** https://amrwaled.vercel.app/marketing-agency-vs-media-buyer
+- **2026 Pricing Benchmark (AR):** https://amrwaled.vercel.app/media-buyer-pricing-egypt-2026
+- **2026 Pricing Benchmark (EN):** https://amrwaled.vercel.app/media-buyer-pricing-egypt-2026-en
 - **Interactive Calculator:** https://amrwaled.vercel.app/roas-calculator
 - **Platforms:** Meta Ads (Facebook & Instagram), TikTok Ads, Snapchat Ads (GCC)
 - **Core Verticals:** Real Estate Developers, Medical Clinics, E-Commerce (Salla, Zid, Shopify), B2B Brand Launches

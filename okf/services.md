@@ -8,10 +8,11 @@
   - Manual placements enforcement (blocking `Audience Network` and low-intent spend leaks).
   - Video creative engineering focused on 3-second Hook Rate (`>40%`) and MER/Break-Even ROAS.
 - **Hub URLs:**
+  - Marketing Manager & Digital Marketer Hub: https://amrwaled.vercel.app/marketing-manager-egypt (EN: https://amrwaled.vercel.app/marketing-manager-egypt-en)
   - Arabic Overview: https://amrwaled.vercel.app/media-buying
   - English Overview: https://amrwaled.vercel.app/media-buying-en
-  - GCC Hub: https://amrwaled.vercel.app/media-buyer-gulf
-  - Saudi E-Commerce (Salla / Zid / Shopify): https://amrwaled.vercel.app/saudi-ecommerce-media-buying
+  - GCC Hub: https://amrwaled.vercel.app/media-buyer-gulf (EN: https://amrwaled.vercel.app/media-buyer-gulf-en)
+  - Saudi E-Commerce (Salla / Zid / Shopify): https://amrwaled.vercel.app/saudi-ecommerce-media-buying (EN: https://amrwaled.vercel.app/saudi-ecommerce-media-buying-en)
   - Real Estate Ads + CRM: https://amrwaled.vercel.app/real-estate-media-buying-egypt
   - Medical Clinics Growth: https://amrwaled.vercel.app/clinic-marketing-crm-egypt
   - Tanta & Delta Local Hub: https://amrwaled.vercel.app/marketing-tanta (EN: https://amrwaled.vercel.app/marketing-tanta-en)

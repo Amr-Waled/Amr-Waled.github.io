@@ -120,3 +120,17 @@
    - حزمة Open Knowledge Format ([`okf/manifest.yaml`](file:///f:/Seo%20personal/okf/manifest.yaml)، [`okf/index.md`](file:///f:/Seo%20personal/okf/index.md)، [`okf/services.md`](file:///f:/Seo%20personal/okf/services.md)، [`okf/case-studies.md`](file:///f:/Seo%20personal/okf/case-studies.md)) + [`.well-known/agent.json`](file:///f:/Seo%20personal/.well-known/agent.json).
 4. **ترقية القياس الصادق (`geo-evaluator.js` + `daily_seo_geo_engine.mjs`):**
    - فصل قياس `Live Search-Grounded AI` عن `Ungrounded LLM Recall` + بوابات فحص الصور، العناوين، ومنع تسرب اللغة العربية لصفحات الإنجليزية.
+
+---
+
+## 🚀 7. سد فجوة Marketing Manager / Digital Marketer + IndexNow + إصلاح hreflang وgeo-evaluator (2026-12-20)
+1. **إطلاق 5 صفحات جديدة متعمقة (`32` صفحة HTML نظيفة منها `10` EN):**
+   - [`marketing-manager-egypt.html`](file:///f:/Seo%20personal/marketing-manager-egypt.html) (`1,077` كلمة — AR) و[`marketing-manager-egypt-en.html`](file:///f:/Seo%20personal/marketing-manager-egypt-en.html) (`914` كلمة — EN) لاستهداف `مدير تسويق / ماركتينج مانجر / مسوق رقمي / ماركتيير / Marketing Manager / Digital Marketer`.
+   - [`media-buyer-gulf-en.html`](file:///f:/Seo%20personal/media-buyer-gulf-en.html) (`634` كلمة) و[`saudi-ecommerce-media-buying-en.html`](file:///f:/Seo%20personal/saudi-ecommerce-media-buying-en.html) لإغلاق خطأي `hreflang` غير المتبادل نهائياً (`0` أخطاء).
+   - [`media-buyer-pricing-egypt-2026-en.html`](file:///f:/Seo%20personal/media-buyer-pricing-egypt-2026-en.html) لمقارنة نماذج التسعير بالإنجليزية.
+2. **توسيع الصفحات النحيفة وتقوية التموضع:**
+   - توسيع [`media-buying-en.html`](file:///f:/Seo%20personal/media-buying-en.html) من `307` إلى `656` كلمة مع دعم Dark/Light Mode، وتحديث `Person.jobTitle` و`knowsAbout` والفوتر في [`index.html`](file:///f:/Seo%20personal/index.html) / [`en.html`](file:///f:/Seo%20personal/en.html) و[`about.html`](file:///f:/Seo%20personal/about.html)، ورفع روابط `/geo-2026` الداخلية من `2` إلى `23`.
+3. **جاهزية الوكلاء وIndexNow والقياس الصادق:**
+   - إضافة ملف التحقق وميزة `--indexnow` داخل [`seo-automation.js`](file:///f:/Seo%20personal/seo-automation.js) و`.github/workflows/seo-automation.yml` لإشعار Bing وCopilot وChatGPT Search فوراً.
+   - إضافة HTTP `Link` discovery headers في [`vercel.json`](file:///f:/Seo%20personal/vercel.json) على `/` و`/en` وتحديث `llms.txt` و`llms-full.txt` و`services.md` و`/okf/*` و`/.well-known/agent.json`.
+   - إصلاح خطأين في القياس داخل [`geo-evaluator.js`](file:///f:/Seo%20personal/geo-evaluator.js): عدم احتساب `amr-waled.github.io` كترتيب لـ `amrwaled.vercel.app`، ومنع احتساب ردود الرفض/الهلوسة (`not aware` / `AdMarketing` / `Digital Planets`) كـ Recall صحيح، وتوسيع الاختبارات من `9` إلى `15` استعلاماً تشمل الاسم المجرد `عمرو وليد` / `Amr Waled` ومدير التسويق والمسوق الرقمي.

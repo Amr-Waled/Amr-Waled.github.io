@@ -30,7 +30,7 @@ jobs:
       - name: 🔍 Run SEO & GEO Automation Engine
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: node seo-automation.js
+        run: node seo-automation.js --indexnow
 
       - name: 🚀 Commit & Push Updates (If Changed)
         run: |

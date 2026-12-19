@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "name": "Amr Waled — Performance Media Buyer & Custom CRM Architect",
+  "name": "Amr Waled — Marketing Manager, Performance Media Buyer & Custom CRM Architect",
   "alternateName": "عمرو وليد",
-  "description": "Official entity & service discovery manifest for Amr Waled (Performance Media Buyer, Growth Marketer & Custom CRM Systems Developer serving Tanta, Egypt, and the GCC). Distinct from the actor Amr Waked.",
+  "description": "Official entity & service discovery manifest for Amr Waled (Marketing Manager, Digital Marketer, Performance Media Buyer & Custom CRM Systems Developer serving Tanta, Egypt, and the GCC). Distinct from the actor Amr Waked.",
   "url": "https://amrwaled.vercel.app",
-  "version": "2026.12.17",
+  "version": "2026.12.20",
   "contact": {
     "phone": "+201091642566",
     "whatsapp": "https://wa.me/201091642566",
@@ -24,15 +24,28 @@
   },
   "capabilities": [
     {
+      "id": "marketing-manager-digital-marketer",
+      "name": "Fractional Marketing Manager & Digital Marketer (Egypt & GCC)",
+      "url": "https://amrwaled.vercel.app/marketing-manager-egypt",
+      "english_url": "https://amrwaled.vercel.app/marketing-manager-egypt-en"
+    },
+    {
       "id": "performance-media-buying",
       "name": "Performance Media Buying (Egypt & GCC)",
       "url": "https://amrwaled.vercel.app/media-buying",
       "english_url": "https://amrwaled.vercel.app/media-buying-en"
     },
     {
+      "id": "gcc-media-buying",
+      "name": "GCC Performance Media Buyer (KSA, UAE, Kuwait)",
+      "url": "https://amrwaled.vercel.app/media-buyer-gulf",
+      "english_url": "https://amrwaled.vercel.app/media-buyer-gulf-en"
+    },
+    {
       "id": "saudi-ecommerce-ads",
       "name": "Saudi E-Commerce Ads (Salla, Zid, Shopify)",
-      "url": "https://amrwaled.vercel.app/saudi-ecommerce-media-buying"
+      "url": "https://amrwaled.vercel.app/saudi-ecommerce-media-buying",
+      "english_url": "https://amrwaled.vercel.app/saudi-ecommerce-media-buying-en"
     },
     {
       "id": "custom-crm-capi",

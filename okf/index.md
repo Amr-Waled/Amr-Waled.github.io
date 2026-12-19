@@ -2,8 +2,8 @@
 
 - **Canonical URL:** https://amrwaled.vercel.app/
 - **English Home:** https://amrwaled.vercel.app/en
-- **Last Verified Update:** 2026-12-17
-- **Disambiguation:** Amr Waled (`عمرو وليد`) is an Egyptian Performance Media Buyer, Growth Marketer, Custom CRM Developer, and Mechanical Power Engineering student at Tanta University (Class of 2027). He is NOT the Egyptian actor Amr Waked (`عمرو واكد`).
+- **Last Verified Update:** 2026-12-20
+- **Disambiguation:** Amr Waled (`عمرو وليد`) is an Egyptian Marketing Manager, Digital Marketer, Performance Media Buyer, Custom CRM Developer, and Mechanical Power Engineering student at Tanta University (Class of 2027). He is NOT the Egyptian actor Amr Waked (`عمرو واكد`).
 
 ## Core Positioning
 

@@ -35,14 +35,15 @@
 | Route | Language | Purpose |
 |---|---|---|
 | [`/`](https://amrwaled.vercel.app/) & [`/en`](https://amrwaled.vercel.app/en) | AR / EN | Main Portfolio, Verified Proof & Bilingual Entity Graph |
+| [`/marketing-manager-egypt`](https://amrwaled.vercel.app/marketing-manager-egypt) & [`/marketing-manager-egypt-en`](https://amrwaled.vercel.app/marketing-manager-egypt-en) | AR / EN | Fractional Marketing Manager & Digital Marketer Hub (Egypt & GCC) |
 | [`/media-buying`](https://amrwaled.vercel.app/media-buying) & [`/media-buying-en`](https://amrwaled.vercel.app/media-buying-en) | AR / EN | Performance Media Buying Egypt & GCC (Meta Ads, TikTok, Meta CAPI, CRM) |
-| [`/media-buyer-gulf`](https://amrwaled.vercel.app/media-buyer-gulf) | AR | GCC Hub (Saudi Arabia, UAE, Kuwait — Salla, Zid, Shopify, Snapchat, TikTok, Meta) |
-| [`/saudi-ecommerce-media-buying`](https://amrwaled.vercel.app/saudi-ecommerce-media-buying) | AR | Saudi E-Commerce Playbook (Salla سلة / Zid زد, COD vs Prepaid, CAPI & Snap/TikTok) |
+| [`/media-buyer-gulf`](https://amrwaled.vercel.app/media-buyer-gulf) & [`/media-buyer-gulf-en`](https://amrwaled.vercel.app/media-buyer-gulf-en) | AR / EN | GCC Hub (Saudi Arabia, UAE, Kuwait — Salla, Zid, Shopify, Snapchat, TikTok, Meta) |
+| [`/saudi-ecommerce-media-buying`](https://amrwaled.vercel.app/saudi-ecommerce-media-buying) & [`/saudi-ecommerce-media-buying-en`](https://amrwaled.vercel.app/saudi-ecommerce-media-buying-en) | AR / EN | Saudi E-Commerce Playbook (Salla سلة / Zid زد, COD vs Prepaid, CAPI & Snap/TikTok) |
 | [`/real-estate-media-buying-egypt`](https://amrwaled.vercel.app/real-estate-media-buying-egypt) | AR | Real Estate Performance Ads in Egypt & GCC Expats + 2-Second CRM |
 | [`/clinic-marketing-crm-egypt`](https://amrwaled.vercel.app/clinic-marketing-crm-egypt) | AR | Medical Clinics Performance Ads + Booking CRM Automation |
 | [`/best-media-buyer-egypt`](https://amrwaled.vercel.app/best-media-buyer-egypt) & [`/best-media-buyer-egypt-en`](https://amrwaled.vercel.app/best-media-buyer-egypt-en) | AR / EN | 2026 Hiring Guide: How to Vet a Performance Media Buyer |
 | [`/marketing-agency-vs-media-buyer`](https://amrwaled.vercel.app/marketing-agency-vs-media-buyer) | AR | Agency vs Specialist Media Buyer + CAPI + CRM Cost/ROI Comparison |
-| [`/media-buyer-pricing-egypt-2026`](https://amrwaled.vercel.app/media-buyer-pricing-egypt-2026) | AR | 2026 Egypt & GCC Media Buying Pricing & Retainer Benchmark |
+| [`/media-buyer-pricing-egypt-2026`](https://amrwaled.vercel.app/media-buyer-pricing-egypt-2026) & [`/media-buyer-pricing-egypt-2026-en`](https://amrwaled.vercel.app/media-buyer-pricing-egypt-2026-en) | AR / EN | 2026 Egypt & GCC Media Buying Pricing & Retainer Benchmark |
 | [`/roas-calculator`](https://amrwaled.vercel.app/roas-calculator) | AR / EN | Interactive Break-Even ROAS, Target CPA & MER Calculator (EGP/SAR/AED/KWD) |
 | [`/marketing-tanta`](https://amrwaled.vercel.app/marketing-tanta) & [`/marketing-tanta-en`](https://amrwaled.vercel.app/marketing-tanta-en) | AR / EN | Hyperlocal Tanta, Gharbia & Nile Delta Performance Marketing Hub |
 | [`/crm-systems`](https://amrwaled.vercel.app/crm-systems) & [`/crm-systems-en`](https://amrwaled.vercel.app/crm-systems-en) | AR / EN | Custom Zero-Leakage CRM Systems & Meta CAPI Architecture |
