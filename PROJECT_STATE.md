@@ -134,3 +134,17 @@
    - إضافة ملف التحقق وميزة `--indexnow` داخل [`seo-automation.js`](file:///f:/Seo%20personal/seo-automation.js) و`.github/workflows/seo-automation.yml` لإشعار Bing وCopilot وChatGPT Search فوراً.
    - إضافة HTTP `Link` discovery headers في [`vercel.json`](file:///f:/Seo%20personal/vercel.json) على `/` و`/en` وتحديث `llms.txt` و`llms-full.txt` و`services.md` و`/okf/*` و`/.well-known/agent.json`.
    - إصلاح خطأين في القياس داخل [`geo-evaluator.js`](file:///f:/Seo%20personal/geo-evaluator.js): عدم احتساب `amr-waled.github.io` كترتيب لـ `amrwaled.vercel.app`، ومنع احتساب ردود الرفض/الهلوسة (`not aware` / `AdMarketing` / `Digital Planets`) كـ Recall صحيح، وتوسيع الاختبارات من `9` إلى `15` استعلاماً تشمل الاسم المجرد `عمرو وليد` / `Amr Waled` ومدير التسويق والمسوق الرقمي.
+
+---
+
+## 📊 8. نتائج الاختبار الحي الحقيقي والتنفيذ الفوري على Google / LinkedIn / GBP (2026-12-20)
+- **ملف البيانات الخام الموثق:** [`data/live_audit_2026_12_20.json`](file:///f:/Seo%20personal/data/live_audit_2026_12_20.json)
+- **أرقام Google Search Console الفعلية (19 سبتمبر – 18 ديسمبر 2026):** `31` نقرة | `434` ظهور | `7.1%` CTR | متوسط ترتيب `6.4` | **`80` ظهور و`4` نقرات في Generative AI Search** (أغلبها على `/` و`/media-buyer-ai-playbook`) | `10` صفحات مفهرسة و`11` غير مفهرسة (حتى 14 ديسمبر) | **`6` روابط خارجية فقط** (`4` facebook + `2` vercel.app كلها على `/`).
+- **اختبارات الذكاء الاصطناعي الحية (Real Chrome):**
+  - Gemini (براند `"مين هو عمرو وليد"`): **#1** برابط `amrwaled.vercel.app`.
+  - Gemini (غير براند مؤقت): **`0%`** — اقتبس `hamouda.media`, `ahmedebrahem.com`, `mostaql.com`, `sortlist.com`, `mohamedfagal.com`, `egelz.com`, `yellowpages.com.eg`.
+  - ChatGPT (غير براند عربي + إنجليزي مؤقت): **`0%`** — اقتبس `wuzzuf.net`, `bayt.com`, `toptal.com`, `Medium`, `جريدة اكسترا نيوز`, خرائط جوجل (طنطا)، و7/10 عندهم دومين `.com/.net` مستقل.
+- **ما نُفّذ فوراً داخل الجلسات المفتوحة:**
+  1. إعادة إرسال `sitemap.xml` في GSC: ارتفع الاكتشاف من **`15` → `32` صفحة (`Success`)** (حصة `طلب الفهرسة` اليومية استُنفدت لليوم وتُعاد غداً).
+  2. تحديث **LinkedIn** بالكامل (`amrwaledd`): Headline `145/220` محدث + تغيير Industry من `Engineering Services` إلى **`Marketing Services`** + إنهاء **Engaz Developments** عند `Oct 2026` + إضافة **`MAQAM` (`Nov 2026 – Present`)** بالأرقام الموثقة + تحديث `About` وتصحيح `Insight Clinic` إلى `Engineering Build Only`.
+  3. اكتشاف وتحديث **Google Business Profile** الموثق (`عمرو وليد` — `5.0★` بتقييمين فقط و`109` تفاعل): تحديث الوصف (`596/750` حرف، قيد مراجعة Google ~10 دقائق) + نشر **أول Post** بزر `مزيد من المعلومات` إلى `/marketing-manager-egypt` (بدون نسخه لصفحة إنجاز).
