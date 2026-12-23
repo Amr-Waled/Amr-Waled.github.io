@@ -529,6 +529,12 @@ function auditAndFixCanonicals() {
             );
         }
 
+        // إضافة Vercel Web Analytics + GA4 (G-9FDYXLZ85M) + تتبع نقرات الواتساب والاتصال
+        if (!content.includes('G-9FDYXLZ85M') && content.includes('</head>')) {
+            const analyticsBlock = `    <!-- Analytics: GA4 + Vercel Web Analytics + WhatsApp Click Tracker -->\n    <script async src="https://www.googletagmanager.com/gtag/js?id=G-9FDYXLZ85M"></script>\n    <script>\n      window.dataLayer = window.dataLayer || [];\n      function gtag(){dataLayer.push(arguments);}\n      gtag('js', new Date());\n      gtag('config', 'G-9FDYXLZ85M');\n      document.addEventListener('click', function(e) {\n        var a = e.target && e.target.closest ? e.target.closest('a') : null;\n        if (!a) return;\n        var h = a.getAttribute('href') || '';\n        if (h.indexOf('wa.me') !== -1 || h.indexOf('whatsapp.com') !== -1) {\n          gtag('event', 'whatsapp_click', { page_path: location.pathname, link_url: h, link_text: (a.innerText || '').trim().slice(0, 80) });\n        } else if (h.indexOf('tel:') === 0) {\n          gtag('event', 'phone_click', { page_path: location.pathname, link_url: h });\n        } else if (h.indexOf('mailto:') === 0) {\n          gtag('event', 'email_click', { page_path: location.pathname, link_url: h });\n        }\n      });\n    </script>\n    <script defer src="/_vercel/insights/script.js"></script>\n</head>`;
+            content = content.replace('</head>', analyticsBlock);
+        }
+
         // تحديث أو إضافة شبكة الربط الداخلي القياسية (Internal Authority Hub) حسب لغة الصفحة
         const isEnglishPage = page.file.endsWith('-en.html') || /<html[^>]+lang=["']en["']/i.test(content);
         const hubBlock = isEnglishPage ? hubBlockEn : hubBlockAr;

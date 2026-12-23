@@ -359,6 +359,27 @@
             .article-cta { padding: 30px 20px; }
         }
     </style>
+    <!-- Analytics: GA4 + Vercel Web Analytics + WhatsApp Click Tracker -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-9FDYXLZ85M"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-9FDYXLZ85M');
+      document.addEventListener('click', function(e) {
+        var a = e.target && e.target.closest ? e.target.closest('a') : null;
+        if (!a) return;
+        var h = a.getAttribute('href') || '';
+        if (h.indexOf('wa.me') !== -1 || h.indexOf('whatsapp.com') !== -1) {
+          gtag('event', 'whatsapp_click', { page_path: location.pathname, link_url: h, link_text: (a.innerText || '').trim().slice(0, 80) });
+        } else if (h.indexOf('tel:') === 0) {
+          gtag('event', 'phone_click', { page_path: location.pathname, link_url: h });
+        } else if (h.indexOf('mailto:') === 0) {
+          gtag('event', 'email_click', { page_path: location.pathname, link_url: h });
+        }
+      });
+    </script>
+    <script defer src="/_vercel/insights/script.js"></script>
 </head>
 <body>
 
