@@ -529,6 +529,12 @@ function auditAndFixCanonicals() {
             );
         }
 
+        // إضافة Microsoft Clarity (zxlg5vbbj2) لتسجيل الجلسات والخرائط الحرارية
+        if (!content.includes('zxlg5vbbj2') && content.includes('</head>')) {
+            const clarityBlock = `    <!-- Microsoft Clarity -->\n    <script type="text/javascript">\n      (function(c,l,a,r,i,t,y){\n        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};\n        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;\n        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);\n      })(window, document, "clarity", "script", "zxlg5vbbj2");\n    </script>\n</head>`;
+            content = content.replace('</head>', clarityBlock);
+        }
+
         // إضافة Vercel Web Analytics + GA4 (G-9FDYXLZ85M) + تتبع نقرات الواتساب والاتصال
         if (!content.includes('G-9FDYXLZ85M') && content.includes('</head>')) {
             const analyticsBlock = `    <!-- Analytics: GA4 + Vercel Web Analytics + WhatsApp Click Tracker -->\n    <script async src="https://www.googletagmanager.com/gtag/js?id=G-9FDYXLZ85M"></script>\n    <script>\n      window.dataLayer = window.dataLayer || [];\n      function gtag(){dataLayer.push(arguments);}\n      gtag('js', new Date());\n      gtag('config', 'G-9FDYXLZ85M');\n      document.addEventListener('click', function(e) {\n        var a = e.target && e.target.closest ? e.target.closest('a') : null;\n        if (!a) return;\n        var h = a.getAttribute('href') || '';\n        if (h.indexOf('wa.me') !== -1 || h.indexOf('whatsapp.com') !== -1) {\n          gtag('event', 'whatsapp_click', { page_path: location.pathname, link_url: h, link_text: (a.innerText || '').trim().slice(0, 80) });\n        } else if (h.indexOf('tel:') === 0) {\n          gtag('event', 'phone_click', { page_path: location.pathname, link_url: h });\n        } else if (h.indexOf('mailto:') === 0) {\n          gtag('event', 'email_click', { page_path: location.pathname, link_url: h });\n        }\n      });\n    </script>\n    <script defer src="/_vercel/insights/script.js"></script>\n</head>`;
