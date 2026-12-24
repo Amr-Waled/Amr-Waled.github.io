@@ -54,7 +54,7 @@
 - **Scope:** Answer-first content architecture, Schema.org JSON-LD graphs, bilingual `hreflang` alignment, `llms.txt` / `llms-full.txt`, and AI citation monitoring across Google AI Overviews, ChatGPT, Perplexity, and Gemini
 
 ## Verified Proof Points (Updated Dec 16, 2026)
-- **MAQAM (Active Launch & Growth):** `621,159+` impressions, `488,396+` reach, `126,515+` ThruPlays, `55.1%` launch Hook Rate, `4.2x` Facebook Page follower growth to `2,700+` in 8 days (`1.14–1.45 EGP/like`), and `-60.7%` CPM drop via `MAQAM Ad Sentinel`.
+- **MAQAM (Active Launch & Growth):** `995,090+` impressions, `488,396+` reach, `126,515+` ThruPlays, `55.1%` launch Hook Rate, `4.2x` Facebook Page follower growth to `4,491+` in 8 days (`1.14–1.45 EGP/like`), and `-60.7%` CPM drop via `MAQAM Ad Sentinel`.
 - **Engaz Developments (Apr–Oct 2026):** `32+` Meta campaigns, `1M+` views, `11.70 EGP` CPL (`161` leads), `7.70 EGP` WhatsApp conv, `+2.5M EGP` closed real estate sales per `1,000 EGP` spend, `5.0★` Google Business rating, and 5-department Custom CRM.
 - **Dr. Sally Salem (Active Organic):** `1,021,954+` organic Facebook views (`0 EGP` ad spend), `64,007` clicks, `9` live interactive web tools.
 - **Insight Clinic (Engineering Only):** Encrypted Cloud EMR (`3s` realtime sync, PIN roles, WhatsApp automation) + Local-SEO clinic portal.
