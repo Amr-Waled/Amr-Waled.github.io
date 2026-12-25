@@ -56,6 +56,8 @@ Allow: /
 # Open Knowledge Format (OKF): https://amrwaled.vercel.app/okf/manifest.yaml
 # Agent Card: https://amrwaled.vercel.app/.well-known/agent.json
 # Executive dossier: https://amrwaled.vercel.app/CLAUDE_CONTEXT.md
+# Executive CV (PDF): https://amrwaled.vercel.app/Amr_Waled_CV.pdf
+# RSS 2.0 Feed: https://amrwaled.vercel.app/rss.xml
 
 # ====================================
 # Canonical Sitemap

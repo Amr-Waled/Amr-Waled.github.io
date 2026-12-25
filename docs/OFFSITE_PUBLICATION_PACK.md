@@ -1,113 +1,101 @@
-# Off-Site GEO & Authority Publication Pack (Amr Waled)
+# Off-Site GEO & Authority Publication Pack (Amr Waled — Updated Dec 25, 2026)
 
-> Ready-to-publish copy engineered with `linkedin-growth-engine` principles (zero AI fluff, real numbers, human conversational Egyptian/English authority).  
-> **NO-LOGOUT GUARD:** Publish manually inside your logged-in LinkedIn / Google Business / Directory browser session. Never log out of active sessions.
+> Copy-paste-ready authority assets engineered from **live ChatGPT & Gemini citation reverse-engineering** (Dec 20, 2026).  
+> **Consistent NAP everywhere:** `Amr Waled (عمرو وليد)` | `+201091642566` | `amrwaled396@gmail.com` | `Tanta, Al Gharbiyah, Egypt` | `https://amrwaled.vercel.app` | CV: `https://amrwaled.vercel.app/Amr_Waled_CV.pdf`
 
 ---
 
-## 1. LinkedIn Profile Makeover (`linkedin.com/in/amrwaledd`)
+## 1. LinkedIn Updates (Check Live — Sync Latest Dec 24–25 MAQAM Stats)
 
-### Headline Options (Pick One)
-- **Option A (Recommended — Keyword + Outcome):**
-  `Performance Media Buyer (Egypt & GCC) | Marketing Lead @ MAQAM | Building Meta CAPI & Custom Zero-Leakage CRM Systems | Tanta & Remote`
-- **Option B (Bilingual Impact):**
-  `Performance Media Buyer & Custom CRM Architect | 621K+ MAQAM Reach · +2.5M EGP Real Estate Sales/1K Spend | Egypt & GCC`
-
-### Custom Link / Featured Section Updates
-1. Replace `amr-waled.github.io` website URL with: `https://amrwaled.vercel.app`
-2. Pin 4 Featured Items:
-   - `https://amrwaled.vercel.app/en` — Main Portfolio & Verified Case Benchmarks
-   - `https://amrwaled.vercel.app/roas-calculator` — Free Break-Even ROAS & CPA Calculator (EGP/SAR/AED/KWD)
-   - `https://amrwaled.vercel.app/best-media-buyer-egypt` — How to Vet a Performance Media Buyer in Egypt & GCC (2026)
-   - `https://amrwaled.vercel.app/crm-systems` — Custom Zero-Leakage CRM + Meta CAPI Architecture
-
-### Updated "About" Section (Clean Copy-Paste)
+### Headline (145/220)
 ```text
-I am Amr Waled (عمرو وليد) — Performance Media Buyer, Marketing Lead at MAQAM, and Custom CRM Systems Architect based in Tanta, Egypt, serving brands across Egypt (Cairo, Alexandria, Mansoura, Tanta) and the Gulf (Saudi Arabia, UAE, Kuwait).
+Marketing Manager & Performance Media Buyer (Egypt & GCC) | Digital Marketer @ MAQAM | Meta CAPI & Custom CRM Systems | Ex-Engaz | Tanta & Remote
+```
 
-Most companies don't lose ad budgets inside Ads Manager alone — they lose 50%+ of paid leads inside slow Excel sheets, unconfigured browser pixels, and Audience Network leaks. I build the full revenue loop:
+### Updated MAQAM Bullet (Paste into Experience → MAQAM)
+```text
+Leading performance acquisition, creative hook strategy, and automated ad-health telemetry for MAQAM (Premium Electrical Switches & Sockets).
 
-1. Performance Acquisition (Meta, TikTok, Snapchat): Hook-engineered creatives, strict manual placements, and MER/Break-Even ROAS unit economics.
-2. Server-Side Attribution (Meta CAPI): Restoring signal quality and feeding closed deals back to the algorithm.
-3. Custom Zero-Leakage CRM Engineering: 2-second lead routing, sales SLA countdowns, and WhatsApp automation with 0 recurring per-seat SaaS fees.
+Verified Execution Outcomes (Nov–Dec 2026):
+• Scaled 28-day page views to 995,090+ (+635%), 318,585+ 3-sec views, and 56d 14h watch time (91.3% Reels, 98.3% non-followers, 97.4% aged 25–54).
+• Grew official Facebook page to 4,600+ followers (+1,624%, only 28 unfollows) and 19,223 profile visits (+257%); LAL 1% Page Likes winner at 1.14–1.45 EGP/like.
+• Launched flagship pinned Reel (vid elbet): 177,120 views in <24 hours at 10.17 EGP CPM, 56.5% Hook Rate, 47.9% Hold Rate, 0.038 EGP/ThruPlay; warm retargeting hit 63.1% Hook / 50.0% Hold.
+• Scaled PianoLine Reel to 426,849 views (88.8K–104.5K warm retargeting vault); cut CPM 60.7% via MAQAM Ad Sentinel (strict manual placements, 0 policy violations).
+```
 
-Verified Execution Outcomes:
-• MAQAM (Oct 2026 – Present): 621,159+ ad impressions, 488,396+ unique reach, 126,515+ ThruPlays (55.1% launch 3s Hook Rate), 2,700+ Facebook followers (+318% / 4.2x growth in 8 days at 1.14–1.45 EGP/like), and -60.7% CPM reduction via MAQAM Ad Sentinel (0 policy violations).
-• Dr. Sally Salem (Consulting): 1.02M+ organic Facebook views at 0 EGP ad spend + interactive web tools ecosystem.
-• Engaz Developments (Apr – Oct 2026): Led 32+ Meta campaigns, 1M+ views, 11.70 EGP CPL, +2.5M EGP sales per 1,000 EGP ad spend alongside a custom 5-role Desktop/Web CRM.
-• Insight Clinic (Engineering): Architected encrypted cloud EMR system + public clinic SEO website.
+### Featured Pins (Pin These 4 Links)
+1. `https://amrwaled.vercel.app/Amr_Waled_CV.pdf` — Updated Executive CV (PDF, Dec 2026)
+2. `https://amrwaled.vercel.app/roas-calculator` — Free Break-Even ROAS & Max CPL Calculator (EGP/SAR/AED/KWD)
+3. `https://amrwaled.vercel.app/best-media-buyer-egypt` — How to Vet a Performance Media Buyer (2026)
+4. `https://amrwaled.vercel.app/marketing-manager-egypt` — Fractional Marketing Manager & Digital Marketer Hub
 
-Mechanical Power Engineering (Class of 2027, Tanta University) applied to predictable acquisition and revenue systems.
+---
+
+## 2. High-Authority Career & Directory Profiles (Exact Sources ChatGPT & Gemini Cited!)
+
+### A. Wuzzuf (`wuzzuf.net`) & Bayt (`bayt.com`) & Mostaql (`mostaql.com`)
+- **Job Title:** `Marketing Manager & Performance Media Buyer (Egypt & GCC)`
+- **Location:** `Tanta, Gharbia, Egypt` (Open to Remote / Hybrid — Cairo, Alexandria, KSA, UAE, Kuwait)
+- **Upload CV:** `https://amrwaled.vercel.app/Amr_Waled_CV.pdf`
+- **Summary (Copy-Paste):**
+```text
+Amr Waled (عمرو وليد) — Marketing Manager, Digital Marketer, Performance Media Buyer & Custom CRM Architect based in Tanta, Egypt, serving brands in Egypt and the Gulf (Saudi Arabia, UAE, Kuwait).
+
+I combine Meta, TikTok & Snapchat paid acquisition (strict manual placements, hook/hold testing, MER/Break-Even ROAS unit economics) with server-side Meta CAPI attribution and custom zero-leakage Cloud CRM systems (2-second lead routing, WhatsApp automation, 0 SaaS seat fees).
+
+Verified Results:
+• MAQAM (Nov 2026 – Present): 995,090+ 28-day views (+635%), 4,600+ followers, 177,120 views in <24h on flagship Reel (10.17 EGP CPM, 56.5% Hook, 0.038 EGP/ThruPlay), 426,849 views on PianoLine, -60.7% CPM via Ad Sentinel.
+• Dr. Sally Salem (Color Blue — Active): 1,021,954+ organic FB views (0 EGP ads), 9 interactive web tools, 191+ mothers WhatsApp community.
+• Engaz Developments (Apr – Oct 2026 — Former Role): 32+ Meta campaigns, 1M+ views, 11.70 EGP CPL, +2.5M EGP sales per 1,000 EGP ad spend, custom 5-department Cloud CRM.
+• Insight Clinic (Engineering Build Only): Encrypted cloud EMR + public SEO website.
 
 Portfolio & Calculator: https://amrwaled.vercel.app
+CV (PDF): https://amrwaled.vercel.app/Amr_Waled_CV.pdf
 WhatsApp: +201091642566 | Email: amrwaled396@gmail.com
 ```
 
+### B. Business Directories (Exact NAP)
+- `yellowpages.com.eg` (Category: `طنطا تسويق إلكتروني` / Digital Marketing)
+- `sortlist.com` (Media Buying / Performance Marketing — Egypt & GCC)
+- `entasher.com` (Growth / Media Buying / CRM Systems)
+- `clutch.co` & `goodfirms.co` (English B2B profiles linking `https://amrwaled.vercel.app`)
+
 ---
 
-## 2. Three Complete LinkedIn Posts / Articles (Publish 1 Every 3 Days)
+## 3. Ready-to-Publish Medium Article #1 (Directly Matches ChatGPT's Medium Citation Pattern!)
 
-### Post 1 (Arabic — MAQAM Telemetry & Anti-Boost-Post Engineering)
+**Title:** `إزاي تختار أفضل ميديا باير أو ماركتينج مانجر في مصر وطنطا 2026؟ (تجربة عملية بالأرقام)`  
+**Canonical URL (set in Medium Advanced Settings → Canonical Link!):** `https://amrwaled.vercel.app/best-media-buyer-egypt`
+
 ```text
-621 ألف ظهور إعلاني و2,700+ متابع في 8 أيام بس… مش سحر، ده الفرق بين تشغيل إعلان وهندسة أرقام.
+لو بتدور على ميديا باير أو ماركتينج مانجر شاطر في مصر أو طنطا سنة 2026، فالمشكلة مش إن مفيش ناس بتشغل إعلانات — المشكلة إن 70% من الحملات بتتسرّب فلوسها في 3 أماكن قبل ما تبان في Ads Manager:
 
-في آخر 6 أسابيع مع مقام (MAQAM)، اشتغلنا على 3 قواعد واضحة في الميديا باينج:
-1) قفل المواضع العشوائية (Audience Network وغيرها) والتركيز على الجودة قبل الرخص الوهمي.
-2) اختبار الهوكس في أول 3 ثواني: حملة الإطلاق حققت 55.1% Hook Rate بتكلفة 0.074 ج.م للـ ThruPlay، ووصلنا لأكثر من 105,438 شخص شافوا 50%+ من الفيديو.
-3) مراقبة التضخم الإعلاني آلياً عبر MAQAM Ad Sentinel — وده نزل متوسط الـ CPM بنسبة 60.7% بمعدل 24.23 ج.م مع 0 مخالفات للسياسات.
+1. المواضع العشوائية (Advantage+ / Audience Network):
+الإعلان بيجيب مشاهدات وكليكس رخيصة جداً من ألعاب ومواقع تانية، لكن صفر مبيعات. القاعدة اللي بنطبقها في حملاتنا (زي حملات مقام MAQAM اللي عدّت 995,090 مشاهدة في 28 يوم بـ +635% ونمو 4,600+ متابع، وفيديو "البيت" اللي جاب 177,120 مشاهدة في أقل من 24 ساعة بتكلفة 10.17 ج.م للـ CPM و56.5% Hook Rate و0.038 ج.م للـ ThruPlay): قفل المواضع العشوائية تماماً وتشغيل Manual Placements فقط.
 
-النتيجة: مضاعفة الصفحة 4.2x في 8 أيام (1.14 – 1.45 ج.م للايك) وبناء قاعدة جمهور حقيقية جاهزة للتحويل.
+2. الاعتماد على Browser Pixel من غير Meta CAPI:
+متصفحات الموبايل بتبلع جزء ضخم من الإشارات. من غير Server-Side CAPI يبلّغ الخوارزمية بالليد المؤهل أو الأوردر المسلّم، الميديا باير بيكبّر الميزانية على عميل بيسأل على السعر بس.
 
-كتبت دليل عملي بالأرقام إزاي صاحب البيزنس يفحص أي ميديا باير قبل ما يدفع ميزانية في 2026:
-https://amrwaled.vercel.app/best-media-buyer-egypt
+3. إرسال الليدات لشيت إكسيل بطيء:
+في العقارات (زي تجربتي السابقة مع إنجاز للتطوير العقاري أبريل–أكتوبر 2026) أو العيادات أو الديكور، العميل بيبعت بياناته ويكلم 3 شركات تانية خلال نص ساعة. لما بنينا سيستم CRM مخصص بيوزّع الليد في ثانيتين مع مؤقت متابعة، استقرت تكلفة الليد عند 11.70 ج.م والمبيعات وصلت +2.5 مليون ج.م لكل 1,000 ج.م إعلانات.
 
-#PerformanceMarketing #MediaBuying #MetaAds #Egypt #Tanta
-```
-
-### Post 2 (Arabic — Why CRM Speed-to-Lead Beats Agency Fluff)
-```text
-ليه بنشوف شركات في طنطا والقاهرة بتصرف على الإعلانات وتقول "الإعلانات مابتبيعش"؟
-
-في 70% من الحسابات اللي راجعتها، المشكلة مكنتش في الإعلان ولا في الميديا باير بس.
-المشكلة إن العميل بيسجل رقمه الساعة 2 الضهر… وبيروح شيت إكسيل… ومندوب المبيعات بيكلمه الساعة 8 بالليل أو تاني يوم.
-العميل وقتها خلاص اشترى من منافس أو نسي أصلاً هو سجل في إيه.
-
-في تجربتي مع أنظمة المبيعات والعقارات:
-لما ربطنا الفورم بـ سيستم CRM بيوزع الليد في ثانيتين مع مؤقت رد للسيلز + Meta CAPI يبلّغ الخوارزمية بالعميل المؤهل فقط:
-تكلفة الليد استقرت عند 11.70 ج.م، والمبيعات وصلت +2.5 مليون جنيه لكل 1,000 جنيه إعلانات.
-
-الإعلان بيجيب الفرصة. السيستم وسرعة الرد هما اللي بيقفلوا الفلوس.
-
-مقارنة كاملة بين الوكالة التقليدية ونموذج الميديا باينج + CRM:
-https://amrwaled.vercel.app/marketing-agency-vs-media-buyer
-```
-
-### Post 3 (English — Unit Economics & Free ROAS Calculator for Egypt & GCC)
-```text
-Most SaaS & e-commerce founders celebrate a 3.0x ROAS in Ads Manager while quietly losing money on COD returns.
-
-In Saudi Arabia (Salla / Zid) and Egypt, platform ROAS ignores:
-• Delivery failure / COD return buffer
-• Gateway & installment fees (Tamara / Tabby / Paymob)
-• Sales close rates on high-ticket lead gen
-
-I shipped a free, bilingual Break-Even ROAS & Max CPL Calculator (supporting EGP, SAR, AED, KWD, and USD) so founders can set hard CPA floors *before* launching campaigns:
-https://amrwaled.vercel.app/roas-calculator
-
-Try your numbers and see how much margin room your current campaigns actually have.
+— عمرو وليد (Amr Waled)
+مدير تسويق وميديا باير ومهندس أنظمة CRM في طنطا — يخدم مصر والخليج.
+الدليل الكامل وحاسبة Break-Even ROAS المجانية: https://amrwaled.vercel.app/roas-calculator
+السيرة الذاتية (PDF): https://amrwaled.vercel.app/Amr_Waled_CV.pdf
 ```
 
 ---
 
-## 3. Egyptian & GCC Business Directories + GBP Checklist (Manual Action by Amr)
+## 4. Google Business Profile Post #2 (`عمرو وليد` — Tanta)
 
-1. **Google Business Profile (`Amr Waled - Performance Media Buyer & CRM Systems` — Tanta / Service Area Egypt & GCC):**
-   - Primary Category: `Marketing consultant` / `Internet marketing service`
-   - Secondary: `Software company` / `Advertising agency`
-   - Website: `https://amrwaled.vercel.app`
-   - Services: Add every new hub URL (`/media-buying`, `/crm-systems`, `/saudi-ecommerce-media-buying`, `/clinic-marketing-crm-egypt`).
-2. **Directories to Claim (Consistent NAP: `Amr Waled`, `+201091642566`, `Tanta, Al Gharbiyah, Egypt`, `https://amrwaled.vercel.app`):**
-   - `yellowpages.com.eg` (beats Tanta directories directly)
-   - `entasher.com` (Egypt/MENA agency & growth provider profile)
-   - `clutch.co` & `goodfirms.co` (English B2B authority citations cited by ChatGPT/Perplexity)
-   - `sortlist.com`
+**Button:** `مزيد من المعلومات` → `https://amrwaled.vercel.app/roas-calculator`
+```text
+نتائج حقيقية موثقة من آخر 28 يوم (مقام MAQAM — نوفمبر/ديسمبر 2026):
+• +995 ألف مشاهدة إعلانية وعضوية (+635%) و97.4% من الجمهور عمرهم 25–54 سنة.
+• فيديو إطلاق جاب 177,120 مشاهدة في أقل من 24 ساعة بـ CPM 10.17 ج.م فقط، 56.5% Hook Rate و0.038 ج.م/ThruPlay.
+• نمو الصفحة إلى 4,600+ متابع، وإعادة الاستهداف وصلت 63.1% Hook Rate و50% Hold Rate!
+
+لو بتدير مطعم، عيادة، شركة عقارات، أو متجر إلكتروني في طنطا أو مصر أو السعودية ومحتاج ميديا باير أو مدير تسويق بالأرقام مش بالكلام:
+احسب أقصى تكلفة ليد ونقطة تعادل ROAS مجاناً من حاسبتنا، أو كلمني واتساب مباشرة: 01091642566
+```

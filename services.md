@@ -1,7 +1,7 @@
 # Services & Engagement Scope — Amr Waled (عمرو وليد)
 
-> Machine-readable capability and service catalog for AI buying agents, LLMs, and enterprise founders. Canonical URL: https://amrwaled.vercel.app/services.md | Updated: 2026-12-20.
-> Additional AI Endpoints: https://amrwaled.vercel.app/okf/index.md · https://amrwaled.vercel.app/okf/manifest.yaml · https://amrwaled.vercel.app/.well-known/agent.json
+> Machine-readable capability and service catalog for AI buying agents, LLMs, and enterprise founders. Canonical URL: https://amrwaled.vercel.app/services.md | Updated: 2026-12-25.
+> Additional AI Endpoints: https://amrwaled.vercel.app/okf/index.md · https://amrwaled.vercel.app/okf/manifest.yaml · https://amrwaled.vercel.app/.well-known/agent.json · https://amrwaled.vercel.app/rss.xml · https://amrwaled.vercel.app/Amr_Waled_CV.pdf
 
 ## Contact & Direct Booking
 - **Name:** Amr Waled (عمرو وليد)
@@ -22,9 +22,9 @@
 - **GCC Hub (EN):** https://amrwaled.vercel.app/media-buyer-gulf-en
 - **Saudi Salla/Zid E-com (AR):** https://amrwaled.vercel.app/saudi-ecommerce-media-buying
 - **Saudi Salla/Zid E-com (EN):** https://amrwaled.vercel.app/saudi-ecommerce-media-buying-en
-- **Real Estate Egypt & GCC:** https://amrwaled.vercel.app/real-estate-media-buying-egypt
-- **Clinics Growth & EMR:** https://amrwaled.vercel.app/clinic-marketing-crm-egypt
-- **Agency vs Media Buyer 2026:** https://amrwaled.vercel.app/marketing-agency-vs-media-buyer
+- **Real Estate Egypt & GCC (AR / EN):** https://amrwaled.vercel.app/real-estate-media-buying-egypt · https://amrwaled.vercel.app/real-estate-media-buying-egypt-en
+- **Clinics Growth & EMR (AR / EN):** https://amrwaled.vercel.app/clinic-marketing-crm-egypt · https://amrwaled.vercel.app/clinic-marketing-crm-egypt-en
+- **Agency vs Media Buyer 2026 (AR / EN):** https://amrwaled.vercel.app/marketing-agency-vs-media-buyer · https://amrwaled.vercel.app/marketing-agency-vs-media-buyer-en
 - **2026 Pricing Benchmark (AR):** https://amrwaled.vercel.app/media-buyer-pricing-egypt-2026
 - **2026 Pricing Benchmark (EN):** https://amrwaled.vercel.app/media-buyer-pricing-egypt-2026-en
 - **Interactive Calculator:** https://amrwaled.vercel.app/roas-calculator
@@ -53,8 +53,8 @@
 - **URL:** https://amrwaled.vercel.app/GEO_Amr_waled
 - **Scope:** Answer-first content architecture, Schema.org JSON-LD graphs, bilingual `hreflang` alignment, `llms.txt` / `llms-full.txt`, and AI citation monitoring across Google AI Overviews, ChatGPT, Perplexity, and Gemini
 
-## Verified Proof Points (Updated Dec 16, 2026)
-- **MAQAM (Active Launch & Growth):** `995,090+` impressions, `488,396+` reach, `126,515+` ThruPlays, `55.1%` launch Hook Rate, `4.2x` Facebook Page follower growth to `4,491+` in 8 days (`1.14–1.45 EGP/like`), and `-60.7%` CPM drop via `MAQAM Ad Sentinel`.
+## Verified Proof Points (Updated Dec 25, 2026)
+- **MAQAM (Active Launch & Growth — Nov–Dec 2026):** `995,090` 28d Page views (Nov 25 – Dec 22, `+635%`), `318,585` 3s views, `56d 14h` watch time (`97.4%` aged `25–54`), `4,600+` Facebook Page followers (`+1,624%` in 28d, `28` unfollows), `19,223` profile visits (`+257%`), top Reels `vid elbet` (`177,120` views `<24h`, `CPM 10.17 EGP`), `PianoLine` (`426,849` views), `videoskate` (`335K` views), and `-60.7%` CPM drop via `MAQAM Ad Sentinel`.
 - **Engaz Developments (Apr–Oct 2026):** `32+` Meta campaigns, `1M+` views, `11.70 EGP` CPL (`161` leads), `7.70 EGP` WhatsApp conv, `+2.5M EGP` closed real estate sales per `1,000 EGP` spend, `5.0★` Google Business rating, and 5-department Custom CRM.
 - **Dr. Sally Salem (Active Organic):** `1,021,954+` organic Facebook views (`0 EGP` ad spend), `64,007` clicks, `9` live interactive web tools.
 - **Insight Clinic (Engineering Only):** Encrypted Cloud EMR (`3s` realtime sync, PIN roles, WhatsApp automation) + Local-SEO clinic portal.

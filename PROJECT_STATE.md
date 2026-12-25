@@ -1,6 +1,6 @@
 # 📌 سجل حالة المشروع الحي (Living Project Ledger — `PROJECT_STATE.md`)
 **المشروع:** البورتفوليو الرسمي لعمرو وليد (`https://amrwaled.vercel.app`)
-**تاريخ آخر تحديث:** 2026-12-16
+**تاريخ آخر تحديث:** 2026-12-25
 
 ---
 
@@ -148,3 +148,22 @@
   1. إعادة إرسال `sitemap.xml` في GSC: ارتفع الاكتشاف من **`15` → `32` صفحة (`Success`)** (حصة `طلب الفهرسة` اليومية استُنفدت لليوم وتُعاد غداً).
   2. تحديث **LinkedIn** بالكامل (`amrwaledd`): Headline `145/220` محدث + تغيير Industry من `Engineering Services` إلى **`Marketing Services`** + إنهاء **Engaz Developments** عند `Oct 2026` + إضافة **`MAQAM` (`Nov 2026 – Present`)** بالأرقام الموثقة + تحديث `About` وتصحيح `Insight Clinic` إلى `Engineering Build Only`.
   3. اكتشاف وتحديث **Google Business Profile** الموثق (`عمرو وليد` — `5.0★` بتقييمين فقط و`109` تفاعل): تحديث الوصف (`596/750` حرف، قيد مراجعة Google ~10 دقائق) + نشر **أول Post** بزر `مزيد من المعلومات` إلى `/marketing-manager-egypt` (بدون نسخه لصفحة إنجاز).
+
+---
+
+## 🚀 9. التتبع المباشر + توسيع 3 صفحات EN + تجديد الـ CV PDF + RSS 2.0 + إصلاح `github.io` و`IndexNow` (2026-12-23 → 2026-12-25)
+1. **منظومة التتبع والتحويل الحية (`d5533bb`, `f3b9fc9`):**
+   - تفعيل **Vercel Web Analytics** (`/_vercel/insights/script.js`) + **GA4 (`G-9FDYXLZ85M`)** + تتبع أحداث `whatsapp_click` / `phone_click` / `email_click` + **Microsoft Clarity (`zxlg5vbbj2`)** على كافة صفحات الموقع.
+   - قراءة أول بيانات حية (23–24 ديسمبر): `9` زوار على Vercel (`100%` موبايل)، `5` جلسات بشرية على Clarity (`65.8%` Scroll، أداء `95/100`، `LCP 0.43s`، **`1` `Outbound click`**)، وكشف تسرب **`2` من `5` جلسات** لدومين `amr-waled.github.io` القديم.
+2. **توحيد الدومين وإغلاق تسرب `amr-waled.github.io`:**
+   - حقن JavaScript Canonical Redirect محدود حصرياً لـ `location.hostname==='amr-waled.github.io'` نحو `https://amrwaled.vercel.app` عبر [`seo-automation.js`](file:///f:/Seo%20personal/seo-automation.js) (لا يلمس Vercel أو `localhost`).
+3. **إطلاق 3 صفحات مرآة إنجليزية عالية النية (`35` صفحة HTML نظيفة منها `13` EN و`0` أخطاء `hreflang`):**
+   - [`real-estate-media-buying-egypt-en.html`](file:///f:/Seo%20personal/real-estate-media-buying-egypt-en.html)
+   - [`clinic-marketing-crm-egypt-en.html`](file:///f:/Seo%20personal/clinic-marketing-crm-egypt-en.html)
+   - [`marketing-agency-vs-media-buyer-en.html`](file:///f:/Seo%20personal/marketing-agency-vs-media-buyer-en.html)
+4. **تجديد السيرة الذاتية [`Amr_Waled_CV.pdf`](file:///f:/Seo%20personal/Amr_Waled_CV.pdf) + `rss.xml` + ترقية `Person` Schema & `Link` Headers:**
+   - إعادة توليد `Amr_Waled_CV.pdf` (صفحتان احترافيتان من [`docs/Amr_Waled_CV_source.html`](file:///f:/Seo%20personal/docs/Amr_Waled_CV_source.html)) بدلاً من النسخة القديمة التي كانت تشير للسنة الثالثة وإنجاز كعمل حالي، وربطه في `Person.subjectOf` و`Link` headers و`robots.txt` و`rss.xml` و`llms.txt` و`/.well-known/agent.json`.
+   - إنشاء [`rss.xml`](file:///f:/Seo%20personal/rss.xml) تلقائياً (`36` عنصر: `35` صفحة + الـ CV PDF) وإصلاح `Link` headers في [`vercel.json`](file:///f:/Seo%20personal/vercel.json) وتوسيع `Person.alternateName` في `index.html`.
+5. **تحديث أرقام مقام الحية (`2026-12-24 21:20 EET`) وإصلاح `IndexNow`:**
+   - مزامنة الأرقام الحية عبر كافة الصفحات وملفات الاكتشاف (`995,090` مشاهدة 28 يوماً `+635%`، `318,585` مشاهدة 3 ثوانٍ، `56d 14h` وقت مشاهدة، `97.4%` أعمار `25–54`، `4,600+` متابع `+1,624%`، `19,223` زيارة بروفايل `+257%`، ريل `vid elbet` `177,120` مشاهدة `<24h`، `PianoLine` `426,849` مشاهدة).
+   - اكتشاف أن `api.indexnow.org` و`www.bing.com/indexnow` يعيدان `403 UserForbiddedToAccessSite` (يتطلب تفعيل الموقع في Bing Webmaster Tools مرة واحدة)، بينما **`https://yandex.com/indexnow` يعيد `200 OK {"success":true}`** — تم تعديل `pingIndexNow()` لإرسال Batch POST لكل من Yandex وIndexNow Global مع تقرير صريح.

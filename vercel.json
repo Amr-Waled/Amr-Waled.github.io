@@ -34,7 +34,7 @@
       ]
     },
     {
-      "source": "/sitemap.xml",
+      "source": "/(sitemap|rss)\\.xml",
       "headers": [
         { "key": "Content-Type", "value": "application/xml; charset=utf-8" },
         { "key": "Cache-Control", "value": "public, max-age=1800" }
@@ -67,13 +67,13 @@
     {
       "source": "/",
       "headers": [
-        { "key": "Link", "value": "<https://amrwaled.vercel.app/llms.txt>; rel=\"alternate\"; type=\"text/plain\"; title=\"LLM Context\", <https://amrwaled.vercel.app/services.md>; rel=\"service-doc\"; type=\"text/markdown\", <https://amrwaled.vercel.app/.well-known/agent.json>; rel=\"agent-card\"; type=\"application/json\", <https://amrwaled.vercel.app/okf/manifest.yaml>; rel=\"describedBy\"; type=\"application/yaml\"" }
+        { "key": "Link", "value": "<https://amrwaled.vercel.app/llms.txt>; rel=\"alternate\"; type=\"text/plain\"; title=\"LLM Context\", <https://amrwaled.vercel.app/services.md>; rel=\"service-doc\"; type=\"text/markdown\", <https://amrwaled.vercel.app/rss.xml>; rel=\"alternate\"; type=\"application/rss+xml\"; title=\"RSS Feed\", <https://amrwaled.vercel.app/Amr_Waled_CV.pdf>; rel=\"author\"; type=\"application/pdf\", <https://amrwaled.vercel.app/.well-known/agent.json>; rel=\"agent-card\"; type=\"application/json\", <https://amrwaled.vercel.app/okf/manifest.yaml>; rel=\"describedBy\"; type=\"application/yaml\"" }
       ]
     },
     {
       "source": "/en",
       "headers": [
-        { "key": "Link", "value": "<https://amrwaled.vercel.app/llms.txt>; rel=\"alternate\"; type=\"text/plain\"; title=\"LLM Context\", <https://amrwaled.vercel.app/services.md>; rel=\"service-doc\"; type=\"text/markdown\", <https://amrwaled.vercel.app/.well-known/agent.json>; rel=\"agent-card\"; type=\"application/json\", <https://amrwaled.vercel.app/okf/manifest.yaml>; rel=\"describedBy\"; type=\"application/yaml\"" }
+        { "key": "Link", "value": "<https://amrwaled.vercel.app/llms.txt>; rel=\"alternate\"; type=\"text/plain\"; title=\"LLM Context\", <https://amrwaled.vercel.app/services.md>; rel=\"service-doc\"; type=\"text/markdown\", <https://amrwaled.vercel.app/rss.xml>; rel=\"alternate\"; type=\"application/rss+xml\"; title=\"RSS Feed\", <https://amrwaled.vercel.app/Amr_Waled_CV.pdf>; rel=\"author\"; type=\"application/pdf\", <https://amrwaled.vercel.app/.well-known/agent.json>; rel=\"agent-card\"; type=\"application/json\", <https://amrwaled.vercel.app/okf/manifest.yaml>; rel=\"describedBy\"; type=\"application/yaml\"" }
       ]
     }
   ],
@@ -117,8 +117,11 @@
     { "source": "/saudi-ecommerce-media-buying", "destination": "/saudi-ecommerce-media-buying" },
     { "source": "/saudi-ecommerce-media-buying-en", "destination": "/saudi-ecommerce-media-buying-en" },
     { "source": "/real-estate-media-buying-egypt", "destination": "/real-estate-media-buying-egypt" },
+    { "source": "/real-estate-media-buying-egypt-en", "destination": "/real-estate-media-buying-egypt-en" },
     { "source": "/clinic-marketing-crm-egypt", "destination": "/clinic-marketing-crm-egypt" },
+    { "source": "/clinic-marketing-crm-egypt-en", "destination": "/clinic-marketing-crm-egypt-en" },
     { "source": "/marketing-agency-vs-media-buyer", "destination": "/marketing-agency-vs-media-buyer" },
+    { "source": "/marketing-agency-vs-media-buyer-en", "destination": "/marketing-agency-vs-media-buyer-en" },
     { "source": "/media-buyer-pricing-egypt-2026", "destination": "/media-buyer-pricing-egypt-2026" },
     { "source": "/media-buyer-pricing-egypt-2026-en", "destination": "/media-buyer-pricing-egypt-2026-en" },
     { "source": "/roas-calculator", "destination": "/roas-calculator" },

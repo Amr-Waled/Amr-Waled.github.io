@@ -4,7 +4,7 @@ on:
   push:
     branches: [ main ]
   schedule:
-    # يعمل تلقائياً كل يوم الساعة 4:00 صباحاً بتوقيت القاهرة (02:00 UTC)
+    # Runs automatically daily at 04:00 Cairo (02:00 UTC)
     - cron: '0 2 * * *'
   workflow_dispatch:
 
@@ -13,33 +13,33 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: 📥 Checkout Repository
+      - name: Checkout Repository
         uses: actions/checkout@v4
         with:
           fetch-depth: 0
 
-      - name: ⚙️ Setup Node.js
+      - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
           node-version: '20'
           cache: 'npm'
 
-      - name: 📦 Install Dependencies
+      - name: Install Dependencies
         run: npm ci || npm install
 
-      - name: 🔍 Run SEO & GEO Automation Engine
+      - name: Run SEO & GEO Automation Engine + IndexNow
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: node seo-automation.js --indexnow
 
-      - name: 🚀 Commit & Push Updates (If Changed)
+      - name: Commit & Push Feed/Sitemap Updates (If Changed)
         run: |
           git config --global user.name "AmrWaled-Bot"
           git config --global user.email "seo-bot@amrwaled.vercel.app"
-          git add sitemap.xml en.html
+          git add sitemap.xml rss.xml en.html
           if git diff --staged --quiet; then
-            echo "No changes in sitemap or SEO files."
+            echo "No changes in sitemap, rss, or bilingual sync."
           else
-            git commit -m "chore(seo): automated sitemap and bilingual sync [skip ci]"
+            git commit -m "chore(seo): automated sitemap, rss and bilingual sync [skip ci]"
             git push
           fi

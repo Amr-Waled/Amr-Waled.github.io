@@ -52,9 +52,12 @@ const CORE_PAGES = [
     { file: 'crm-systems-en.html', urlPath: '/crm-systems-en', priority: '0.92', changefreq: 'weekly', arUrl: '/crm-systems', enUrl: '/crm-systems-en' },
     { file: 'saudi-ecommerce-media-buying.html', urlPath: '/saudi-ecommerce-media-buying', priority: '0.95', changefreq: 'weekly', arUrl: '/saudi-ecommerce-media-buying', enUrl: '/saudi-ecommerce-media-buying-en' },
     { file: 'saudi-ecommerce-media-buying-en.html', urlPath: '/saudi-ecommerce-media-buying-en', priority: '0.93', changefreq: 'weekly', arUrl: '/saudi-ecommerce-media-buying', enUrl: '/saudi-ecommerce-media-buying-en' },
-    { file: 'real-estate-media-buying-egypt.html', urlPath: '/real-estate-media-buying-egypt', priority: '0.95', changefreq: 'weekly' },
-    { file: 'clinic-marketing-crm-egypt.html', urlPath: '/clinic-marketing-crm-egypt', priority: '0.94', changefreq: 'weekly' },
-    { file: 'marketing-agency-vs-media-buyer.html', urlPath: '/marketing-agency-vs-media-buyer', priority: '0.94', changefreq: 'weekly' },
+    { file: 'real-estate-media-buying-egypt.html', urlPath: '/real-estate-media-buying-egypt', priority: '0.95', changefreq: 'weekly', arUrl: '/real-estate-media-buying-egypt', enUrl: '/real-estate-media-buying-egypt-en' },
+    { file: 'real-estate-media-buying-egypt-en.html', urlPath: '/real-estate-media-buying-egypt-en', priority: '0.93', changefreq: 'weekly', arUrl: '/real-estate-media-buying-egypt', enUrl: '/real-estate-media-buying-egypt-en' },
+    { file: 'clinic-marketing-crm-egypt.html', urlPath: '/clinic-marketing-crm-egypt', priority: '0.94', changefreq: 'weekly', arUrl: '/clinic-marketing-crm-egypt', enUrl: '/clinic-marketing-crm-egypt-en' },
+    { file: 'clinic-marketing-crm-egypt-en.html', urlPath: '/clinic-marketing-crm-egypt-en', priority: '0.92', changefreq: 'weekly', arUrl: '/clinic-marketing-crm-egypt', enUrl: '/clinic-marketing-crm-egypt-en' },
+    { file: 'marketing-agency-vs-media-buyer.html', urlPath: '/marketing-agency-vs-media-buyer', priority: '0.94', changefreq: 'weekly', arUrl: '/marketing-agency-vs-media-buyer', enUrl: '/marketing-agency-vs-media-buyer-en' },
+    { file: 'marketing-agency-vs-media-buyer-en.html', urlPath: '/marketing-agency-vs-media-buyer-en', priority: '0.92', changefreq: 'weekly', arUrl: '/marketing-agency-vs-media-buyer', enUrl: '/marketing-agency-vs-media-buyer-en' },
     { file: 'media-buyer-pricing-egypt-2026.html', urlPath: '/media-buyer-pricing-egypt-2026', priority: '0.94', changefreq: 'weekly', arUrl: '/media-buyer-pricing-egypt-2026', enUrl: '/media-buyer-pricing-egypt-2026-en' },
     { file: 'media-buyer-pricing-egypt-2026-en.html', urlPath: '/media-buyer-pricing-egypt-2026-en', priority: '0.92', changefreq: 'weekly', arUrl: '/media-buyer-pricing-egypt-2026', enUrl: '/media-buyer-pricing-egypt-2026-en' },
     { file: 'roas-calculator.html', urlPath: '/roas-calculator', priority: '0.94', changefreq: 'weekly' },
@@ -88,8 +91,11 @@ const CLEAN_LINK_MAP = {
     'saudi-ecommerce-media-buying.html': '/saudi-ecommerce-media-buying',
     'saudi-ecommerce-media-buying-en.html': '/saudi-ecommerce-media-buying-en',
     'real-estate-media-buying-egypt.html': '/real-estate-media-buying-egypt',
+    'real-estate-media-buying-egypt-en.html': '/real-estate-media-buying-egypt-en',
     'clinic-marketing-crm-egypt.html': '/clinic-marketing-crm-egypt',
+    'clinic-marketing-crm-egypt-en.html': '/clinic-marketing-crm-egypt-en',
     'marketing-agency-vs-media-buyer.html': '/marketing-agency-vs-media-buyer',
+    'marketing-agency-vs-media-buyer-en.html': '/marketing-agency-vs-media-buyer-en',
     'media-buyer-pricing-egypt-2026.html': '/media-buyer-pricing-egypt-2026',
     'media-buyer-pricing-egypt-2026-en.html': '/media-buyer-pricing-egypt-2026-en',
     'roas-calculator.html': '/roas-calculator',
@@ -372,7 +378,7 @@ function syncEnglishVersion() {
                         'name': "What are Amr Waled's verified Media Buying and Growth results?",
                         'acceptedAnswer': {
                             '@type': 'Answer',
-                            'text': "Amr Waled's documented metrics include leading MAQAM's marketing & paid growth with 621,159+ ad impressions, 488,396+ unique reach, 126,515+ ThruPlays (55.1% launch 3s Hook Rate; 0.074 EGP/ThruPlay), 4.2x page follower growth to 2,700+ in 8 days at 1.14–1.45 EGP/like (0.83 EGP peak), and a 60.7% CPM drop via MAQAM Ad Sentinel; previously driving 1M+ views, 161 leads at 11.70 EGP CPL, 104 WhatsApp conversations at 7.70 EGP, and +2.5M EGP closed real estate sales per 1,000 EGP ad spend at Engaz Developments; plus 1.02M+ organic Facebook views at 0 EGP ad spend with Dr. Sally Salem."
+                            'text': "Amr Waled's documented metrics include leading MAQAM's marketing & paid growth with 995,090 28-day Page views (+635%), 318,585 3s views, and 56d 14h watch time (97.4% aged 25–54), growing the Facebook Page to 4,600+ followers (+1,624% in 28d) and 19,223 profile visits (+257%), top Reels vid elbet (177,120 views in under 24h, 10.17 EGP CPM) and PianoLine (426,849 views), plus a 60.7% CPM drop via MAQAM Ad Sentinel; previously driving 1M+ views, 161 leads at 11.70 EGP CPL, 104 WhatsApp conversations at 7.70 EGP, and +2.5M EGP closed real estate sales per 1,000 EGP ad spend at Engaz Developments; plus 1.02M+ organic Facebook views at 0 EGP ad spend with Dr. Sally Salem."
                         }
                     },
                     {
@@ -451,9 +457,9 @@ function syncEnglishVersion() {
  */
 function auditAndFixCanonicals() {
     console.log('🔍 Auditing HTML pages for Clean Canonical URLs & Internal Links...');
-    const hubBlockAr = `\n<!-- Internal Authority & Cross-Linking Hub -->\n<nav aria-label="روابط الموقع الرئيسية" style="max-width:1100px;margin:28px auto 18px;padding:18px 24px;border-top:1px solid rgba(148,163,184,0.2);display:flex;flex-wrap:wrap;gap:12px 14px;justify-content:center;font-size:13px;font-weight:700;">\n  <a href="/" style="color:#ea580c;text-decoration:none;">الرئيسية (Amr Waled)</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/marketing-manager-egypt" style="color:#fb923c;text-decoration:none;">مدير تسويق ومسوق رقمي</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/media-buying" style="color:inherit;text-decoration:none;">ميديا باينج مصر والخليج</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/media-buyer-gulf" style="color:inherit;text-decoration:none;">ميديا باير الخليج</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/saudi-ecommerce-media-buying" style="color:inherit;text-decoration:none;">ميديا باير السعودية (سلة وزد)</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/real-estate-media-buying-egypt" style="color:inherit;text-decoration:none;">تسويق العقارات مصر والخليج</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/clinic-marketing-crm-egypt" style="color:inherit;text-decoration:none;">تسويق العيادات وسيستم الحجوزات</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/best-media-buyer-egypt" style="color:inherit;text-decoration:none;">دليل اختيار أفضل ميديا باير</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/marketing-agency-vs-media-buyer" style="color:inherit;text-decoration:none;">شركة تسويق vs ميديا باير</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/media-buyer-pricing-egypt-2026" style="color:inherit;text-decoration:none;">أسعار الميديا باير 2026</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/roas-calculator" style="color:#fb923c;text-decoration:none;">حاسبة Break-Even ROAS</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/marketing-tanta" style="color:inherit;text-decoration:none;">تسويق وميديا باينج طنطا</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/crm-systems" style="color:inherit;text-decoration:none;">برمجة سيستم CRM للشركات</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/solutions" style="color:inherit;text-decoration:none;">الحلول والخدمات</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/systems" style="color:inherit;text-decoration:none;">الأنظمة المشحونة</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/engaz-case-study" style="color:inherit;text-decoration:none;">دراسة حالة إنجاز (+2.5M)</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/insight-clinic-case-study" style="color:inherit;text-decoration:none;">دراسة عيادة Insight</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/GEO_Amr_waled" style="color:inherit;text-decoration:none;">دليل الـ GEO 2026</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/geo-2026" style="color:inherit;text-decoration:none;">إزاي بنشتري في 2026</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/media-buyer-ai-playbook" style="color:inherit;text-decoration:none;">AI Media Buyer Playbook</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/vibe-coding-playbook" style="color:inherit;text-decoration:none;">Vibe Coding Playbook</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/brand" style="color:inherit;text-decoration:none;">تشخيص البراند الشخصي AI</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/about" style="color:inherit;text-decoration:none;">من هو عمرو وليد؟</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/en" style="color:inherit;text-decoration:none;" lang="en">English</a>\n</nav>\n`;
+    const hubBlockAr = `\n<!-- Internal Authority & Cross-Linking Hub -->\n<nav aria-label="روابط الموقع الرئيسية" style="max-width:1100px;margin:28px auto 18px;padding:18px 24px;border-top:1px solid rgba(148,163,184,0.2);display:flex;flex-wrap:wrap;gap:12px 14px;justify-content:center;font-size:13px;font-weight:700;">\n  <a href="/" style="color:#ea580c;text-decoration:none;">الرئيسية (Amr Waled)</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/marketing-manager-egypt" style="color:#fb923c;text-decoration:none;">مدير تسويق ومسوق رقمي</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/media-buying" style="color:inherit;text-decoration:none;">ميديا باينج مصر والخليج</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/media-buyer-gulf" style="color:inherit;text-decoration:none;">ميديا باير الخليج</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/saudi-ecommerce-media-buying" style="color:inherit;text-decoration:none;">ميديا باير السعودية (سلة وزد)</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/real-estate-media-buying-egypt" style="color:inherit;text-decoration:none;">تسويق العقارات مصر والخليج</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/clinic-marketing-crm-egypt" style="color:inherit;text-decoration:none;">تسويق العيادات وسيستم الحجوزات</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/best-media-buyer-egypt" style="color:inherit;text-decoration:none;">دليل اختيار أفضل ميديا باير</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/marketing-agency-vs-media-buyer" style="color:inherit;text-decoration:none;">شركة تسويق vs ميديا باير</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/media-buyer-pricing-egypt-2026" style="color:inherit;text-decoration:none;">أسعار الميديا باير 2026</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/roas-calculator" style="color:#fb923c;text-decoration:none;">حاسبة Break-Even ROAS</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/marketing-tanta" style="color:inherit;text-decoration:none;">تسويق وميديا باينج طنطا</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/crm-systems" style="color:inherit;text-decoration:none;">برمجة سيستم CRM للشركات</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/solutions" style="color:inherit;text-decoration:none;">الحلول والخدمات</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/systems" style="color:inherit;text-decoration:none;">الأنظمة المشحونة</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/engaz-case-study" style="color:inherit;text-decoration:none;">دراسة حالة إنجاز (+2.5M)</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/insight-clinic-case-study" style="color:inherit;text-decoration:none;">دراسة عيادة Insight</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/GEO_Amr_waled" style="color:inherit;text-decoration:none;">دليل الـ GEO 2026</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/geo-2026" style="color:inherit;text-decoration:none;">إزاي بنشتري في 2026</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/media-buyer-ai-playbook" style="color:inherit;text-decoration:none;">AI Media Buyer Playbook</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/vibe-coding-playbook" style="color:inherit;text-decoration:none;">Vibe Coding Playbook</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/brand" style="color:inherit;text-decoration:none;">تشخيص البراند الشخصي AI</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/about" style="color:inherit;text-decoration:none;">من هو عمرو وليد؟</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/Amr_Waled_CV.pdf" style="color:#fb923c;text-decoration:none;">السيرة الذاتية (PDF)</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/rss.xml" style="color:inherit;text-decoration:none;">RSS</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/en" style="color:inherit;text-decoration:none;" lang="en">English</a>\n</nav>\n`;
 
-    const hubBlockEn = `\n<!-- Internal Authority & Cross-Linking Hub -->\n<nav aria-label="Site Navigation Links" style="max-width:1100px;margin:28px auto 18px;padding:18px 24px;border-top:1px solid rgba(148,163,184,0.2);display:flex;flex-wrap:wrap;gap:12px 14px;justify-content:center;font-size:13px;font-weight:700;">\n  <a href="/en" style="color:#ea580c;text-decoration:none;">Home (Amr Waled)</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/marketing-manager-egypt-en" style="color:#fb923c;text-decoration:none;">Marketing Manager Egypt</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/media-buying-en" style="color:inherit;text-decoration:none;">Media Buying Egypt &amp; GCC</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/media-buyer-gulf-en" style="color:inherit;text-decoration:none;">GCC Media Buyer</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/saudi-ecommerce-media-buying-en" style="color:inherit;text-decoration:none;">Saudi Salla/Zid Ads</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/best-media-buyer-egypt-en" style="color:inherit;text-decoration:none;">Hiring Guide 2026</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/media-buyer-pricing-egypt-2026-en" style="color:inherit;text-decoration:none;">2026 Pricing Benchmark</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/marketing-tanta-en" style="color:inherit;text-decoration:none;">Marketing in Tanta</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/crm-systems-en" style="color:inherit;text-decoration:none;">Custom CRM Systems</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/roas-calculator" style="color:#fb923c;text-decoration:none;">ROAS &amp; CPA Calculator</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/engaz-case-study" style="color:inherit;text-decoration:none;">Engaz Case Study</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/insight-clinic-case-study" style="color:inherit;text-decoration:none;">Insight Clinic Architecture</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/services.md" style="color:inherit;text-decoration:none;">services.md</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/" style="color:inherit;text-decoration:none;" lang="ar">النسخة العربية</a>\n</nav>\n`;
+    const hubBlockEn = `\n<!-- Internal Authority & Cross-Linking Hub -->\n<nav aria-label="Site Navigation Links" style="max-width:1100px;margin:28px auto 18px;padding:18px 24px;border-top:1px solid rgba(148,163,184,0.2);display:flex;flex-wrap:wrap;gap:12px 14px;justify-content:center;font-size:13px;font-weight:700;">\n  <a href="/en" style="color:#ea580c;text-decoration:none;">Home (Amr Waled)</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/marketing-manager-egypt-en" style="color:#fb923c;text-decoration:none;">Marketing Manager Egypt</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/media-buying-en" style="color:inherit;text-decoration:none;">Media Buying Egypt &amp; GCC</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/media-buyer-gulf-en" style="color:inherit;text-decoration:none;">GCC Media Buyer</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/saudi-ecommerce-media-buying-en" style="color:inherit;text-decoration:none;">Saudi Salla/Zid Ads</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/real-estate-media-buying-egypt-en" style="color:inherit;text-decoration:none;">Real Estate Ads</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/clinic-marketing-crm-egypt-en" style="color:inherit;text-decoration:none;">Clinics &amp; EMR</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/marketing-agency-vs-media-buyer-en" style="color:inherit;text-decoration:none;">Agency vs Media Buyer</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/best-media-buyer-egypt-en" style="color:inherit;text-decoration:none;">Hiring Guide 2026</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/media-buyer-pricing-egypt-2026-en" style="color:inherit;text-decoration:none;">2026 Pricing Benchmark</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/marketing-tanta-en" style="color:inherit;text-decoration:none;">Marketing in Tanta</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/crm-systems-en" style="color:inherit;text-decoration:none;">Custom CRM Systems</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/roas-calculator" style="color:#fb923c;text-decoration:none;">ROAS &amp; CPA Calculator</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/Amr_Waled_CV.pdf" style="color:#fb923c;text-decoration:none;">CV (PDF)</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/engaz-case-study" style="color:inherit;text-decoration:none;">Engaz Case Study</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/insight-clinic-case-study" style="color:inherit;text-decoration:none;">Insight Clinic Architecture</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/services.md" style="color:inherit;text-decoration:none;">services.md</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/rss.xml" style="color:inherit;text-decoration:none;">RSS</a>\n  <span style="opacity:0.4;">•</span>\n  <a href="/" style="color:inherit;text-decoration:none;" lang="ar">النسخة العربية</a>\n</nav>\n`;
 
     for (const page of CORE_PAGES) {
         if (!page.file.endsWith('.html')) continue;
@@ -504,6 +510,20 @@ function auditAndFixCanonicals() {
                 '</head>',
                 `    <link rel="alternate" type="text/plain" title="llms.txt" href="https://amrwaled.vercel.app/llms.txt">\n    <link rel="alternate" type="text/plain" title="llms-full.txt" href="https://amrwaled.vercel.app/llms-full.txt">\n</head>`
             );
+        }
+
+        // إضافة رابط RSS 2.0 لاكتشاف المحتوى وتحديثات الـ AI/Syndication
+        if (!content.includes('/rss.xml') && content.includes('</head>')) {
+            content = content.replace(
+                '</head>',
+                `    <link rel="alternate" type="application/rss+xml" title="Amr Waled (عمرو وليد) — Growth, Media Buying &amp; GEO Feed" href="https://amrwaled.vercel.app/rss.xml">\n</head>`
+            );
+        }
+
+        // توحيد الدومين: توجيه زوار ومزاحف الدومين القديم amr-waled.github.io تلقائياً إلى amrwaled.vercel.app
+        if (!content.includes("hostname === 'amr-waled.github.io'") && content.includes('<head>')) {
+            const ghRedirect = `<head>\n    <script>if(location.hostname==='amr-waled.github.io'){location.replace('https://amrwaled.vercel.app'+location.pathname.replace(/\\/index\\.html$/i,'/').replace(/\\.html$/i,'')+location.search+location.hash);}</script>`;
+            content = content.replace('<head>', ghRedirect);
         }
 
         if (content.includes('<meta property="og:url"')) {
@@ -668,6 +688,28 @@ async function fetchGscInsights() {
     return null;
 }
 
+async function generateRssFeed() {
+    const htmlPages = CORE_PAGES.filter(p => p.file.endsWith('.html') && fs.existsSync(path.join(__dirname, p.file)));
+    const nowRfc = new Date().toUTCString();
+    const escXml = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+
+    const items = [];
+    for (const page of htmlPages) {
+        const raw = fs.readFileSync(path.join(__dirname, page.file), 'utf8');
+        const titleMatch = raw.match(/<title>([^<]+)<\/title>/i);
+        const descMatch = raw.match(/<meta\s+name="description"\s+content="([^"]*)"/i);
+        const title = escXml((titleMatch ? titleMatch[1] : page.urlPath).replace(/&amp;/g, '&').trim());
+        const desc = escXml((descMatch ? descMatch[1] : 'Amr Waled (عمرو وليد) — Marketing Manager, Performance Media Buyer & Custom CRM Architect.').replace(/&amp;/g, '&').trim());
+        const url = `${PRIMARY_DOMAIN}${page.urlPath}`;
+        items.push(`    <item>\n      <title>${title}</title>\n      <link>${url}</link>\n      <guid isPermaLink="true">${url}</guid>\n      <description>${desc}</description>\n      <pubDate>${nowRfc}</pubDate>\n    </item>`);
+    }
+    items.push(`    <item>\n      <title>Amr Waled CV (PDF) — Marketing Manager &amp; Performance Media Buyer (2026)</title>\n      <link>${PRIMARY_DOMAIN}/Amr_Waled_CV.pdf</link>\n      <guid isPermaLink="true">${PRIMARY_DOMAIN}/Amr_Waled_CV.pdf</guid>\n      <description>Downloadable 2-page executive CV covering MAQAM (995K+ views, 4,600+ followers), Dr. Sally Salem (1.02M+ organic), Engaz Developments (former role), and Insight Clinic EMR engineering.</description>\n      <pubDate>${nowRfc}</pubDate>\n    </item>`);
+
+    const rss = `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">\n  <channel>\n    <title>Amr Waled (عمرو وليد) — Performance Media Buying, Marketing &amp; GEO</title>\n    <link>${PRIMARY_DOMAIN}/</link>\n    <description>Official guides, playbooks, case studies, and tools by Amr Waled (عمرو وليد) — Marketing Manager, Performance Media Buyer, and Custom CRM Architect in Egypt &amp; GCC.</description>\n    <language>ar</language>\n    <lastBuildDate>${nowRfc}</lastBuildDate>\n    <atom:link href="${PRIMARY_DOMAIN}/rss.xml" rel="self" type="application/rss+xml" />\n${items.join('\n')}\n  </channel>\n</rss>\n`;
+    fs.writeFileSync(path.join(__dirname, 'rss.xml'), rss, 'utf8');
+    console.log('✅ rss.xml updated with ' + items.length + ' items');
+}
+
 async function pingIndexNow() {
     let key = (process.env.INDEXNOW_KEY || '').trim();
     const keyFile = path.join(__dirname, 'data', 'indexnow_key.txt');
@@ -691,16 +733,23 @@ async function pingIndexNow() {
         keyLocation: `${PRIMARY_DOMAIN}/${key}.txt`,
         urlList
     };
-    try {
-        const res = await fetch('https://api.indexnow.org/indexnow', {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json; charset=utf-8' },
-            body: JSON.stringify(payload),
-            signal: AbortSignal.timeout(12000)
-        });
-        console.log(`📡 IndexNow API (${urlList.length} URLs): HTTP ${res.status} ${res.statusText}`);
-    } catch (err) {
-        console.warn('⚠️ IndexNow ping failed:', err.message);
+    const targets = [
+        { name: 'Yandex IndexNow', url: 'https://yandex.com/indexnow' },
+        { name: 'IndexNow Global', url: 'https://api.indexnow.org/indexnow' }
+    ];
+    for (const target of targets) {
+        try {
+            const res = await fetch(target.url, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json; charset=utf-8' },
+                body: JSON.stringify(payload),
+                signal: AbortSignal.timeout(12000)
+            });
+            const ok = res.status >= 200 && res.status < 300;
+            console.log(`📡 ${target.name} POST (${urlList.length} URLs): HTTP ${res.status} ${res.statusText}${ok ? ' ✅' : ' (verify site in Bing Webmaster Tools for api.indexnow.org)'}`);
+        } catch (err) {
+            console.warn(`⚠️ ${target.name} ping failed:`, err.message);
+        }
     }
 }
 
@@ -709,6 +758,7 @@ async function runSeoAutomation() {
     syncEnglishVersion();
     auditAndFixCanonicals();
     updateSitemap();
+    await generateRssFeed();
 
     if (process.argv.includes('--indexnow')) {
         await pingIndexNow();

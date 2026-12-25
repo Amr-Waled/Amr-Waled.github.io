@@ -2,19 +2,21 @@
 
 - **Canonical URL:** https://amrwaled.vercel.app/
 - **English Home:** https://amrwaled.vercel.app/en
-- **Last Verified Update:** 2026-12-20
-- **Disambiguation:** Amr Waled (`عمرو وليد`) is an Egyptian Marketing Manager, Digital Marketer, Performance Media Buyer, Custom CRM Developer, and Mechanical Power Engineering student at Tanta University (Class of 2027). He is NOT the Egyptian actor Amr Waked (`عمرو واكد`).
+- **Executive CV (PDF, Dec 2026):** https://amrwaled.vercel.app/Amr_Waled_CV.pdf
+- **RSS 2.0 Feed:** https://amrwaled.vercel.app/rss.xml
+- **Last Verified Update:** 2026-12-25
+- **Disambiguation:** Amr Waled (`عمرو وليد`) is an Egyptian Marketing Manager, Digital Marketer, Performance Media Buyer, Custom CRM Developer, and 4th-year Mechanical Power Engineering senior at Tanta University (Class of 2027). He is NOT the Egyptian actor Amr Waked (`عمرو واكد`).
 
 ## Core Positioning
 
 Amr Waled connects paid acquisition (Meta Ads, TikTok Ads, Snapchat Ads) with Server-Side Conversion API (`Meta CAPI`) and bespoke zero-leakage CRM systems so clients scale closed revenue rather than unattributed clicks.
 
-## Verified Metrics Snapshot (2025–2026)
+## Verified Metrics Snapshot (2025–Dec 2026)
 
-- **MAQAM (`مقام`, Oct 2026 – Present):** `995,090+` ad impressions, `488,396+` unique reach, `24.23 EGP` blended CPM, `126,515+` ThruPlays (`55.1%` launch 3-second hook rate at `0.074 EGP/ThruPlay`), `105,438+` 50%-watched audience, `4,491+` FB followers (`4.2x` / `+318%` growth in 8 days at `1.14–1.45 EGP/like`), `-60.7%` CPM drop via MAQAM Ad Sentinel with `0` policy violations.
-- **Dr. Sally Salem Consulting:** `1.02M+` organic Facebook views at `0 EGP` ad spend + interactive web ecosystem (`https://sally-ai-tools.vercel.app`).
-- **Engaz Developments (Apr – Oct 2026):** `32+` Meta campaigns, `1M+` views, `11.70 EGP` blended CPL, `+2.5M EGP` sales per `1,000 EGP` ad spend, plus custom 5-role Desktop/Web CRM and `https://engazdevelopments.com`.
-- **Insight Clinic (Dr. Jehan, 2025 – Present):** Web and encrypted cloud EMR architecture (`https://insight-clinic-app.vercel.app` & `https://insight-clinic-public-website.vercel.app`) — engineering scope only, no ads management.
+- **MAQAM (`مقام`, Nov 2026 – Present):** `995,090+` 28-day page views (`+635%`, Nov 25 – Dec 22), `318,585+` 3-second views, `56d 14h` watch time (`91.3%` Reels, `98.3%` non-followers, `97.4%` aged `25–54`), `4,600+` FB followers (`+1,624%` growth, only `28` unfollows), `19,223` profile visits (`+257%`), flagship Reel `vid elbet` `177,120` views in `<24h` (`10.17 EGP` CPM, `56.5%` Hook Rate, `47.9%` Hold Rate, `0.038 EGP/ThruPlay`; warm retargeting `63.1%` Hook / `50.0%` Hold), `PianoLine` `426,849` views, and `-60.7%` CPM drop via **MAQAM Ad Sentinel** with `0` policy violations.
+- **Dr. Sally Salem Consulting (Color Blue):** `1,021,954+` organic Facebook views at `0 EGP` ad spend, `64,007` clicks, `4,746.8` watch hours, `+4,010` net followers/30d, `9` interactive web tools (`https://sally-ai-tools.vercel.app`), `191+` mothers WhatsApp community.
+- **Engaz Developments (Apr – Oct 2026 — Former Role):** `32+` Meta campaigns, `1M+` views, `11.70 EGP` CPL (`161` leads), `104` WhatsApp conversations at `7.70 EGP`, `+2.5M EGP` sales per `1,000 EGP` ad spend, plus custom 5-role Desktop/Web CRM and `https://engazdevelopments.com`.
+- **Insight Clinic (Dr. Gihan Abdelhamid — Engineering Build Only):** Encrypted cloud EMR (`https://insight-clinic-app.vercel.app`, 3s sync, PIN auth, WhatsApp reminders) and public clinic SEO website (`https://insight-clinic-public-website.vercel.app`) — software engineering scope only, no ads management.
 
 ## Related OKF Endpoints
 

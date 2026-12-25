@@ -63,5 +63,8 @@
       "name": "Adaptive AI Personal Brand Diagnostic",
       "url": "https://amrwaled.vercel.app/brand"
     }
-  ]
+  ],
+  "updatedAt": "2026-12-25",
+  "cvPdfUrl": "https://amrwaled.vercel.app/Amr_Waled_CV.pdf",
+  "rssFeedUrl": "https://amrwaled.vercel.app/rss.xml"
 }

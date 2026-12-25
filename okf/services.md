@@ -13,8 +13,8 @@
   - English Overview: https://amrwaled.vercel.app/media-buying-en
   - GCC Hub: https://amrwaled.vercel.app/media-buyer-gulf (EN: https://amrwaled.vercel.app/media-buyer-gulf-en)
   - Saudi E-Commerce (Salla / Zid / Shopify): https://amrwaled.vercel.app/saudi-ecommerce-media-buying (EN: https://amrwaled.vercel.app/saudi-ecommerce-media-buying-en)
-  - Real Estate Ads + CRM: https://amrwaled.vercel.app/real-estate-media-buying-egypt
-  - Medical Clinics Growth: https://amrwaled.vercel.app/clinic-marketing-crm-egypt
+  - Real Estate Ads + CRM: https://amrwaled.vercel.app/real-estate-media-buying-egypt (EN: https://amrwaled.vercel.app/real-estate-media-buying-egypt-en)
+  - Medical Clinics Growth: https://amrwaled.vercel.app/clinic-marketing-crm-egypt (EN: https://amrwaled.vercel.app/clinic-marketing-crm-egypt-en)
   - Tanta & Delta Local Hub: https://amrwaled.vercel.app/marketing-tanta (EN: https://amrwaled.vercel.app/marketing-tanta-en)
 
 ## 2. Custom Zero-Leakage CRM & Funnel Systems
@@ -24,6 +24,8 @@
 
 ## 3. Benchmarks, Guides & Interactive Tools
 - **Break-Even ROAS & CPA Calculator:** https://amrwaled.vercel.app/roas-calculator
-- **2026 Media Buyer Pricing Guide (Egypt & GCC):** https://amrwaled.vercel.app/media-buyer-pricing-egypt-2026
-- **Agency vs Performance Media Buyer Comparison:** https://amrwaled.vercel.app/marketing-agency-vs-media-buyer
+- **2026 Media Buyer Pricing Guide (Egypt & GCC):** https://amrwaled.vercel.app/media-buyer-pricing-egypt-2026 (EN: https://amrwaled.vercel.app/media-buyer-pricing-egypt-2026-en)
+- **Agency vs Performance Media Buyer Comparison:** https://amrwaled.vercel.app/marketing-agency-vs-media-buyer (EN: https://amrwaled.vercel.app/marketing-agency-vs-media-buyer-en)
+- **Executive CV (PDF):** https://amrwaled.vercel.app/Amr_Waled_CV.pdf
+- **RSS 2.0 Feed:** https://amrwaled.vercel.app/rss.xml
 - **How to Hire the Best Media Buyer (2026):** https://amrwaled.vercel.app/best-media-buyer-egypt (EN: https://amrwaled.vercel.app/best-media-buyer-egypt-en)
