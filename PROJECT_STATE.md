@@ -167,3 +167,23 @@
 5. **تحديث أرقام مقام الحية (`2026-12-24 21:20 EET`) وإصلاح `IndexNow`:**
    - مزامنة الأرقام الحية عبر كافة الصفحات وملفات الاكتشاف (`995,090` مشاهدة 28 يوماً `+635%`، `318,585` مشاهدة 3 ثوانٍ، `56d 14h` وقت مشاهدة، `97.4%` أعمار `25–54`، `4,600+` متابع `+1,624%`، `19,223` زيارة بروفايل `+257%`، ريل `vid elbet` `177,120` مشاهدة `<24h`، `PianoLine` `426,849` مشاهدة).
    - اكتشاف أن `api.indexnow.org` و`www.bing.com/indexnow` يعيدان `403 UserForbiddedToAccessSite` (يتطلب تفعيل الموقع في Bing Webmaster Tools مرة واحدة)، بينما **`https://yandex.com/indexnow` يعيد `200 OK {"success":true}`** — تم تعديل `pingIndexNow()` لإرسال Batch POST لكل من Yandex وIndexNow Global مع تقرير صريح.
+
+---
+
+## 🔥 10. تنفيذ مباشر على Chrome (GSC + Bing Webmaster Tools + GA4 + Clarity + LinkedIn + GBP — 2026-12-26)
+1. **Google Search Console (`amrwaled.vercel.app`):**
+   - إعادة إرسال `/sitemap.xml` ← **اكتشف `35` صفحة (`تم الإجراء بنجاح`)** بدلاً من `32`.
+   - ارتفاع الصفحات المفهرسة فعلياً من **`10` → `18` صفحة** (`+80%` خلال أيام)، والظهور إلى **`468`** (`31` نقرة، متوسط ترتيب `6.3`)، وظهور كلمات غير براند (`شراء الوسائط البرمجية`, `الاعلانات`, `advertising agency`, `marketing agency`).
+   - **Generative AI Search** ارتفع إلى **`92` ظهور و`4` نقرات (`4.3%` CTR)** مع دخول صفحات جديدة (`/real-estate-media-buying-egypt`, `/saudi-ecommerce-media-buying`, `/en`, `/about`).
+   - الروابط الخارجية ما زالت **`6` فقط** (`4` facebook + `2` vercel.app) — تم الوصول لحد `طلب الفهرسة` اليومي عند اختبار `/real-estate-media-buying-egypt-en` (يتجدد غداً).
+2. **Bing Webmaster Tools (الاكتشاف الأهم):**
+   - كان مضافاً `amr-waled.github.io` فقط (`2` نقرة / `32` ظهور) وليس `amrwaled.vercel.app`!
+   - تم استيراد **`https://amrwaled.vercel.app/`** مباشرة من GSC (دون لمس `engazdevelopments.com`): تم تفعيل `sitemap.xml` (**`35` URLs, `Success`, `0` errors**) + إرسال **`https://amrwaled.vercel.app/rss.xml`** (`Processing`). تم فتح لوحة **Bing AI Performance** لتتبع اقتباسات Copilot وPartners.
+3. **GA4 (`G-9FDYXLZ85M`) & Microsoft Clarity (`zxlg5vbbj2`):**
+   - **GA4 (آخر 7 أيام):** **`18` مستخدم نشط** (`9` مصر: `3` الإسكندرية، `3` طنطا)، `72` حدثاً، منهم **`whatsapp_click = 3` نقرات من `2` مستخدم فريد (`11.11%` تحويل مباشر للواتساب!)** و`4` نقرات `click` خارجية و`bing / organic = 1`.
+   - **Clarity (آخر 3 أيام):** **`8` جلسات بشرية** (`6` بوتات مستبعدة)، **`69.62%` عمق تمرير**، **`2` جلسات `Outbound click`**، أداء **`95/100`** (`LCP 0.43s`)، و`0` أخطاء JS.
+4. **LinkedIn (`amrwaledd` — `3,820` متابع):**
+   - تحديث وصف خبرة **MAQAM** بالكامل بأرقام 24–25 ديسمبر (`995,090+`, `4,600+`, `177,120`, `426,849`) مع إبقاء `Notify network: Off`.
+   - رصد أن معاينة روابط **Featured (`Add a link`)** في LinkedIn ترفض نطاق `*.vercel.app` رغم رجوع `200 OK` ووسوم `og:` كاملة لـ `LinkedInBot/1.0` (دافع إضافي قوي لشراء `amrwaled.com`).
+5. **Google Business Profile (`عمرو وليد` — `5.0★`):**
+   - ارتفاع التفاعلات من **`109` → `121`**، واعتماد الوصف الجديد لايف (`من عمرو وليد`)، ونشر **GBP Post #2** بأرقام مقام الحية وزر `مزيد من المعلومات` ← `/roas-calculator` (بدون نسخه لصفحة إنجاز).
